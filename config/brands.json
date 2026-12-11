@@ -1,0 +1,17 @@
+{
+  "_설명": "모니터링 대상. own=true 는 자사(데이즈온). 경쟁사는 brands 배열에 같은 형식으로 추가하세요. query=네이버 검색어, mustInclude=결과 제목·본문에 반드시 포함돼야 하는 단어(하나 이상), exclude=제외 단어, needCategory=true 이면 categoryWords 중 하나가 함께 나와야 통과(브랜드명이 일반 단어와 겹칠 때 사용), shoppingKeyword=쇼핑인사이트 검색어(없으면 query).",
+  "category": "건강기능식품",
+  "categoryWords": ["건강기능식품", "건기식", "영양제", "유산균", "프로바이오틱스", "비타민", "오메가3", "콜라겐", "루테인", "밀크씨슬", "마그네슘", "단백질", "다이어트", "보조제", "식약처 인정", "기능성"],
+  "shopping": { "_설명": "네이버 쇼핑인사이트 키워드 클릭 추이. category=네이버쇼핑 카테고리 코드(50000023=식품>건강식품). anchor=묶음 간 척도를 맞출 기준 브랜드", "category": "50000023", "categoryName": "건강식품", "anchor": "dayzon", "weeks": 26 },
+  "brands": [
+    { "id": "dayzon", "name": "데이즈온", "own": true, "query": "데이즈온", "mustInclude": ["데이즈온", "dayzon"], "exclude": [], "needCategory": false }
+  ],
+  "media": {
+    "naver_brand_pc": { "platform": "네이버", "label": "브랜드검색 PC", "auto": false },
+    "naver_brand_mo": { "platform": "네이버", "label": "브랜드검색 MO", "auto": false },
+    "naver_powerlink": { "platform": "네이버", "label": "파워링크", "auto": false },
+    "naver_shopping": { "platform": "네이버", "label": "쇼핑검색광고", "auto": false },
+    "naver_gfa": { "platform": "네이버", "label": "GFA", "auto": false },
+    "naver_smartstore": { "platform": "네이버", "label": "스마트스토어·브랜드스토어", "auto": false }
+  }
+}
