@@ -4,7 +4,21 @@
   "categoryWords": ["건강기능식품", "건기식", "영양제", "유산균", "프로바이오틱스", "비타민", "오메가3", "콜라겐", "루테인", "밀크씨슬", "마그네슘", "단백질", "다이어트", "보조제", "식약처 인정", "기능성"],
   "shopping": { "_설명": "네이버 쇼핑인사이트 키워드 클릭 추이. category=네이버쇼핑 카테고리 코드(50000023=식품>건강식품). anchor=묶음 간 척도를 맞출 기준 브랜드", "category": "50000023", "categoryName": "건강식품", "anchor": "dayzon", "weeks": 26 },
   "brands": [
-    { "id": "dayzon", "name": "데이즈온", "own": true, "query": "데이즈온", "mustInclude": ["데이즈온", "dayzon"], "exclude": [], "needCategory": false }
+    { "id": "dayzon", "name": "데이즈온", "own": true, "query": "데이즈온", "mustInclude": ["데이즈온", "dayzon"], "exclude": [], "needCategory": false },
+    { "id": "drlean", "name": "닥터린", "query": "닥터린", "mustInclude": ["닥터린"], "exclude": [], "needCategory": false },
+    { "id": "bionlab", "name": "바이온랩", "query": "바이온랩", "mustInclude": ["바이온랩"], "exclude": [], "needCategory": false },
+    { "id": "nutrikey", "name": "뉴트리케이", "query": "뉴트리케이", "mustInclude": ["뉴트리케이"], "exclude": [], "needCategory": false },
+    { "id": "bblab", "name": "비비랩", "query": "비비랩", "mustInclude": ["비비랩"], "exclude": [], "needCategory": false },
+    { "id": "nutricore", "name": "뉴트리코어", "query": "뉴트리코어", "mustInclude": ["뉴트리코어"], "exclude": [], "needCategory": false },
+    { "id": "naturalplus", "name": "내츄럴플러스", "query": "내츄럴플러스", "mustInclude": ["내츄럴플러스"], "exclude": [], "needCategory": false },
+    { "id": "labonlab", "name": "랩온랩", "query": "랩온랩", "mustInclude": ["랩온랩"], "exclude": [], "needCategory": true },
+    { "id": "jayeonbareum", "name": "자연바름", "query": "자연바름", "mustInclude": ["자연바름"], "exclude": [], "needCategory": true },
+    { "id": "jayeonsaegin", "name": "자연새긴", "query": "자연새긴", "mustInclude": ["자연새긴"], "exclude": [], "needCategory": false },
+    { "id": "coretamin", "name": "코어타민", "query": "코어타민", "mustInclude": ["코어타민"], "exclude": [], "needCategory": false },
+    { "id": "myfit", "name": "마이핏", "query": "마이핏", "mustInclude": ["마이핏"], "exclude": [], "needCategory": true },
+    { "id": "goodhabit", "name": "올바른습관", "query": "올바른습관", "mustInclude": ["올바른습관"], "exclude": [], "needCategory": true },
+    { "id": "newcentury", "name": "뉴센트리", "query": "뉴센트리", "mustInclude": ["뉴센트리"], "exclude": [], "needCategory": true },
+    { "id": "gnm", "name": "GNM자연의품격", "query": "GNM자연의품격", "mustInclude": ["자연의품격", "gnm자연"], "exclude": [], "needCategory": false, "shoppingKeyword": "GNM자연의품격" }
   ],
   "media": {
     "naver_brand_pc": { "platform": "네이버", "label": "브랜드검색 PC", "auto": false },
