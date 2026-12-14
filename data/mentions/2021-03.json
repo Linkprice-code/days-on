@@ -1,0 +1,23 @@
+{
+ "items": [
+  {
+   "id": "d1203ad1d6cdff348d498a23d6256f5de3c8708a",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "랩온랩, 중년 남성 영양제 ‘남부심’ 1차 물량 완판",
+   "desc": "랩온랩은 '남부심'이 론칭 3시간 30분 만에 1차 물량이 완판되었다고 10일 밝혔다. 랩온랩에 따르면 남부심은 중년 남성을 위한 영양제로 식약처에서 권장하는 로르산의 1일 최대치 권장량인 115mg을 모두 함유해 중년...",
+   "url": "http://www.segyebiz.com/newsView/20210310516275?OutUrl=naver",
+   "published": "2021-03-10",
+   "firstSeen": "2026-12-14",
+   "date": "2021-03-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [
+    "식약처"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

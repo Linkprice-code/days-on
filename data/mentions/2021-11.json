@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "e69393ee8555efd16a3377990b7fe30e5d6d2a28",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "랩온랩, 466일 소요 산양유 초유 단백질 제품 런칭",
+   "desc": "랩온랩이 제품개발, 자료수집 등 466일이 소요된 산양유 초유 단백질 제품을 런칭했다고 10일 밝혔다. 이번 신제품은 산양유 단백질과 함께 초유단백질, 식물성 단백질, 유청 단백질 등이 베이스로 제작됐다. 랩온랩...",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=437889&class=17&grp=",
+   "published": "2021-11-10",
+   "firstSeen": "2026-12-14",
+   "date": "2021-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": [
+    "단백질"
+   ]
+  }
+ ]
+}

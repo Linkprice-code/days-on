@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "id": "b6ec02a017c88b24f70a8395a8b568bb668ff41f",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "건기식 오인 글루타치온 식품 '부당 광고' 적발",
+   "desc": "표시·광고 기준을 위반한 59개 사업자 중 5개(산들찬, 랩온랩, 해빛랩, 서브네이처, 위드플렌)를 제외한 54개 사업자는 한국소비자원의 시정권고에 따라 해당 광고 개선계획을 밝혔다. 한국소비자원은 이번 조사 결과를...",
+   "url": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3013170",
+   "published": "2024-01-12",
+   "firstSeen": "2026-12-14",
+   "date": "2024-01-12",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "적발",
+    "위반"
+   ],
+   "marketing": [
+    "광고"
+   ],
+   "promo": [],
+   "products": [
+    "글루타치온"
+   ]
+  }
+ ]
+}

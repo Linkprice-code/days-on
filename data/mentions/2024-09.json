@@ -1,0 +1,42 @@
+{
+ "items": [
+  {
+   "id": "989ac20a6e032eaedd5e3beb0672dc3ea5989100",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "데이즈온, '데메테르 그레인 루피니빈' 홈앤쇼핑 론칭 방송",
+   "desc": "| 내외경제TV=유현정 기자 | 건강기능식품 전문 브랜드 데이즈온이 100% 호주산 직수입 제품인 '데메테르... 데이즈온 관계자는 \"100% 호주산 루피니빈은 철저한 품질 관리와 검역 절차를 거쳐 국내에 안전하게 공급된다\"며...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=3025093",
+   "published": "2024-09-20",
+   "firstSeen": "2026-12-14",
+   "date": "2024-09-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "09d03b1cb914b31cbeab4a3abdc9c32b4251bde2",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "랩온랩, K2 히말라야 숙취해소제 임상시험 통해 기능성 입증",
+   "desc": "㈜랩온랩의 숙취해소제 ‘K2 히말라야 숙취해소제’가 인체적용시험에서 기능성 효과를 입증했다고 밝혔다. ㈜랩온랩의 ‘K2 히말라야 숙취해소제’는 2022년 론칭 당시 출고와 동시에 7만 세트가 판매될 만큼 입소문을...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=24372",
+   "published": "2024-09-03",
+   "firstSeen": "2026-12-14",
+   "date": "2024-09-03",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "임상"
+   ],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

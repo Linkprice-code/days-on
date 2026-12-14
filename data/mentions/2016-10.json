@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "d6d7aaead9c64c27e83d3916dfd20e8b54e1018e",
+   "brand": "nutrikey",
+   "source": "naver_news",
+   "title": "(주)미싹, 반려동물 영양식 ‘뉴트리케이플러스’ 출시",
+   "desc": "(주)미싹(대표 김구환)은 반려동물 단백질 공급에 최적화한 영양식인 ‘뉴트리케이플러스’를 출시했다고 밝혔다. 기존 사료와 영양제는 비교적 저렴한 곡물을 주원료로 사용하지만 뉴트리케어플러스는 방부제, 항생제...",
+   "url": "http://www.lawissue.co.kr/view.php?ud=20161014100308120260501_12",
+   "published": "2016-10-14",
+   "firstSeen": "2026-12-14",
+   "date": "2016-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "단백질"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "items": [
+  {
+   "id": "8f0b084f042ba1e577cbe5d3af83b5466b67fafc",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, ‘2월 기적의 쇼핑 프로모션’…주말마다 할인+적립",
+   "desc": "5일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 ‘데이즈온 프로바이오틱스FOS트리플’을 방송한다. ‘데이즈온 프로바이오틱스FOS트리플’에는...",
+   "url": "https://www.news2day.co.kr/article/20220204500103",
+   "published": "2022-02-05",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립"
+   ],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "faf14c35f4e6810c393201c4be126ddf9956ff97",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, '범상치 않은 주말 2월 기적의 쇼핑' 행사",
+   "desc": "5일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 '데이즈온 프로바이오틱스FOS트리플'을 방송한다. '데이즈온 프로바이오틱스FOS트리플'에는 대장을 위한...",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=203756",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "90dc62091ff45385365d99fd73175ff0b3561d55",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[유통 단신] NS홈쇼핑, 마켓컬리, bhc, 뉴트리",
+   "desc": "5일 오전 6시는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 '데이즈온 프로바이오틱스FOS트리플'을 방송한다. 같은 날 오전 7시 15분에는 '데이즈온 금은화추출물'을...",
+   "url": "http://www.wolyo.co.kr/news/articleView.html?idxno=201176",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "1ba8fc7aef3a3f94f71915e7a4bb976ca4e3c527",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, ‘2월 기적의 쇼핑’ 프로모션… 주말마다 혜택",
+   "desc": "5일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 ‘데이즈온 프로바이오틱스FOS트리플’을 방송한다. 오전 7시 15분에는 ‘데이즈온 금은화추출물’을...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2022/02/04/2022020400056.html",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "2e569f96462352c9459df25a3e8dbd43e0209433",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, '범상치 않은 주말 2월 기적의 쇼핑' 진행",
+   "desc": "5일에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 '데이즈온 프로바이오틱스FOS트리플'을 방송한다. '데이즈온 프로바이오틱스FOS트리플'에는 대장을 위한 비피더스균...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=88183",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "e12e5bde8a06c0ff2ccbbfa84647ba9f1c0d7e44",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[라이센스 유통 PICK] NS홈쇼핑·다이슨·바디프랜드 外",
+   "desc": "일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 '데이즈온 프로바이오틱스FOS트리플'을 방송한다. 같은 날 오전 7시 15분에는 '데이즈온 금은화추출물'을...",
+   "url": "http://www.lcnews.co.kr/news/articleView.html?idxno=29817",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "0dbe1f9bcd62611aa50f29de874952fa4306b96d",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, 건강기능식품 중심 할인·적립 이벤트 진행",
+   "desc": "특히 오는 5일과 6일 주말 '데이즈온 프로바이오틱스FOS트리플', '데이즈온 금은화추출물', '닥터린 초임계알티지오메가3', '면역88 골드', '정관장 홍삼진고' 등 면역력 강화를 돕는 건강기능식품이 집중 편성돼 있어...",
+   "url": "http://news.mt.co.kr/mtview.php?no=2022020408133845920",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "할인",
+    "이벤트",
+    "적립"
+   ],
+   "products": [
+    "프로바이오틱스",
+    "오메가3",
+    "홍삼"
+   ]
+  },
+  {
+   "id": "a350fc165a44b715d8cf35abf6c33914c756f5aa",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "건강한 몸 관리 위한 유통가 기획전 눈길",
+   "desc": "'데이즈온 프로바이오틱스FOS트리플', '데이즈온 금은화추출물', '닥터린 초임계알티지오메가3', '면역88 골드', '정관장 홍삼진고' 등이 대표적이다. NS홈쇼핑 관계자는 \"새롭게 한해를 시작하며 건강을 기원하고 다짐하는...",
+   "url": "http://www.ezyeconomy.com/news/articleView.html?idxno=116176",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "기획전"
+   ],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "오메가3",
+    "홍삼"
+   ]
+  },
+  {
+   "id": "9399ba444abdd1de4a4c20113b037edb93f700fb",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, ‘범상치 않은 주말 2월 기적의 쇼핑’ 프로모션 진행",
+   "desc": "5일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 ‘데이즈온 프로바이오틱스FOS트리플’을 방송한다. ‘데이즈온 프로바이오틱스FOS트리플’에는 대장을...",
+   "url": "http://www.cooknchefnews.com/news/view/1065578588564628",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "3e258d2bd5d5af2d5ef35344e870abf1bdad9d78",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[소비자 럭키데이] 티몬 '해외직구 건강식품 대전' 외",
+   "desc": "이 기간에는 '데이즈온 프로바이오틱스FOS트리플' '데이즈온 금은화추출물' '닥터린 초임계알티지오메가3' '면역88 골드' '정관장 홍삼진고' 제품을 판매한다. 이마트는 프리미엄 TV, 간편 먹거리 중심의 할인 행사를...",
+   "url": "http://www.womentimes.co.kr/news/articleView.html?idxno=55122",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "프로바이오틱스",
+    "오메가3",
+    "홍삼"
+   ]
+  },
+  {
+   "id": "b3885ece2bd641b6189e7e12e73f5c8f9f054cdd",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, '범상치 않은 주말 2월 기적의 쇼핑' 프로모션",
+   "desc": "5일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 ‘데이즈온 프로바이오틱스FOS트리플’을 방송한다. 같은 날 오전 7시 15분에는 ‘데이즈온...",
+   "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01830246632227240",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "0ba7a73406dc0b2625739fed2c1ca405f9fff0ed",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, '범상치 않은 주말 2월 기적의 쇼핑' 프로모션 진행",
+   "desc": "5일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 '데이즈온 프로바이오틱스FOS트리플'을 방송한다. '데이즈온 프로바이오틱스FOS트리플'에는 대장을 위한...",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=231449",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  },
+  {
+   "id": "f494ccd3899228cd5e9a7ee60305d41ad178bb27",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, 주말 지갑·건강 챙기는 '범상치 않은 주말 기적의 쇼핑' 진행",
+   "desc": "오는 5일 오전 6시 ‘데이즈온 프로바이오틱스FOS트리플’ 방송을 시작으로 ‘데이즈온 금은화추출물’, ‘닥터린 초임계알티지오메가3’를 선보일 예정이다. 6일부터는 ‘면역88 골드’, ‘정관장 홍삼진고’를...",
+   "url": "http://www.thekpm.com/view.php?ud=2022020408593395040cf1bdc2da_17",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "오메가3",
+    "홍삼"
+   ]
+  },
+  {
+   "id": "29ca273ce7bcfa7b18d15c2f1bd6434fbe57a6dc",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "NS홈쇼핑, '주말 2월 기적의 쇼핑' 프로모션 진행",
+   "desc": "5일 오전 6시에는 프리바이오틱스FOS(프락토올리고당), 프로바이오틱스, 아연 등 3가지 기능성 성분이 들어간 '데이즈온 프로바이오틱스FOS트리플'을 방송한다. NS홈쇼핑 관계자는 \"새롭게 한해를 시작하며 건강을...",
+   "url": "http://www.newspim.com/news/view/20220204000043",
+   "published": "2022-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2022-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "프로바이오틱스",
+    "아연"
+   ]
+  }
+ ]
+}

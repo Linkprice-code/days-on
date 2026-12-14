@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "56c4d72742df955f694dd15bcce26e06edd773b9",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, ‘유기농 NFC 야생 빌베리 100%’ 출시…”물∙설탕 없이 원물 ...",
+   "desc": "건강식품 브랜드 닥터린이 유기농 야생 빌베리를 그대로 담은 ‘유기농NFC 야생 빌베리 100%’를 출시했다.... 닥터린 ‘유기농NFC 야생 빌베리 100%’는 청정 자연에서 자란 유기농 야생 빌베리를 엄선해 사용했다. 채취...",
+   "url": "https://www.koreadaily.com/article/20260625020042191",
+   "published": "2026-06-25",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "45f7fb49d29eaa6a256376c13f301f4de2c1ee68",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "“모발·피부 건강 한번에”…닥터린, ‘저분자 모발 콜라겐 플러스’ ...",
+   "desc": "건강식품 브랜드 닥터린이 모발과 피부 건강을 함께 챙길 수 있는 ‘저분자 모발 콜라겐 플러스’를... ▲ 사진제공 : 닥터린 주원료인 저분자콜라겐펩타이드는 식약처로부터 모발 윤기 및 탄력 개선, 피부 보습...",
+   "url": "https://www.socialvalue.kr/news/view/1065610557947089",
+   "published": "2026-06-19",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-19",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [
+    "식약처"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "17effabc3deb103c8d8957f95011383c8c40286e",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린 '파라다이스그레인 버닝' 재입고 10일 만에 3차 물량 완판",
+   "desc": "닥터린 '파라다이스그레인 버닝' [사진제공=닥터린] 건강식품 브랜드 닥터린은 '파라다이스그레인 버닝'이 1·2차 물량 완판에 이어 재입고 10일 만에 3차 물량까지 완판됐다고 밝혔다. 닥터린에 따르면 해당 제품은 출시...",
+   "url": "http://www.bokuennews.com/news/article.html?no=280090",
+   "published": "2026-06-19",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f601de897dde86a575f2e0f860d7d1839a7890f2",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, '하이퍼셀 알티지(rTG) 오메가3' 2종 누적 판매량 330만 박스 돌...",
+   "desc": "건강식품 브랜드 닥터린은 '하이퍼셀 알티지(rTG) 오메가3' 2종의 누적 판매량이 330만 박스를 돌파했다고 17일 밝혔다. 닥터린 측에 따르면 이번 누적 판매량은 '하이퍼셀 알티지 오메가3'와 '하이퍼셀 알티지 오메가3...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=288246",
+   "published": "2026-06-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "오메가3"
+   ]
+  },
+  {
+   "id": "bbe101e1a73e252a015648551ef15615abfe6c6c",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "앨리스랩, ‘2026 충북약사 팜페어’ 참가",
+   "desc": "앨리스랩은 뉴트리코어, 닥터린, 참다한 홍삼 등 주류 건기식 브랜드를 인큐베이팅하며 12년간 원료 소싱 및 제조 인프라를 다져온 ㈜트래디스바이오의 기술적 자산을 바탕으로 출범한 브랜드다. 플랫폼의 확장 지표...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202606150114",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "홍삼"
+   ]
+  },
+  {
+   "id": "4028eb20c7e31edaaa389097bfedfbc93e74b0a2",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "앨리스랩, 충북약사 팜페어 참가… 약사들과 현장 소통",
+   "desc": "트래디스바이오는 뉴트리코어, 닥터린, 참다한 홍삼 등의 브랜드 운영 경험을 바탕으로 앨리스랩을 선보였다. 현재 앨리스랩은 약사 대상 교육 프로그램과 제품 공급 체계를 운영하고 있으며, 약사 네트워크를...",
+   "url": "http://www.e2news.com/news/articleView.html?idxno=331364",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "홍삼"
+   ]
+  },
+  {
+   "id": "afd96b605661569aeff8db69145bea0a7d577e65",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "앨리스랩, 충북약사 팜페어 참가… 약국 전용 브랜드 입지 강화",
+   "desc": "㈜트래디스바이오는 뉴트리코어, 닥터린, 참다한 홍삼 등을 운영하며 축적한 시장 경험을 바탕으로 앨리스랩을 선보였다. 브랜드 론칭 이후 약사 네트워크를 구축하며 약국 시장 내 활동을 이어가고 있다. 이번...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=83138",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "홍삼"
+   ]
+  },
+  {
+   "id": "cd41ba7d7cf9319ddaeb4d602e333a7028e8eb98",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, 순도 85%로 높인 '두뇌엔 PS 포스파티딜세린 올인원' 리뉴얼 출...",
+   "desc": "사진제공=닥터린 건강식품 브랜드 닥터린이 포스파티딜세린의 순도를 한 단계 높인 '두뇌엔 PS 포스파티딜세린 올인원'을 리뉴얼 출시했다고 밝혔다. 포스파티딜세린은 식품의약품안전처로부터 '노화로 인해 저하된...",
+   "url": "http://www.hortitimes.com/news/articleView.html?idxno=34151",
+   "published": "2026-06-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "d97c0d05a6473146258489447f4eb7277da19e80",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, '두뇌엔 PS 포스파티딜세린' 리뉴얼 출시",
+   "desc": "건강식품 브랜드 닥터린이 포스파티딜세린 순도를 높인 '두뇌엔 PS 포스파티딜세린 올인원' 리뉴얼 제품을... 닥터린 관계자는 \"이번 리뉴얼은 포스파티딜세린 순도를 85%로 높여 유효 성분 비율과 흡수율까지 고려한...",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=298419",
+   "published": "2026-06-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "38197165fac841c732889af09536e46e85f820b3",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, 국내 최초 식약처 인정 원료 ‘PQQ’ 적용 ‘두뇌엔 PQQ α’ 출...",
+   "desc": "건강식품 브랜드 닥터린이 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있는 건강기능식품 ‘두뇌엔... 닥터린 측은 해당 원료가 미국 FDA GRAS와 캐나다 NHP에 등재된 원료로 해외에서도 안전성 기준을 충족한...",
+   "url": "https://www.newsam.co.kr/news/article.html?no=43139",
+   "published": "2026-06-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-05",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [
+    "식약처"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "d4249621b2687328f44f0c0e83e9a20fda4bea8a",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, 식물성 비타민C 담은 '그린 아세로라C' 출시",
+   "desc": "건강식품 브랜드 닥터린이 신제품 '그린 아세로라C'를 출시했다고 밝혔다. '그린 아세로라C'는 브라질산... 닥터린 측에 따르면 미숙 상태의 그린 아세로라는 비타민C 함량이 빨갛게 익은 아세로라와 비교해 비타민C...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=50777",
+   "published": "2026-06-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "비타민C"
+   ]
+  },
+  {
+   "id": "41d4e8de08d4bc961a238708b66ec9b27c06b1a1",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "우리 농산물 앙증맞게, 넷마블 '쿵야' 농협 홍보대사로 위촉",
+   "desc": "이번 농협과의 협업 외에도 MNB는 CJ제일제당과 GS25 편의점, 보령 '용각산쿨', 에스엘바이오텍 '뉴트리코어' 등 여러 브랜드와 컬래버레이션했다. 최근에는 프로야구단 두산 베어즈와 브랜드 데이 행사를 선보였으며 일본...",
+   "url": "https://www.g-enews.com/view.php?ud=202606301612403954c5fa75ef86_1",
+   "published": "2026-06-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "4550546aaaf75d884c9610620f8369cbfe16cd17",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "뉴트리코어, ‘유기농 NFC 야생 빌베리’ 출시…”원물 통째로 착즙”",
+   "desc": "자연주의 비타민 브랜드 뉴트리코어가 신제품 ‘유기농 NFC 야생 빌베리’를 출시했다. mso-ascii-theme... mso-hansi-theme-font:minor-fareast\"> 사진제공 : 뉴트리코어 빌베리는 유럽에서 오랜 기간 전통적으로...",
+   "url": "https://hbnpress.com/news/view/1065618457392299",
+   "published": "2026-06-26",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "f2bb6e00ba33a0835d23d1c9b193e03378936de5",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "뉴트리코어, ‘파라다이스 그레인 핏’ 출시",
+   "desc": "이미지=뉴트리코어 자연주의 비타민 브랜드 뉴트리코어가 신제품 ‘파라다이스 그레인 핏’을 출시했다고 17일 밝혔다. 브랜드에 따르면 뉴트리코어의 ‘파라다이스 그레인 핏’은 서아프리카에서 생산된 그레인...",
+   "url": "http://www.segyebiz.com/newsView/20260617513898?OutUrl=naver",
+   "published": "2026-06-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "fdc63ea112f50b1485123a2fb194e402ce2c8270",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "앨리스랩, ‘2026 충북약사 팜페어’ 참가",
+   "desc": "앨리스랩은 뉴트리코어, 닥터린, 참다한 홍삼 등 주류 건기식 브랜드를 인큐베이팅하며 12년간 원료 소싱 및 제조 인프라를 다져온 ㈜트래디스바이오의 기술적 자산을 바탕으로 출범한 브랜드다. 플랫폼의 확장 지표...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202606150114",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "홍삼"
+   ]
+  },
+  {
+   "id": "1c96c865738ad986af85a7add6f302d724a8055e",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "앨리스랩, 충북약사 팜페어 참가… 약사들과 현장 소통",
+   "desc": "트래디스바이오는 뉴트리코어, 닥터린, 참다한 홍삼 등의 브랜드 운영 경험을 바탕으로 앨리스랩을 선보였다. 현재 앨리스랩은 약사 대상 교육 프로그램과 제품 공급 체계를 운영하고 있으며, 약사 네트워크를...",
+   "url": "http://www.e2news.com/news/articleView.html?idxno=331364",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "홍삼"
+   ]
+  },
+  {
+   "id": "2d28fb3bbd7bdd314c8975dfb0f98b0eb64fcc8d",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "앨리스랩, 충북약사 팜페어 참가… 약국 전용 브랜드 입지 강화",
+   "desc": "㈜트래디스바이오는 뉴트리코어, 닥터린, 참다한 홍삼 등을 운영하며 축적한 시장 경험을 바탕으로 앨리스랩을 선보였다. 브랜드 론칭 이후 약사 네트워크를 구축하며 약국 시장 내 활동을 이어가고 있다. 이번...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=83138",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "홍삼"
+   ]
+  },
+  {
+   "id": "e035e3f7dda80d91f4f6dd0df7495e2de2b73902",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "뉴트리코어, 모발∙피부 건강 3중 기능성 '저분자 모발 콜라겐' 출시",
+   "desc": "자연주의 비타민 브랜드 뉴트리코어가 모발과 피부 건강을 함께 관리할 수 있는 건강기능식품 '저분자 모발... 뉴트리코어 관계자는 \"모발과 피부는 모두 콜라겐, 단백질 등 다양한 영양소와 밀접하게 관련돼 있어 함께...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=51081",
+   "published": "2026-06-11",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "콜라겐",
+    "단백질"
+   ]
+  },
+  {
+   "id": "f2c5a12c73d3fe321da7bc8ba635f228c110f9f8",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "뉴트리코어, PQQ 적용 건강기능식품 '두뇌엔 PQQ 프리미엄' 출시",
+   "desc": "자연주의 비타민 브랜드 뉴트리코어가 노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있는... 원료라고 뉴트리코어 측은 설명했다. PQQ 원료의 인지기능 개선 관련 기능성은 인체적용시험을 통해 확인됐다. 전보다...",
+   "url": "http://www.e2news.com/news/articleView.html?idxno=331097",
+   "published": "2026-06-06",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-06",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "41eada27a6dcc73473de0403c72f5d1baa76b3a4",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, 체내 흡수율 고려한 '리포좀 영국산 비타민C 500' 출시",
+   "desc": "건강기능식품 전문 브랜드 내츄럴플러스가 체내 흡수율을 위해 리포좀 기술을 적용한 '리포좀 영국산 비타민C 500'을 선보였다고 30일 밝혔다. 이번 신제품은 체내 높은 흡수율을 고려해 글로벌 원료 기업 DSM 사의...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=288680",
+   "published": "2026-06-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "비타민C"
+   ]
+  },
+  {
+   "id": "c6ca66320fca88ac2d93131489be145feaf595b3",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "매일 아침 톡! 다양한 블렌딩으로 즐기는 올리브 샷 시대",
+   "desc": "내츄럴플러스는 유기농 엑스트라버진 올리브오일 스틱과 레몬즙 또는 토마토즙 스틱을 세트로 구성해, 사용자가 직접 블렌딩할 수 있는 방식을 제안한다. 두 포를 함께 섭취하거나 샐러드, 요거트, 탄산수에 더해 간단한...",
+   "url": "https://www.chosun.com/special/boutique/boutique-beauty/2026/06/15/K4F5HCH3ABC7XMLN4HHZBMZBUU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "1846b67fbbc5eb64e343dc2c05a48aef1e03f2f8",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, 오메가3 라인업 확대…‘초임계 알티지 오메가3 플러스 ...",
+   "desc": "사진=내츄럴플러스 건강기능식품 전문 브랜드 내츄럴플러스가 ‘초임계 알티지 오메가3 플러스 비타민D&E 식물성캡슐’을 출시하며 오메가3 라인업 강화에 나섰다고 9일 밝혔다. 업체에 따르면 이번 신제품은 하루...",
+   "url": "http://www.segyebiz.com/newsView/20260608507777?OutUrl=naver",
+   "published": "2026-06-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "f3b936d9400759bc08cccce6771b7faf6db80522",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, 마그네슘 2종 출시 기념 프로모션 진행",
+   "desc": "건강기능식품 전문 브랜드 내츄럴플러스가 마그네슘 2종 출시를 기념해 1일부터 14일까지 특별 프로모션을 진행한다. 이번 행사에서는 ▲액상 글루콘산 마그네슘 스피드샷 ▲맥스 마그네슘 플러스 비타민B 등 신제품...",
+   "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=73119",
+   "published": "2026-06-01",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "b70360f09656f8e4561e485605b55e2f164fc072",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, '덴티프로 구강유산균' 출시",
+   "desc": "지엔엠라이프의 헬스케어 전문 브랜드 'GNM자연의품격'이 구강 유래 특허 균주를 적용한 '덴티프로 구강유산균'을 새롭게 선보였다. 이번 신제품은 구강 유래 유산균 1종과 구강 특허 유산균 4종을 엄선하여 배합했다....",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=51704",
+   "published": "2026-06-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "유산균"
+   ]
+  },
+  {
+   "id": "e8e34de4f0051ea975a64c21363730ad6061cae4",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "대원헬스케어 '밀크씨슬' 함량 기준 부적합 회수 조치",
+   "desc": "건강기능식품 OEM·ODM 전문 제조업체 대원헬스케어는 GNM자연의품격, 대원제약, 보령컨슈머헬스케어, 종근당, 일양약품, 코오롱제약 등 다수의 제약·헬스케어 브랜드와 거래 관계를 맺고 있다. 식약처 관계자는 \"해당...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=243173",
+   "published": "2026-06-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-02",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "회수",
+    "식약처"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "밀크씨슬"
+   ]
+  },
+  {
+   "id": "752a4c7d56a0a96b5df65646f60b355c3d911b30",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, 7일 간 ‘네이버 슈퍼적립 위크’ 프로모션 진행",
+   "desc": "헬스케어 전문 브랜드 GNM자연의품격이 6월 1일부터 7일까지 네이버 브랜드스토어에서 ‘네이버 슈퍼적립 위크’ 프로모션을 진행한다. 이번 행사는 단 7일간 진행되는 특별 기획전으로, 모든 회원에게 3% 적립 혜택을...",
+   "url": "https://www.edaily.co.kr/news/newspath.asp?newsid=02492806645477456",
+   "published": "2026-06-01",
+   "firstSeen": "2026-12-14",
+   "date": "2026-06-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "기획전"
+   ],
+   "promo": [
+    "적립",
+    "%"
+   ],
+   "products": []
+  }
+ ]
+}

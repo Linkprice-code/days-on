@@ -1,0 +1,1175 @@
+{
+ "items": [
+  {
+   "id": "5f4317c9375c7197a8a208600dff127f7a50b0ba",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "유명 영양제 알고보니 '짝퉁'…어떻게 구분하나?",
+   "desc": "[사진=식품의약품안전처, 지식재산처] 이미 유통된 제품은 고려은단 멀티비타민 올인원 8천374개, 닥터린 초임계 비타민 K2 684개, 댄프스 덴마크 유산균 이야기 3만4천444개였습니다. 여기에 창고에서 압수된 댄프스 제품...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000336459?division=NAVER",
+   "published": "2026-09-24",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "유산균",
+    "비타민",
+    "멀티비타민"
+   ]
+  },
+  {
+   "id": "32222c560eee869f1d37193c2aee4cac6ff405d0",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, '액상 젖산 마그네슘 스피드 샷' 출시",
+   "desc": "닥터린이 마그네슘과 비타민B군을 한 병에 담은 액상형 건강기능식품 '액상 젖산 마그네슘 스피드 샷'을... 닥터린은 바쁜 일상 속에서도 마그네슘을 간편하게 보충할 수 있도록 원료와 제형, 부원료 구성까지 고려해 이번...",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=246597",
+   "published": "2026-09-23",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "c5c6c8be5725e565407e777f8d60cf86da02c8ef",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "고려은단·덴프스 ‘짝퉁’ 4만 3500개 팔렸다",
+   "desc": "적발된 건기식은 ‘고려은단 멀티비타민 올인원’ 8374개, ‘닥터린 초임계 비타민 K2’ 682개, ‘덴프스 덴마크 유산균 이야기’ 3만 4444개 등이다. 창고에서 압수된 덴프스 제품 1531개까지 합치면 가짜 건기식은 총...",
+   "url": "https://www.sedaily.com/article/20092186?ref=naver",
+   "published": "2026-09-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-18",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "적발"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "유산균",
+    "비타민",
+    "멀티비타민"
+   ]
+  },
+  {
+   "id": "fff08b59592a699ccd78a4a028cd1766d945f4c0",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "셀라딕스·가히·고려은단 비타민 등 짝퉁…쿠팡·네이버서 45억원 유통",
+   "desc": "고려은단 멀티비타민 올인원은 8374개, 닥터린 초임계 비타민 K2는 682개가 판매됐으며 덴프스 덴마크 유산균 이야기는 3만4444개가 시장에 풀렸다. 건강기능식품 위조품은 총 4만5031개로 이 가운데 4만3500개가 유통됐다....",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2118291",
+   "published": "2026-09-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "유산균",
+    "비타민",
+    "멀티비타민"
+   ]
+  },
+  {
+   "id": "52d3b70896e5578b3dadff91bf02809377c04f2f",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, 스틱 이어 유리병 '유기농 레드와인 비니거 100 300ml' 출시",
+   "desc": "건강식품 브랜드 닥터린은 신제품 '유기농 레드와인 비니거 100 300ml'를 출시했다고 밝혔다. 이번 신제품은 닥터린의 '유기농 레드와인 비니거 100' 스틱 제품이 누적 판매량 10만 포를 돌파하는 등 소비자들의 호응을 얻은...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=54065",
+   "published": "2026-09-03",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b541b1d9b1b91bd2a46121e10abe2cc68fc252e0",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린 '파라다이스그레인버닝', 출시 4개월 만에 누적 판매량 36,000박스...",
+   "desc": "건강식품 브랜드 닥터린은 '파라다이스그레인 버닝'이 출시 4개월 만에 자사몰, 네이버 스마트스토어, 쿠팡 등 주요 판매 채널에서 누적 판매량 36,000박스를 돌파했다고 밝혔다. 닥터린에 따르면 해당 제품은 서아프리카...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=54064",
+   "published": "2026-09-03",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "10493cd20d4fc2c801ef444e61a071dc2b925d98",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린 '유기농 레드와인 비니거 100', 출시 2개월 만에 누적 판매량 10...",
+   "desc": "건강식품 브랜드 닥터린은 '유기농 레드와인 비니거 100'이 출시 두 달 만에 누적 판매량 10만 포를 돌파했다고 밝혔다. 닥터린에 따르면 해당 제품은 전통 방식으로 숙성한 유기농 레드와인 비니거를 간편하게 섭취할 수...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=53929",
+   "published": "2026-09-01",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "a98076e1cba655220affed0b841c6bc932d81f5b",
+   "brand": "bionlab",
+   "source": "naver_news",
+   "title": "바이온랩, 함량 2배 높인 '파라다이스그레인 버닝 2X' 리뉴얼 출시",
+   "desc": "건강식품 브랜드 '바이온랩(Bion Lab.)'이 파라다이스그레인 함량을 기존 제품 대비 2배 높인... 특히 바이온랩은 파라다이스그레인 제품을 선택할 때 제품명에 표기된 원료명뿐 아니라 실제 순수 파라다이스그레인...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=54261",
+   "published": "2026-09-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "631c62de231461740deb21c096f99923d4626157",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "[바이온랩] 파라다이스그레인 효능·6-파라돌 궁금해서 사본 버닝 2X....",
+   "desc": "궁금해서 검색해보니 예전에 일전에 샀던 멜라엠을 판매하는 바이온랩에서도 파라다이스그레인 제품을 팔더라구요. 가격도 한번 구매해볼 만해서 9월 11일 쿠팡에서 바이온랩 파라다이스그레인 버닝 2X를 18...",
+   "url": "https://blog.naver.com/malza_sw/224426120443",
+   "published": "2026-09-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "말자언니네"
+   }
+  },
+  {
+   "id": "c3e9b1c00cd20b0e174c947b920e6efae3c160fa",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 가격 효능 차이점, 후회 없는 선택법",
+   "desc": "바이온랩은 1일 섭취량 기준 순수 파라다이스그레인 500mg을 함유한 '파라다이스그레인 버닝 2X'를... 예를 들어 바이온랩의 '파라다이스그레인 버닝 2X'는 1일 섭취량 기준 500mg의 순수 파라다이스그레인을...",
+   "url": "https://blog.naver.com/jiyeon_health/224423970025",
+   "published": "2026-09-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "5fd8354e88c35bdd094910a2e51ff51b074836c6",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능·부작용, 파라다이스 그레인 제대로 먹는법....",
+   "desc": "실제로 위마다는 기존 단일 원료 중심이던 파라다이스그레인 제품에 알파-시클로덱스트린과 귀리 식이섬유인 베타글루칸을 추가한 리뉴얼 제품을 선보였고, 바이온랩은 함량을 기존 대비 2배로 높인 리뉴얼...",
+   "url": "https://blog.naver.com/ty-story1979/224426286205",
+   "published": "2026-09-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-29",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "샤인엘 건강노트"
+   }
+  },
+  {
+   "id": "230bdb466acab62e7f090a46b3902ae88a391aa2",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "바이온랩 파라다이스그레인 버닝 2X 내돈내산 후기, 점심 먹고 하루 ....",
+   "desc": "나름대로 여러가지 제품 꼼꼼히 비교해보다가 바이온랩... 바이온랩 상세페이지에는 하루 섭취량인 2정에 순수 파라다이스그레인... 제가 구매한 바이온랩 파라다이스그레인 제품은 다른 성분이 섞인 복합물이...",
+   "url": "https://blog.naver.com/ggooll_/224426160643",
+   "published": "2026-09-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "웰니스 성분백과"
+   }
+  },
+  {
+   "id": "5b0384a765ff284be283c1aef15afef3f8ce7d9a",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 1세대 2세대 차이점 효능 비교",
+   "desc": "예를 들어 바이온랩은 1일 섭취량 기준 순수 파라다이스그레인 500mg을 함유한 '파라다이스그레인 버닝 2X'를 리뉴얼 출시하여 고함량의 6-파라돌을 제공한다. 또한, 닥터린의 '파라다이스그레인 버닝'은 출시...",
+   "url": "https://blog.naver.com/sweetja0110/224425205436",
+   "published": "2026-09-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "술따라 여행다니는 다이나믹 소주탱크"
+   }
+  },
+  {
+   "id": "61f8858ada6873295f9f6be4f92c43f7fed43688",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용 총정리, 브랜드마다 함량 왜 다를까",
+   "desc": "하고, 바이온랩은 함량을 2배로 높인 리뉴얼 제품을 새로 내놨고... 그래서 새김온, 바이온랩, 퍼니트처럼 서로 다른 회사가 각자... 예를 들어 바이온랩의 버닝2X는 1일 섭취량 기준 순수 파라다이스그레인...",
+   "url": "https://blog.naver.com/ladisu/224425090267",
+   "published": "2026-09-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-28",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "라디슈의 행복레시피"
+   }
+  },
+  {
+   "id": "077fdd5c78b7f3c96f4b0b992e00b809c6c669cc",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용 총정리, 이름 같아도 성분표는 꼭 확....",
+   "desc": "최근에는 새김온, 바이온랩, 퍼니트, 닥터린, 코어데이즈, 위마다, 비비랩까지 이름만 대면 알만한 건강식품 브랜드들이 줄줄이 파라다이스그레인 관련 제품을 새로 내놓거나 리뉴얼했습니다. 특정 브랜드...",
+   "url": "https://blog.naver.com/betabella/224424806123",
+   "published": "2026-09-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-28",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "벨라푸드맛집"
+   }
+  },
+  {
+   "id": "ef7ca9185501275b6edd7a6e66a36e744fc2e2af",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용 하루 섭취량까지 한번에 정리",
+   "desc": "최근 몇 달 사이 바이온랩의 '파라다이스그레인 버닝 2X', 위마다의... 예를 들어 바이온랩의 버닝 2X는 1일 섭취량 기준 순수... 브랜드/제품 핵심 배합 특징 바이온랩 버닝 2X 순수 파라다이스그레인 고함량...",
+   "url": "https://blog.naver.com/psalm923/224424686300",
+   "published": "2026-09-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-28",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "건강지킴이블로그"
+   }
+  },
+  {
+   "id": "355f3001a5dead5191a9c3e0e2d0dabd0c8545f5",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용, 버닝 제품 고르기 전에 꼭 확인하....",
+   "desc": "새김온이 파라다이스그레인 추출물 관련 특허를 잇달아 출원했고, 바이온랩은 함량을 기존 대비 두 배... 6만 박스 판매 제품 표시 기준 확인 필요 파라다이스그레인 버닝 2X(바이온랩) 기존 대비 함량 2배로...",
+   "url": "https://blog.naver.com/emaster2390/224423962498",
+   "published": "2026-09-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-27",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "Health-Up Store"
+   }
+  },
+  {
+   "id": "ba47cac961dac936aad29c97b55440150721758c",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능·부작용부터 2세대 제품 차이까지 사기 전에....",
+   "desc": "퍼니트의 '파라다이스그레인 버닝업', 바이온랩의 '버닝2X... 퍼니트, 바이온랩, 닥터린, 코어데이즈 같은 브랜드가 각자 다른 이름을... 바이온랩은 리뉴얼하면서 1일 섭취량 기준으로 순수 파라다이스그레인...",
+   "url": "https://blog.naver.com/tingple/224423603989",
+   "published": "2026-09-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-27",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "맛집블로그, 플이네 자유로그"
+   }
+  },
+  {
+   "id": "96a606c01d95b0a10539806c6b34e7f25dabd73a",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용, 버닝컷과 플러스 차이까지 총정리",
+   "desc": "최근에는 닥터린, 비비랩, 코어데이즈, 위마다, 바이온랩 같은 여러 건강식품 브랜드가 앞다퉈 관련... 실제로 바이온랩의 버닝 2X 제품은 1일 섭취량 기준 순수 파라다이스그레인 500mg을 담아 기존 제품 대비...",
+   "url": "https://blog.naver.com/p-iron/224422764824",
+   "published": "2026-09-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-27",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "지금 이거 봤어? by 파이"
+   }
+  },
+  {
+   "id": "61fc514519e8fd591d0eb862710ead4a7d5ef8ce",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용 및 6-파라돌 체지방 관리 핵심 정리",
+   "desc": "새김온 vs 바이온랩, 어떤 제품을 선택할까? 현재 시장에서 가장 인지도 높은 제품은 새김온과 바이온랩의 제품들입니다. 각각의 특징을... 바이온랩 버닝 2X 제품의 경우 추출물 함량을 500mg까지 높여 고함량을...",
+   "url": "https://blog.naver.com/wmkji/224423242136",
+   "published": "2026-09-26",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-26",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "세상속으로"
+   }
+  },
+  {
+   "id": "a50dad6b65dc509464ba910e963565ae7495c1d6",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "다이어트 보조제 파라다이스 그레인 효능 진짜일까?",
+   "desc": "닥터린, 바이온랩, 퍼니트, 코어데이즈, 비비랩 같은 건강기능식품 브랜드들이 비슷한 시기에... 바이온랩처럼 1일 섭취량 기준 500mg을 담아 함량을 강조하는 제품도 있고, 부원료 다양성을 앞세우는 제품도...",
+   "url": "https://blog.naver.com/songam27/224422867760",
+   "published": "2026-09-26",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "다이어트"
+   ],
+   "extra": {
+    "blog": "보통사람들이 살아가는 평범한 이야기"
+   }
+  },
+  {
+   "id": "33f4b8485fad26efa575025f39febfafd7e03e57",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 버닝·버닝컷 이름 다른 이유, 효능 부작용까지 ....",
+   "desc": "바로 파라다이스그레인인데요, 최근 몇 달 새 새김온, 바이온랩, 퍼니트, 닥터린, 코어데이즈, 위마다... 실제로 바이온랩은 기존 제품보다 함량을 2배 높인 버전을 버닝 2X라는 이름으로 리뉴얼 출시했고...",
+   "url": "https://blog.naver.com/stayal8/224422794685",
+   "published": "2026-09-26",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-26",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "지금은 뭐가 떠?"
+   }
+  },
+  {
+   "id": "3088da167a8f8564aa4d684d75e62fcb62d57197",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "요즘 다이어트 커뮤니티서 난리난 파라다이스그레인, 효능 진짜일....",
+   "desc": "실제로 새김온, 바이온랩, 닥터린, 퍼니트, 코어데이즈, 위마다... 내놨고, 바이온랩은 함량을 기존 대비 2배로 높인 제품을 리뉴얼... 예를 들어 바이온랩의 리뉴얼 제품은 1일 섭취량 기준 순수 파라다이스그레인...",
+   "url": "https://blog.naver.com/akaedu1/224422354617",
+   "published": "2026-09-25",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [
+    "다이어트"
+   ],
+   "extra": {
+    "blog": "웰니스에디"
+   }
+  },
+  {
+   "id": "9803a0503d350679b2623f948101c1b2d84b4580",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 가격 비교, 브랜드별 할인 조건과 구매처 정리",
+   "desc": "바이온랩이 함량을 두 배로 높인 리뉴얼 제품을 내놨고, 새김온은 신제품과 함께 관련 특허를 추가로... 운영 바이온랩 버닝 2X 1일 500mg 가격 미확인 비비랩 쇼핑 노출에는 1개입당 294원이라는 환산가도 함께...",
+   "url": "https://blog.naver.com/jodalinfo/224422360925",
+   "published": "2026-09-25",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "리뉴얼"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "조달정보닷컴"
+   }
+  },
+  {
+   "id": "eb2baee92257f220ef9511fea7eafbf1d39d334f",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 2세대 차이? 제품 비교 선택 가이드",
+   "desc": "닥터린의 '파라다이스그레인 버닝'은 출시 4개월 만에 누적 판매량 36,000박스를 돌파했으며, 바이온랩은 순수 파라다이스그레인 500mg을 함유한 '파라다이스그레인 버닝 2X'를 리뉴얼 출시했다. 제품에 함유된...",
+   "url": "https://blog.naver.com/jiyeon_health/224417917302",
+   "published": "2026-09-23",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "1c3532e7a54d3da56ba7cecb32ac4c3f3747bff7",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "굶지 않고 뺀다는 파라다이스그레인, 효능·부작용·먹는법 총정리",
+   "desc": "바이온랩, 닥터린, 코어데이즈, 위마다, 비비랩, 퍼니트 같은 건강식품 브랜드들이 올해 들어 줄줄이... 바이온랩의 파라다이스그레인 버닝 2X는 1일 섭취량 기준 순수 파라다이스그레인 500mg을 담았고, 한...",
+   "url": "https://blog.naver.com/smallroutinelab/224418603754",
+   "published": "2026-09-21",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-21",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "작은 루틴 연구소"
+   }
+  },
+  {
+   "id": "81c1fb8d3332c9b36084aab0ea5473b47c301f96",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 2세대, 닥터린 누적 3만6천박스 비결",
+   "desc": "바이온랩의 '파라다이스그레인 버닝 2X'는 1일 섭취량 기준 순수 파라다이스그레인 500mg을 함유한다. 또한 퍼니트는 신제품 '파라다이스 그레인 버닝 업'을 출시했고, 코어데이즈는 파라다이스 그레인을...",
+   "url": "https://blog.naver.com/sweetja0110/224418869102",
+   "published": "2026-09-21",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "술따라 여행다니는 다이나믹 소주탱크"
+   }
+  },
+  {
+   "id": "d53672f9ba28d62458da1aec9619277173712ef2",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용, 직접 먹어보고 2세대까지 총정리해....",
+   "desc": "퍼니트, 바이온랩, 닥터린, 코어데이즈, 비비랩 같은 곳에서 버닝, 부스트, 포스 같은 이름을 붙여 잇달아 출시했습니다. 이렇게 여러 브랜드가 동시에 뛰어드는 걸 보면서 오히려 저는 효능과 부작용부터 꼼꼼히...",
+   "url": "https://blog.naver.com/086676/224418732185",
+   "published": "2026-09-21",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-21",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "Blanc님의블로그"
+   }
+  },
+  {
+   "id": "bf8a0827282e6a3afdaee29dc89badc0f476c3dd",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 진짜일까, 2세대까지 먹는법 총정리",
+   "desc": "최근에는 퍼니트, 바이온랩, 닥터린, 코어데이즈, 비비랩, 위마다 같은 여러 건강기능식품 브랜드가 앞다퉈 파라다이스그레인 원료를 넣은 신제품을 쏟아내고 있습니다. 그만큼 소비자 관심이 커졌다는...",
+   "url": "https://blog.naver.com/ekdms4725/224417496496",
+   "published": "2026-09-20",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "오늘도 생활백서"
+   }
+  },
+  {
+   "id": "85bcecf331e0b089f0469c07a349b403b9a95d67",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능·부작용, 2세대 성분까지 총정리",
+   "desc": "성분표를 봤는데 다 같은 파라다이스그레인이 아니었어요 실제로 최근 몇 달 사이 퍼니트, 바이온랩... 퍼니트는 활력 관리를 강조한 파라다이스 그레인 버닝 업을, 바이온랩은 하루 순수 파라다이스그레인...",
+   "url": "https://blog.naver.com/homepick365/224417530184",
+   "published": "2026-09-20",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-20",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "오늘도 건강한 하루"
+   }
+  },
+  {
+   "id": "ad58ea21e40b19807ad649c723dc0dcc67941ec0",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용, 3만 원대와 6만 원대 가격 차이 나....",
+   "desc": "같은 원료인데 왜 가격이 두 배씩 차이가 날까요 최근 몇 달 사이에만 퍼니트, 바이온랩, 닥터린... 바이온랩의 경우 리뉴얼 제품에서 1일 섭취량 기준 순수 파라다이스그레인 함량을 기존 대비 두 배인 500mg까지...",
+   "url": "https://blog.naver.com/autjc/224416246793",
+   "published": "2026-09-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-18",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "autjc님의 블로그"
+   }
+  },
+  {
+   "id": "2321a16a2e2da38959b209392f1926237edda72c",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 찾아보다 부작용까지 확인, 2세대 제품 비교....",
+   "desc": "퍼니트, 바이온랩, 닥터린, 코어데이즈, 위마다, 비비랩까지 여러 건강기능식품 브랜드가 앞다퉈 관련... 바이온랩은 기존 제품보다 함량을 두 배 높인 버닝2X를 리뉴얼 출시하며 순수 함량 경쟁에 나선...",
+   "url": "https://blog.naver.com/momo_ababy/224414911109",
+   "published": "2026-09-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-18",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "momo_ababy님의 블로그"
+   }
+  },
+  {
+   "id": "29b0a0f8d1b86941495f1360d0c72e2dfedc23c3",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 500mg 함량의 차이",
+   "desc": "브랜드/제품명 최신 업데이트 사항 (2026년 9월 기준) 주요 특징 및 스펙 바이온랩 버닝 2X 2026년 9월 10일... 특히 바이온랩은 순수 파라다이스그레인 함량을 500mg으로 끌어올리며 고함량 트렌드를 주도하는...",
+   "url": "https://blog.naver.com/bareunswim/224415086424",
+   "published": "2026-09-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "바른쉼. Rest Better. Live Better"
+   }
+  },
+  {
+   "id": "db007211ae29a92ddb447730746ed83d2b4a8b66",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인, 열과 에너지의 관계",
+   "desc": "바이온랩 파라다이스그레인 버닝 2X는 1일 섭취량(2정) 당... 바이온랩 파라다이스그레인 버닝 2X는 그레인 오브 파라다이스... 바이온랩 파라다이스그레인 버닝 2X를 통해 내 몸의 에너지...",
+   "url": "https://blog.naver.com/bionlab_official/224406258659",
+   "published": "2026-09-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "BION LAB."
+   }
+  },
+  {
+   "id": "7e353208f3e748a9ab470ee9440a875221cc5e06",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "NMN과 멜라토닌, 노화 연구까지",
+   "desc": "바이온랩 식물성 멜라토닌 NMN 함유 멜라엠은 국내최초... 설계한 바이온랩의 원료입니다. 함량을 확인하실 때는 원료... 바이온랩 멜라엠은 제조사에서 직접 식물성 검사를 완료한 원료만...",
+   "url": "https://blog.naver.com/bionlab_official/224397015359",
+   "published": "2026-09-01",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "BION LAB."
+   }
+  },
+  {
+   "id": "4cdd8a1972f540b8b82b0e8d10df2a91ade7df1e",
+   "brand": "nutrikey",
+   "source": "naver_news",
+   "title": "뉴트리케이, 마포구민 위해 알부민 영양제 5천개 후원",
+   "desc": "㈜뉴트리케이의 추석맞이 후원품 전달식에서 관계자들이 알부민 영양제와 함께 기념촬영을 하고 있다. [사진제공=마포복지재단] 마포복지재단은 추석을 앞두고 ㈜뉴트리케이로부터 알부민 영양제 5000개(1685만원 상당)를...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3709156",
+   "published": "2026-09-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "90db4d14a19ecdad2e0847442428e22e6876c1d8",
+   "brand": "nutrikey",
+   "source": "naver_news",
+   "title": "뉴트리케이, 추석 앞두고 마포복지재단에 알부민 영양제 5천개 후원",
+   "desc": "지난 16일 마포복지재단에서 열린 ㈜뉴트리케이 추석맞이 후원품 전달식에서 참석자들이 기념 촬영을 하고 있다. [사진제공=마포복지재단] 마포복지재단은 추석을 앞두고 ㈜뉴트리케이로부터 알부민 영양제 5000개...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3700034",
+   "published": "2026-09-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "79ce10af5957054ba454c942a0f63bb622b3cf8a",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "뉴트리코어, '액상 젖산마그네슘 315 샷' 신제품 선보여",
+   "desc": "이미지 출처=뉴트리코어 자연주의 비타민 브랜드 뉴트리코어가 마그네슘을 액상 형태로 간편하게 섭취할 수 있는 ‘뉴트리코어xDr 액상 젖산마그네슘 315샷’을 출시했다고 18일 밝혔다. 브랜드에 따르면 마그네슘은...",
+   "url": "http://www.segyebiz.com/newsView/20260918513264?OutUrl=naver",
+   "published": "2026-09-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "58745dfde71fe6620ed77825d4da390e2ae90c15",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "블루샥, 시즌 음료 6종 스탬프 행사…최대 3회 응모",
+   "desc": "1등 1명에게 삼성전자 '갤럭시 Z 폴드 8', 2등 50명에게 '뉴트리코어 퀀텀E_TB' 뷰티 기기를 제공한다. 3등 100명과 4등 500명에게는 각각 블루샥 모바일 금액권을 지급한다. 당첨자는 오는 10월 12일 발표하며 세부 절차는...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4024463",
+   "published": "2026-09-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "aebec9837bc7976bee52245c90ba004fbb4daae6",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "블루샥, 여름 신메뉴 대상 '서머 스탬프 랠리' 프로모션 진행",
+   "desc": "추첨을 통해 ▲1등(1명)에게는 최신 플래그십 스마트폰 '갤럭시 Z 폴드 8'을 증정하며, ▲2등(50명)에게는 홈케어 프리미엄 뷰티 디바이스 '뉴트리코어 퀀텀E_TB', ▲3등(100명)과 ▲4등(500명)에게는 각각 블루샥 매장에서...",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=276056",
+   "published": "2026-09-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "증정"
+   ],
+   "products": []
+  },
+  {
+   "id": "9d9cba8dffc36efc526ad236ca93cc402e5812d2",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "뉴트리코어, 3단계 발효 숙성 '유기농 레드와인비니거' 신제품 출시",
+   "desc": "자연주의 비타민 브랜드 뉴트리코어가 '100% 유기농 레드와인 비니거'를 가정이나 일상에서 더욱 넉넉하게 즐길 수 있도록 500ml 병 타입으로 새롭게 출시했다고 밝혔다. 이번 신제품은 주정에 과즙을 첨가해 단기간...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=53994",
+   "published": "2026-09-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "f289fb5ddd29bb9df1fc83a32d99b04230e9da09",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "먹거리 할인부터 크루즈 여행권까지⋯ T커머스, 추석 대목 잡기 경쟁",
+   "desc": "주요 상품으로는 아티키 천연 꿀, 뉴트리코어 코엔자임, 정관장 홍삼진고, 종근당 오메가3 등이 있다. SK스토아는 오는 27일까지 대표 명절 프로모션 ‘강력한 추석’을 진행한다. 2018년 처음 시작해 올해로 8년째...",
+   "url": "https://www.viva100.com/article/20260901500167",
+   "published": "2026-09-01",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "오메가3",
+    "홍삼"
+   ]
+  },
+  {
+   "id": "df40a94862f2c3b59fd24328afd8285368f8782a",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, 그린 아세로라 유래 비타민C 담은 '파이토 그린 아세로라...",
+   "desc": "내츄럴플러스가 브라질산 그린 아세로라 열매를 통째로 담은 '파이토 그린 아세로라C'를 출시했다고 밝혔다. '내츄럴플러스 파이토 그린 아세로라C'는 아세로라의 껍질부터 과육까지 열매 전체를 사용한 제품으로...",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=246253",
+   "published": "2026-09-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "비타민C"
+   ]
+  },
+  {
+   "id": "1e894a92d6f3257d268a20a6119aebfb4c65d584",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, 추석 맞이 '플러스데이' 진행···네이버 쇼핑라이브도...",
+   "desc": "건강기능식품 전문 브랜드 내츄럴플러스가 민족 대명절 추석을 맞아 풍성한 혜택을 앞세운 '플러스데이'를 9월 17일 하루 동안 진행하며, 이를 기념해 네이버 쇼핑라이브도 마련했다고 밝혔다. 9월 17일 오전 11시부터...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=54495",
+   "published": "2026-09-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브",
+    "쇼핑라이브"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "8b771bf1bbb0d1442c638dfa95103d371c3c6a67",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "[2026 한국고객만족도 1위] 오메가3 라인 강화 건강기능식품, 내츄럴플러...",
+   "desc": "내츄럴플러스가 ‘2026 한국고객만족도 1위’ 건강기능식품(오메가3) 부문을 6년 연속 수상했다. 내츄럴플러스는 (주)헬스하우스가 운영하는 건강기능식품 전문 브랜드로, 2012년 론칭 이후 다양한 오메가3(EPA 및 DHA...",
+   "url": "https://magazine.hankyung.com/business/article/202609142525b",
+   "published": "2026-09-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "오메가3"
+   ]
+  },
+  {
+   "id": "fdd29a7b28aadbabdfbf63b26cb8db05d0040ad5",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, '유기농 당근즙 100·유기농 야생빌베리즙 100' 출시…유기...",
+   "desc": "내츄럴플러스가 유기농 원료를 100% 사용한 '유기농 당근즙 100'과 '유기농 야생빌베리즙 100'을 출시하며 유기농 제품군 확대에 나섰다. '유기농 당근즙 100'은 조지아산 유기농 당근 'Natuna' 품종을 100% 사용한 과채주스...",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=392141",
+   "published": "2026-09-07",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "f539794c5553b4a94aba464e39614493f431df8d",
+   "brand": "coretamin",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능·부작용, 파라다이스 그레인 제대로 먹는법....",
+   "desc": "닥터가든·뉴트리포뮬러·데이즈온·코어타민 등 다수 브랜드가 함량과 가격을 달리한 제품을 선보이며 경쟁하고 있습니다. 이처럼 시장에 제품이 많아질수록 소비자 입장에서는 광고 문구보다 원료...",
+   "url": "https://blog.naver.com/ty-story1979/224426286205",
+   "published": "2026-09-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-29",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "광고"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "샤인엘 건강노트"
+   }
+  },
+  {
+   "id": "3bb79a95929676ae718a0d91f9c0fd0b1760242d",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "추석 선물 스테디셀러 '비타민' 추천 7",
+   "desc": "10초 안에 보는 추석 선물로 제격인 비타민 GNM자연의품격 올인원 솔루션 멀티팩: 여러 병 챙길 필요 없이 간·눈·혈행 성분까지 한 포로 끝내 부모님의 번거로움을 덜어주는 올인원 비타민. 아임비타 멀티비타민 이뮨샷...",
+   "url": "https://www.esquirekorea.co.kr/article/1909803",
+   "published": "2026-09-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-16",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "비타민",
+    "멀티비타민"
+   ]
+  },
+  {
+   "id": "075c215cccd528875efd93b801b741553687d544",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, '고객만족브랜드대상' 2년 연속…멀티팩 건기식 강자 입...",
+   "desc": "헬스케어 전문 브랜드 'GNM자연의품격'이 '2026 대한민국 고객만족브랜드대상' 건강기능식품 부문에서 2년 연속 수상하며 멀티팩 건강기능식품 시장 강자로서의 입지를 재확인했다. '대한민국 고객만족브랜드대상'은...",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=64345",
+   "published": "2026-09-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "223789fe6aed459ad9b7d48a3e04f1f9a44ce892",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "[2026 대한민국 고객만족브랜드대상] 헬스케어 전문 브랜드, GNM자연의품...",
+   "desc": "GNM자연의품격이 ‘2026 대한민국 고객만족브랜드대상’ 건강기능식품 부문을 2년 연속 수상했다. GNM자연의품격은 (주)지엔엠라이프의 헬스케어 전문 브랜드로, ‘누구나 건강할 자격’이라는 슬로건 아래 건강한 삶이...",
+   "url": "https://magazine.hankyung.com/business/article/202609142456b",
+   "published": "2026-09-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-15",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "a680a89d2b791a4542305e9790ccad179bfd78df",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, '비타푸드 아시아 2026' 참가... 지속가능한 디자인 어워...",
+   "desc": "헬스케어 전문 브랜드 ‘GNM자연의품격’을 운영하는 ㈜지엔엠라이프가 태국 방콕에서 열린 아시아 최대 규모의 건강기능식품 박람회 ‘비타푸드 아시아 2026’에 참가해 대만 건강식품 전문 유통사인 E-Mart Marketing과...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202609081706401700180",
+   "published": "2026-09-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "5a7bf4a0585d7caab1000cbe64efee265e4d1bd9",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, '비타푸드 아시아 2026' 참가…대만 유통사와 MOU 체결",
+   "desc": "헬스케어 전문 브랜드 'GNM자연의품격'을 운영하는 ㈜지엔엠라이프가 태국 방콕에서 열린 건강기능식품 박람회 '비타푸드 아시아 2026'에 참가해 대만 건강식품 전문 유통사 E-Mart Marketing과 업무협약(MOU)을 체결하고...",
+   "url": "https://www.itbiznews.com/news/articleView.html?idxno=224227",
+   "published": "2026-09-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "831b952838697ce973086d7ce11bad2d2e1c83e9",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, 피부·모발 함께 관리하는 액상 콜라겐 출시",
+   "desc": "GNM자연의품격이 피부 보습과 자외선에 따른 피부 손상, 모발 상태를 함께 관리하는 건강기능식품 '헤어&스킨 모발콜라겐 트리플케어'를 출시했다고 8일 밝혔다. 신제품에는 식품의약품안전처로부터 피부 보습과...",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=300474",
+   "published": "2026-09-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "65b01df97c319edba96b76c407688f628572e509",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, 비타푸드 아시아서 대만 진출 본격화…K-건강식품 수출...",
+   "desc": "헬스케어 전문 브랜드 'GNM자연의품격'을 운영하는 ㈜지엔엠라이프가 아시아 최대 규모 건강기능식품 박람회인 '비타푸드 아시아 2026'에 참가해 대만 시장 공략에 속도를 낸다. 지엔엠라이프는 태국 방콕에서 열린...",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=63983",
+   "published": "2026-09-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회",
+    "수출"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "007e1dce458fac0dd4a316e7ddf077ab07715f3d",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "지엔엠라이프 ‘비타푸드 아시아 2026’ 3년 연속 참가",
+   "desc": "헬스케어 전문 브랜드 ‘GNM자연의품격’을 운영하는 ㈜지엔엠라이프가 태국 방콕에서 열린 아시아 최대 규모의 건강기능식품 박람회 ‘비타푸드 아시아 2026’에 참가해 대만 건강식품 전문 유통사인 E-Mart Marketing과...",
+   "url": "https://www.dt.co.kr/article/12082825?ref=naver",
+   "published": "2026-09-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-09-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "박람회"
+   ],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

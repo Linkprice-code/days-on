@@ -1,0 +1,71 @@
+{
+ "items": [
+  {
+   "id": "1629c6e073497bfb3a118b6c22b784fd56e8c5a6",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "랩온랩, ‘알파시클로덱스트린 레몬제로컷’ 신제품 출시",
+   "desc": "프리미엄 건강식품 브랜드 랩온랩(LAB ON LAB)이 새로운 다이어트 솔루션 ‘알파시클로덱스트린 레몬제로컷’... 랩온랩 관계자는 “지방 섭취 조절과 건강한 체중 관리를 원하는 소비자들에게 도움을 줄 수 있도록 연구...",
+   "url": "http://www.globalepic.co.kr/view.php?ud=2025040410402435679aeda69934_29",
+   "published": "2025-04-04",
+   "firstSeen": "2026-12-14",
+   "date": "2025-04-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "다이어트"
+   ]
+  },
+  {
+   "id": "ce4fa59956bf90f4bf58324f880bcfea4bb8b8a0",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "랩온랩 '씹어먹는 그린프로폴리스 면역케어 츄어블' 레몬맛 신제품 출시",
+   "desc": "랩온랩(LAB ON LAB)이 면역력 강화를 위한 혁신적인 건강기능식품 '씹어먹는 그린프로폴리스 면역케어 츄어블... 랩온랩은 이번 신제품을 통해 더욱 많은 소비자들에게 면역력 강화와 건강 관리를 위한 실용적인 솔루션을...",
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=713240",
+   "published": "2025-04-03",
+   "firstSeen": "2026-12-14",
+   "date": "2025-04-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "5be5fe0fa7486ffb72d7ffe09b7d8a7f1f6a86bd",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "랩온랩, ‘구강유산균 오라프레쉬 365’ 조기 완판 기념 할인 이벤트 전...",
+   "desc": "랩온랩(LAB ON LAB)의 ‘구강유산균 오라프레쉬 365’가 조기 완판 기념 35% 할인 이벤트를 진행한다고 밝혔다. 최근 건강식품 시장에서 구강유산균의 인기가 급부상하는 가운데, 랩온랩(LAB ON LAB)의 ‘구강유산균...",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=2025040215111914809aeda69934_30",
+   "published": "2025-04-02",
+   "firstSeen": "2026-12-14",
+   "date": "2025-04-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "할인",
+    "이벤트",
+    "%"
+   ],
+   "products": [
+    "유산균"
+   ]
+  }
+ ]
+}

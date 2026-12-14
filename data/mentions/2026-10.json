@@ -1,0 +1,3531 @@
+{
+ "items": [
+  {
+   "id": "9211bd0395208512e87f22addc4eb10f88bf18dc",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[유통레이더] 롯데홈쇼핑, 신세계인터내셔날, PIC 사이판, 모두투어, 에...",
+   "desc": "대표 상품은 '신미사 바로워크 끈 운동화', '블라우풍트 블루클립스 귀찌형 이어폰', '데이즈온 파라다이스그레인 버닝' 등이다. 이 밖에도 구찌 머플러, 동국제약 마데카크림, 아디다스 웜웨어세트 등 다양한 상품을...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1420053",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "9601534749743cff56172821f0d90ca908dddf68",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "KT알파 쇼핑, 11월 인기 상품 11종 선정…적립금·경품 행사 진행",
+   "desc": "건강관리 관련 상품으로는 '데이즈온 파라다이스그레인 버닝'이 선정됐다. 6-파라돌을 주요 성분으로 사용한 제품으로, 행사 방송에서 6박스 구매 시 3박스를 추가 제공한다. 이 밖에도 겨울철 수요가 높은 의류와...",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=622042",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "적립"
+   ],
+   "products": []
+  },
+  {
+   "id": "89fb448c0c1894945d4f53b8a4680b43e6d10729",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "KT알파 쇼핑, 11월 '올스타 11' 프로모션…최대 23만원 혜택",
+   "desc": "데이즈온의 '파라다이스그레인 버닝'은 방송에서 6박스 구매 시 3박스를 추가 증정한다. 이 밖에도 구찌 머플러, 동국제약 마데카크림, 르투아 숏구스다운과 패딩팬츠, 캐시미어 특집전, 밀레골프 스윙자켓, 버버리...",
+   "url": "https://www.etnews.com/20261030000056",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "증정"
+   ],
+   "products": []
+  },
+  {
+   "id": "dd133e2295ef098a5d0ee7bd72077b40ce871637",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "KT알파 쇼핑, 11월 프로모션 '쇼핑스타K-올스타 11' 운영",
+   "desc": "이어폰', 데이즈온의 '파라다이스그레인 버닝' 등이 포함됐다. 신미사 운동화는 이 채널에서 23만 켤레... 데이즈온 제품은 6-파라돌을 핵심 성분으로 사용한다. 이 밖에 구찌 머플러, 동국제약 마데카크림, 르투아...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202610300845341022204ead0791_12",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f0ecb2518bb2b1ae79370004c70c82db3246d4dd",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "KT알파 '쇼핑스타K-올스타 11' 프로모션…10% 적립금·10% 청구할인",
+   "desc": "일상 속 셀프케어 제품에 관심 있는 고객이라면 ‘데이즈온 파라다이스그레인 버닝’을 추천한다. 세포의 열 생성을 활성화하고 에너지 소비를 촉진하는 것으로 알려진 6-파라돌을 핵심 성분으로 사용해 바쁜...",
+   "url": "https://www.news1.kr/industry/distribution/6337276",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "9ce7bafed0c1eeab905a7d0c9a53c6a430b64078",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "구찌부터 아디다스까지…KT알파 쇼핑, 11월 쇼핑 혜택 확대",
+   "desc": "건강관리 제품으로는 데이즈온 파라다이스그레인 버닝을 선보인다. 핵심 성분인 6-파라돌을 함유한 제품으로 방송에서 6박스를 구매하면 3박스를 추가 증정한다. 이 밖에도 구찌 머플러, 동국제약 마데카크림, 르투아...",
+   "url": "https://www.newsis.com/view/NISX20261030_0003847608",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "증정"
+   ],
+   "products": []
+  },
+  {
+   "id": "a63401f1d756c65daf041f421c5ba216e188e641",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "KT알파 쇼핑, 11월 역대급 혜택 '쇼핑스타K - 올스타 11' 프로모션",
+   "desc": "브랜드 데이즈온의 '파라다이스그레인 버닝' 등이 포함된다. 이 밖에도 구찌 머플러, 동국제약 마데카크림, 버버리 재킷, 르투아 숏구스다운, 아디다스 웜웨어 세트 등 패션·뷰티·잡화 전반의 대표 제품을 풍성한...",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=368535",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "5057b20669f51ae021788db8733a67f5e08d2282",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "그레인온, '2026 국민건강대상' 글로벌 푸드테크 부문 본상 수상",
+   "desc": "지비엠에스, 루템바이오, 럭시플로라바이오, 데이즈온 등이 장관상과 식품의약품안전처장상, 국회 보건복지위원장상을 수상했다. 그레인온을 포함해 프롬바이오, 행복을파는사람들, 우리이앤엘하루틴, 힘찬병원...",
+   "url": "https://www.hankyung.com/article/202610293787O",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "06dbb83b7193ad29417d1ed8b959fb1b996cffb5",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[유통브리핑] 11번가, '신규셀러 성장미션' 프로그램 도입 외",
+   "desc": "SK스토아, 데이즈온 '냉압착 홍화씨오일 100%' 출시 SK스토아는 이날 오전 6시 31분 데이즈온의 '냉압착 홍화씨오일 100%'를 출시한다. 이번 상품은 뼈와 관절 건강 관리에 관심이 높은 4050세대와 갱년기 여성을 겨냥해...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=641205",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "217cfd14b6f28691efb958a39abaa40334f69332",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "‘2026 국민건강대상’ 시상식",
+   "desc": "채널A가 주최하고 농림축산식품부, 보건복지부, 식품의약품안전처, 국회 보건복지위원회가 후원한 이날 행사에서 지비엠에스, 루템바이오, 럭시플로라바이오, 데이즈온 등 장관상과 식품의약품안전처장상, 국회...",
+   "url": "https://www.donga.com/news/People/article/all/20261028/134921099/2",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "bfd5cc71adf57fbf52ce5d252aa34dbf05107986",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[똑똑한유통] 롯데면세점, 요기요, SK스토아, 우아한형제들",
+   "desc": "◇4050·갱년기 여성 겨냥…SK스토아, 데이즈온 '냉압착 홍화씨오일 100%' 선봬 SK스토아는 오는 28일오전 6시 31분 데이즈온의 '냉압착 홍화씨오일 100%'를 출시한다. 이 상품은 기온이 급감하는 가을 환절기를 맞아 일상 속...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261027022211959",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "9f3e45c5d880f25ef2420d0be43f0ee172916459",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, 데이즈온 '냉압착 홍화씨오일 100%' 출시",
+   "desc": "SK스토아는 오는 28일 오전 6시 31분 데이즈온의 '냉압착 홍화씨오일 100%'를 출시한다고 27일 밝혔다. 이번 상품은 건강 관리에 관심이 높은 40~50대와 갱년기 여성 등을 주요 고객층으로 기획했다. 데이즈온 냉압착...",
+   "url": "https://zdnet.co.kr/view/?no=20261027184524",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "5c6f2353f80665322bb570f84f6c2d4f881f996e",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, 데이즈온 홍화씨오일 론칭",
+   "desc": "SK스토아는 오는 28일 오전 6시 31분 데이즈온의 ‘냉압착 홍화씨오일 100%’를 론칭한다고 27일 밝혔다. ▲ [사진=SK스토아] 이번 상품은 뼈와 관절 건강 관리에 관심이 높은 4050 세대와 갱년기 여성을 주요 고객층으로...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601981901194",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "1bc036bc0cf73dd7cb2b9af89cf5f2d10ccd7fbb",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, 4050·갱년기 여성 위한 홍화씨오일 첫선",
+   "desc": "SK스토아는 오는 28일 오전 6시 31분 방송에서 데이즈온의 ‘냉압착 홍화씨오일 100%’를 론칭한다. 기온이 급격히 떨어지는 가을 환절기를 맞아 관절염과 골다공증 위험이 커진 4050 세대와 갱년기 여성을 위해 기획됐다....",
+   "url": "https://biz.heraldcorp.com/article/10916633?ref=naver",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "7bdb07c1c4181b09b8d437ed01ffbc1b4bed3820",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아 데이즈온 냉압착 홍화씨오일 100% 출시",
+   "desc": "SK스토아가 중장년층과 갱년기 여성의 건강 관리를 겨냥해 데이즈온 냉압착 홍화씨오일 100%를 선보인다고 27일 밝혔다. 독일에서 수입한 유기농 원료를 바탕으로 40도 이하의 저온 냉압착 방식을 적용해 영양 성분을...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202610271655459835204ead0791_12",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "297bb375b0b6ef273bc44664aa5be8d906a36f18",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, 데이즈온 '냉압착 홍화씨오일 100%' 론칭",
+   "desc": "SK스토아는 이달 28일 오전 6시 31분 데이즈온의 '냉압착 홍화씨오일 100%'를 론칭한다고 27일 밝혔다. 이번 상품은 4050세대와 갱년기 여성을 겨냥해 기획됐다. 독일에서 직수입한 유기농 홍화씨 오일에 40도 이하 저온...",
+   "url": "https://www.news1.kr/industry/distribution/6333421",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "e03beb331919b4f47754e15d977e78fe7478c3ca",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, 독일산 유기농 홍화씨오일 출시",
+   "desc": "SK스토아는 오는 28일 오전 6시 31분 데이즈온의 '냉압착 홍화씨오일 100%'를 출시한다고 27일 밝혔다. 이번 상품은 독일에서 직수입한 유기농 홍화씨 오일이다. 40도 이하에서 천천히 눌러 짜는 저온 냉압착 공법을 적용해...",
+   "url": "https://www.etnews.com/20261027000250",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "bd2a3a5b6d76b5314c2392bbc7d31ab36cde3705",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[신상브리핑] 서울우유협동조합, 풀무원, 해태제과, 동서식품, 세븐일레...",
+   "desc": "사진= SK스토아 제공 ◇SK스토아, 데이즈온 '냉압착 홍화씨오일 100%' 론칭 SK스토아가 오는 28일 오전 6시31분 데이즈온의 '냉압착 홍화씨오일 100%'를 출시하고 첫 판매 방송을 진행한다. 이번 상품은 가을 환절기를 맞아...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1418690",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "e0ba13079203b7f1332036621fd2aad8e9ac9aa6",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, '냉압착 홍화씨오일 100%'→서울우유, '감사 우유 케이크' 출...",
+   "desc": "SK스토아는 중장년층을 대상으로 데이즈온의 유기농 홍화씨 오일을 방송으로 선보인다. 사진=SK스토아 SK스토아는 28일 오전 6시31분 데이즈온의 '냉압착 홍화씨오일 100%'를 론칭한다. 가을 환절기에 40~50대와 갱년기 여성을...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=776735",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "bedb67054b09bdaa2af7dbf65d564150272695d9",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, 뼈·관절 건강 수요 겨냥…데이즈온 '냉압착 홍화씨오일' 론...",
+   "desc": "SK스토아는 28일 오전 6시 31분 데이즈온의 '냉압착 홍화씨오일 100%'를 론칭한다고 27일 밝혔다. 이번 상품은... 데이즈온 '냉압착 홍화씨오일 100%'는 독일에서 직수입한 유기농 홍화씨 오일로, 40도 이하에서 천천히 눌러...",
+   "url": "https://www.newsis.com/view/NISX20261027_0003842506",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "1feabc0ce0224b788a345c65498ca79decb397ae",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "SK스토아, 4050 건강 관리 수요 공략…'홍화씨 오일' 선봬",
+   "desc": "27일 업계에 따르면 SK스토아는 28일 데이즈온의 '냉압착 홍화씨오일 100%'를 출시한다. 이번 상품은 일교차가 커지는 가을철을 맞아 건강 관리에 관심이 높은 4050세대와 갱년기 여성 등을 겨냥해 기획했다. 최근 홈쇼핑...",
+   "url": "https://www.fnnews.com/news/202610270932013195",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "00dc3509e1a2881002d2737214dcbf9f8439c0f9",
+   "brand": "dayzon",
+   "source": "naver_news",
+   "title": "[유통갤러리] 롯데, 채용 연계형 'AX 챌린지 2026' 개최 외",
+   "desc": "◆SK스토아, 데이즈온 ‘냉압착 홍화씨오일 100%’ 론칭 SK스토아(대표 양맹석)가 오는 28일 오전 6시31분 데이즈온의 ‘냉압착 홍화씨오일 100%’를 론칭한다. 이번 상품은 기온이 급격히 떨어지는 가을 환절기를...",
+   "url": "https://theviewers.co.kr/View.aspx?No=4280177",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "c135ff4ddc234c4da313c090e4511e209ffda3b6",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "닥터린, '플라세넥스 발효 양태반' 24일 롯데홈쇼핑 첫 론칭",
+   "desc": "이로운넷 = 이승재 기자 닥터린이 오는 24일 오전 7시 20분 롯데홈쇼핑을 통해 '플라세넥스 발효 양태반'을... 이번 롯데홈쇼핑 방송은 닥터린 플라세넥스 발효 양태반을 TV홈쇼핑에서 처음 선보이는 자리로, 소비자들이...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=93268",
+   "published": "2026-10-24",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "938e5907cc2f49bde1ae8ab0512703b2f2116183",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, 가을 제철 먹거리 한자리에…22일까지 '마트대전'",
+   "desc": "덴프스와 닥터린, 고려은단 등 주요 건강식품 브랜드의 제품도 할인 판매한다. 권용무 11번가 마트유닛장은 \"10월은 가을 제철 먹거리부터 캠핑과 나들이 준비, 환절기 건강관리까지 다양한 장보기 수요가 나타나는 시기...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=210534",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "67f9745443f9287bc1670844d7d813e5e4d94508",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "[유통소식] 쿠팡 '쿠가세' 개막..하반기 최대 가전·디지털 행사",
+   "desc": "건강식품은 덴프스의 혈당케어·유산균·마그네슘 제품과 닥터린의 코엔자임Q10·오메가3·콘드로이친 제품을 최대 15% 할인한다. 고려은단의 비타민C와 루테인 지아잔틴 아스타잔틴 등은 최대 10% 할인된 가격에...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2119531",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "720a5b71d6d81140e95e36a53b3a350a82fbb6f5",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "무려 '이 상품'을 특가로… 11번가, '가을 제철 먹거리' 할인 판매, 언제...",
+   "desc": "캠핑 수요를 겨냥한 삼겹살·목살·한우 구이 세트와 김장철을 앞둔 포장김치도 할인한다.이 밖에 세탁·청소용품, 주방용품, 반려동물용품 등 생활필수품과 덴프스·닥터린·고려은단 등 주요 브랜드 건강식품을 최대 15...",
+   "url": "https://www.wikitree.co.kr/articles/1165433",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": []
+  },
+  {
+   "id": "84f1cd96e248a3354d7ffe11cfbab899e867db80",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, 꽃게·황금사과 등 가을 신선 먹거리 특가 판매",
+   "desc": "11번가는 이달 ‘마트대전’을 통해 ▲덴프스(혈당케어·유산균·마그네슘 등 최대 15% 할인) ▲닥터린(코엔자임Q10·오메가3·콘드로이친 등 최대 15% 할인) ▲고려은단(비타민C·루테인 지아잔틴 아스타잔틴 등 최대...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=92924",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "ba9e5dc25e0cd168bac0ffcbcf6815b7b26e2533",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "[똑똑한쇼핑] 쿠팡 ‘쿠가세’, SSG닷컴, 11번가, CU, GS25, 롯데백화점...",
+   "desc": "덴프스와 닥터린, 고려은단 등 건강식품 브랜드는 최대 10~15% 할인한다. 행사 기간 7만원 이상 구매 시 사용할 수 있는 3000원 할인 쿠폰을 매일 한정 수량으로 발급한다. 권용무 11번가 마트유닛장은 “10월은 제철...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261012022274747",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "쿠폰",
+    "%",
+    "원 할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "1ed054c7ef5176676d6b7f5e87918ee0fc1fea0c",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, '마트 대전'서 가을 먹거리 특판",
+   "desc": "▲덴프스의 혈당케어·유산균·마그네슘 제품 ▲닥터린의 코엔자임Q10·오메가3·콘드로이친 제품은 최대 15% 할인한다. ▲고려은단의 비타민C와 루테인 지아잔틴 아스타잔틴 등은 최대 10% 저렴하게 판매한다. 추가...",
+   "url": "https://zdnet.co.kr/view/?no=20261012094037",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "d1a8a62de755631016300e768f3c4e1a3fe7026d",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, 22일까지 '마트대전'…가을 제철 먹거리·생필품 할인",
+   "desc": "덴프스와 닥터린 제품은 최대 15%, 고려은단 제품은 최대 10% 할인한다. 행사 기간 7만원 이상 구매하면 3000원 할인 장바구니 쿠폰을 매일 ID당 1장씩 받을 수 있다. 쿠폰은 한정 수량으로 발급한다. 권용무 11번가...",
+   "url": "https://www.etnews.com/20261012000081",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "쿠폰",
+    "%",
+    "원 할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "46933836a6c65848dcc81c9b98300a82110a9eaa",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "“꽃게부터 황금사과까지”…11번가, 가을 장바구니 할인 나선다",
+   "desc": "덴프스와 닥터린의 유산균·오메가3 등 주요 상품은 최대 15%, 고려은단의 비타민C와 루테인 등은 최대 10% 할인한다. 행사 기간 7만원 이상 구매 시 사용할 수 있는 3000원 장바구니 할인쿠폰도 매일 발급한다. 쿠폰은...",
+   "url": "https://www.ddaily.co.kr/page/view/2026101209265621767",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "쿠폰",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인"
+   ]
+  },
+  {
+   "id": "04566d239fc61ad5aea219f42cd42dbcbe5ed82f",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "[유통갤러리] 11번가, 가을 신선 먹거리 특가 판매 外",
+   "desc": "11번가는 ‘마트대전’을 통해 ▲덴프스(최대 15% 할인) ▲닥터린(최대 15% 할인) ▲고려은단(최대 10% 할인) 등 브랜드별 인기 건강식품도 할인가에 선보인다. 행사 기간 ‘3000원 할인 장바구니 쿠폰’(7만원 이상 구매 시)...",
+   "url": "https://theviewers.co.kr/View.aspx?No=4258972",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "쿠폰",
+    "%",
+    "원 할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "04cac98b64195f2dc1ab8946b712b08b7f2ab3f7",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, 정기 장보기 행사 '마트대전' 개최···가을꽃게·황금사과 할...",
+   "desc": "11번가는 이달 '마트대전'을 통해 ▲덴프스(혈당케어·유산균·마그네슘 등, 최대 15% 할인) ▲닥터린(코엔자임Q10·오메가3·콘드로이친 등, 최대 15% 할인) ▲고려은단(비타민C·루테인 지아잔틴 아스타잔틴 등, 최대 10...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=148917",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "98312e862865dbc737ace93c8476df55d23b507d",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, 장보기 프로모션… 꽃게·사과·한우 특가 판매",
+   "desc": "덴프스의 혈당케어·유산균·마그네슘과 닥터린의 코엔자임Q10·오메가3·콘드로이친 등은 최대 15% 할인한다. 고려은단의 비타민C와 루테인 지아잔틴 아스타잔틴 등은 최대 10% 할인 판매한다. 행사 기간에는 7만원 이상...",
+   "url": "https://www.viva100.com/article/20261012500167",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "90693983ce52b6a492451b539293e61f736976e1",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "꽃게 1만원대에 황금사과도 특가…11번가, 가을 '마트대전'",
+   "desc": "건강식품은 덴프스와 닥터린의 유산균·오메가3 등 인기 제품을 최대 15% 할인한다. 고려은단의 비타민C와 루테인 등도 최대 10% 할인된 가격에 구매할 수 있다. 행사 기간 7만원 이상 구매 시 사용할 수 있는 3000원...",
+   "url": "https://www.newsis.com/view/NISX20261012_0003821545",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인"
+   ]
+  },
+  {
+   "id": "594597430d5a1765f4038dc0d4431b1fdddc26ae",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, 가을꽃게·황금사과 등 제철 먹거리 할인",
+   "desc": "덴프스·닥터린·고려은단 등 건강식품 브랜드 상품에도 할인 혜택을 제공한다. 행사 기간 7만 원 이상 구매 시 사용할 수 있는 3000원 할인 장바구니 쿠폰도 매일 ID당 1장씩 한정 수량으로 발급한다. 업계에서는 제철...",
+   "url": "https://www.news1.kr/industry/distribution/6316281",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "쿠폰",
+    "원 할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "bef21d2ab00d7e680c045912d3cace745294e1b5",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "꽃게·사과 특가로…11번가, 가을 제철 먹거리 할인 '마트대전'",
+   "desc": "이 밖에 세탁·청소용품, 주방용품, 반려동물용품 등 생활필수품과 덴프스·닥터린·고려은단 등 주요 브랜드 건강식품을 최대 15% 할인 판매한다. 행사 기간 7만원 이상 구매 시 사용할 수 있는 3000원 할인 쿠폰도...",
+   "url": "https://view.asiae.co.kr/article/2026101208124041548",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "쿠폰",
+    "%",
+    "원 할인"
+   ],
+   "products": []
+  },
+  {
+   "id": "4ac6d822ebdbb84bf420e471ca0e5cb1462af809",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, 가을 제철 먹거리 최대 할인…꽃게·사과부터 생필품까지 '마트...",
+   "desc": "덴프스의 혈당케어·유산균·마그네슘 제품과 닥터린의 코엔자임Q10·오메가3·콘드로이친 제품은 최대 15% 할인한다. 고려은단의 비타민C와 루테인 지아잔틴 아스타잔틴 등은 최대 10% 할인된 가격에 구매할 수 있다....",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=553947",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "cdec23196310f7573cb912b24e1022f0f89dbbff",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "11번가, '가을꽃게'·'황금사과' 등 가을 먹거리 할인",
+   "desc": "11번가는 이달 '마트대전'을 통해 ▲덴프스(혈당케어·유산균·마그네슘 등, 최대 15% 할인) ▲닥터린(코엔자임Q10·오메가3·콘드로이친 등, 최대 15% 할인) ▲고려은단(비타민C·루테인 지아잔틴 아스타잔틴 등, 최대 10...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=772595",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민C",
+    "오메가3",
+    "루테인",
+    "마그네슘"
+   ]
+  },
+  {
+   "id": "76436a60ea7a6eb84c70763780c3dd12a95057a3",
+   "brand": "bionlab",
+   "source": "naver_news",
+   "title": "바이온랩, ‘파라다이스그레인’ 초도 물량 전량 소진…2차 재입고",
+   "desc": "바이온랩(Bion Lab.)이 리뉴얼 제품 ‘파라다이스그레인 버닝 2X’의 초도 물량을 전량 소진하고 2차 재입고를... 바이온랩 ‘파라다이스그레인’ 2차 재입고. [사진=바이온랩] 바이온랩에 따르면 ‘파라다이스그레인 버닝...",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=202621",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "0cceab4430405124e2f7c42cd052d55073889429",
+   "brand": "bionlab",
+   "source": "naver_news",
+   "title": "바이온랩, ‘파라다이스그레인’ 전량 소진 기념 리뉴얼...함량 2배 강화",
+   "desc": "건강식품 브랜드 바이온랩(Bion Lab.)이 핵심 원료인 파라다이스그레인 함량을 기존보다 두 배 높이고 원료... 바이온랩은 기존 제품 전량 소진을 계기로 원료 함량과 구성을 개선한 ‘파라다이스그레인 버닝 2X’를...",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=202068",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "993030cf58e9777307c8bb5abce92ff616a5bf0e",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용 및 제품 선택 기준 완벽 정리",
+   "desc": "주요 제품별 특징과 함량 비교 바이온랩 제품은 기존 대비 용량을 2배로 늘린 500밀리그램의 순수 파라다이스그레인을 제공합니다. 킨포레스트 버닝 에센셜 제품은 6-파라돌 4.18밀리그램 이상을 설계해 기능성...",
+   "url": "https://blog.naver.com/yeojeong0507/224456553622",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "쩝쩝박사"
+   }
+  },
+  {
+   "id": "6dc450b434b19085a6c0c12249f56c0bccfa79db",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 함량 비교, 같은 원료인데 체감이 다른 이유",
+   "desc": "함량을 올리는 쪽 — 바이온랩은 기존 대비 함량을 2배로 높인 리뉴얼 제품을 내놨습니다. 부원료를 더하는 쪽 — 위마다는 단일 원료 제품에 알파-시클로덱스트린과 귀리 식이섬유(베타글루칸)를...",
+   "url": "https://blog.naver.com/ty-story1979/224452571312",
+   "published": "2026-10-25",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "샤인엘 건강노트"
+   }
+  },
+  {
+   "id": "912fc0a99fe8765f6a7c34e74d79df6bb98cedbf",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 2세대, 알파시클로덱스트린 배합이 1세대와 뭐가 ....",
+   "desc": "바이온랩이 기존 대비 함량을 2배로 높인 리뉴얼 제품을 내놓은 것도 이 흐름의 연장선입니다. 2세대는 '조성물 경쟁'으로 옮겨가는 중 최근 제품들은 접근이 다릅니다. 추출물에 알파시클로덱스트린이나...",
+   "url": "https://blog.naver.com/ty-story1979/224452206681",
+   "published": "2026-10-24",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "샤인엘 건강노트"
+   }
+  },
+  {
+   "id": "9f3493777a0f07adf04bb0af20081d5bdb356090",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인효능 체지방관리 가능! 다이어트영양제 파라다이....",
+   "desc": "닥터린 버닝: 600mg 정제 30정, 1정에 파라다이스그레인 300mg, 1일 1회 1정 (2026년 5월 출시) 바이온랩... 데이즈온 #바이온랩 #건강기능식품 #다이어트루틴 #2026년10월 #가을다이어트 #체중관리 #걷기운동...",
+   "url": "https://blog.naver.com/dydans3277/224449847577",
+   "published": "2026-10-22",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "다이어트"
+   ],
+   "extra": {
+    "blog": "싹무의 무탈한 블로그"
+   }
+  },
+  {
+   "id": "e059d51289d6522be03fc655ea0d2e3c17a6c101",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 먹는법, 갑상선 환자도 괜찮을까?",
+   "desc": "바이온랩은 핵심 원료인 파라다이스그레인 함량을 기존보다 두 배 높인 리뉴얼 제품을 선보였다. 이는 소비자들이 더 효율적인 파라다이스그레인 섭취를 할 수 있도록 돕는다. 킨포레스트는 파라다이스 그레인...",
+   "url": "https://blog.naver.com/sweetja0110/224447549154",
+   "published": "2026-10-20",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "술따라 여행다니는 다이나믹 소주탱크"
+   }
+  },
+  {
+   "id": "282199f8d0b941a50072f1b0ff2cb8be6c110f33",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 6-파라돌 효능 및 제품별 함량 비교 가이드",
+   "desc": "주요 브랜드별 파라다이스그레인 제품 비교 시중에는 이미 킨포레스트나 바이온랩 등 여러 브랜드에서... 강조 바이온랩 리뉴얼 미정 추후 공개 기존 대비 함량 강화 현재 유통되는 제품들 사이에는 추출물...",
+   "url": "https://blog.naver.com/yonmc_03/224447331579",
+   "published": "2026-10-20",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "유니맘쉼표, 건강한 집밥"
+   }
+  },
+  {
+   "id": "e7e7ba8b672477c81ff75165c52817e96d9fea75",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 뱃살 감소? 진짜 효능과 섭취 전 필독",
+   "desc": "바이온랩은 파라다이스그레인 함량을 기존보다 두 배 높인 리뉴얼 제품을 선보이며 2세대 제품의 등장을 알렸다. 이는 주 성분인 6-파라돌의 중요성을 강조하고, 이를 통해 파라다이스 그레인의 효능을...",
+   "url": "https://blog.naver.com/jiyeon_health/224443773966",
+   "published": "2026-10-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "330b54c3a5c708a518623ec44ec3e20258ff2f42",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능, 2024년 최신 제품 비교",
+   "desc": "건강식품 브랜드 바이온랩은 파라다이스그레인 함량을 기존보다 두 배 높이고 원료 정보 공개를 강화한 리뉴얼 제품을 선보였다. 킨포레스트는 6-파라돌 성분을 95% 설계한 파라다이스 그레인 제품을 출시하여...",
+   "url": "https://blog.naver.com/jiyeon_health/224444466040",
+   "published": "2026-10-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "0d58c8b438cb6dfa8e55a378913195184abb5080",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 추천 전에, 식품유형과 함량 표기부터 봐야 하는 ....",
+   "desc": "올해 제약·식품 회사들이 잇따라 제품을 냈고, 10월 초에도 킨포레스트 신제품과 바이온랩 리뉴얼... 바이온랩은 리뉴얼 제품에서 복합물 전체 무게와 실제 파라다이스그레인 양을 나눠 적고, 하루...",
+   "url": "https://blog.naver.com/rabbitboogie/224443339561",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "래빗과부기"
+   }
+  },
+  {
+   "id": "909d319d0a15458d3caa6bdcb5c217c027e4bf0c",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용, 먹는법까지 50대가 직접 찾아본 ....",
+   "desc": "최근 몇 주 사이 킨포레스트, 바이온랩, 코어데이즈, 퍼니트 같은 여러 건강식품 브랜드가... 킨포레스트는 씨앗추출물을 95% 수준으로 설계한 '파라다이스 그레인 버닝 에센셜'을 출시했고, 바이온랩은 기존...",
+   "url": "https://blog.naver.com/wjdtjssu0808/224442781982",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "힐링메디"
+   }
+  },
+  {
+   "id": "e058cccb1c9616369021f6c16177707871294e35",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "바이온랩 파라다이스그레인 버닝 2X 후기｜바이온랩, 어떤 브랜드일....",
+   "desc": "먹고 있는 제품은 바이온랩 파라다이스그레인 버닝 2X입니다. 처음엔... 바이온랩, 어떤 브랜드일까? 파라다이스그레인 제품을 찾아보다가 바이온랩을 알게 됐어요. 쇼핑몰을 둘러보니 '과학으로 설계한 일상...",
+   "url": "https://blog.naver.com/gkdl1788/224441665251",
+   "published": "2026-10-14",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "건강 인사이드"
+   }
+  },
+  {
+   "id": "7faf58ac10e996602e810dd95d2fb61d0edcbcfd",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "\"굶어도 안 빠지던 나잇살, 이유가 있었네\" 요즘 다이어트 판 다 휩....",
+   "desc": "실제로 최근 몇 달 사이 바이온랩, 킨포레스트, 비엠알정 같은 여러 건강식품 브랜드가 이 성분을 넣은 신제품을 줄줄이 내놓고 있어요. 어떤 곳은 함량을 두 배로 올려 리뉴얼했고, 어떤 곳은 씨앗추출물 함량을...",
+   "url": "https://blog.naver.com/in_aaone/224439631871",
+   "published": "2026-10-13",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [
+    "다이어트"
+   ],
+   "extra": {
+    "blog": "건강도 한 끗 차이"
+   }
+  },
+  {
+   "id": "9641e8e015322da80f60fe6bdfef7297417cf9fd",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용, 알고 먹어야 할 4가지",
+   "desc": "바이온랩이 선보인 리뉴얼 제품은 핵심 원료 함량을 기존보다 두 배 높여 500mg 이상을 포함한다. 3세대 제품은 6-파라돌 함량을 더욱 극대화하고, 흡수율을 높이기 위한 부원료를 배합하는 경향을 보인다....",
+   "url": "https://blog.naver.com/jiyeon_health/224439434540",
+   "published": "2026-10-13",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-13",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "88e922c9711ae70e74da435575312437a4eee224",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용, 먹는법까지 총정리해봤어요",
+   "desc": "실제로 최근 몇 주 사이에 킨포레스트, 바이온랩, 퍼니트, 코어데이즈 같은 건강식품 브랜드들이 줄줄이 파라다이스그레인을 메인 원료로 세운 신제품을 내놓았습니다. 심지어 기존에 잘 팔리던 제품을 전량...",
+   "url": "https://blog.naver.com/d3d481/224438911162",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "모먼트의 라이프 스토리"
+   }
+  },
+  {
+   "id": "72fb14c5cfbc8ba3a912d3ffb5741eefdaebad9d",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 먹는법, 부작용까지 — 파라다이스 그레....",
+   "desc": "왜 요즘 신제품이 계속 쏟아질까 최근 들어 킨포레스트의 '파라다이스 그레인 버닝 에센셜', 바이온랩... 제품 바이온랩 기존 대비 함량 2배 강화, 원료 정보 공개 강화 비엠온 플러스 비엠알정 그레인 오브...",
+   "url": "https://blog.naver.com/bluebreath713/224435861939",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "힐링로그"
+   }
+  },
+  {
+   "id": "a11ffa7f03e54a086e4192f82c6572b3e1836d3c",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 1세대 2세대 차이, 빌모어 효능 제대로 고르는 법",
+   "desc": "바이온랩은 핵심 원료인 파라다이스그레인 함량을 기존보다 두 배 높이고 원료 정보 공개를 강화한 리뉴얼 제품을 선보인 바 있다. 어떤 성분이 핵심 역할을 하나요? 파라다이스 그레인의 핵심 성분은 '6...",
+   "url": "https://blog.naver.com/jiyeon_health/224438057014",
+   "published": "2026-10-11",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "71a17740e843e113b0b048ac36fb60f3ea841950",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 제대로 보려면, 먹는법 이것부터 체크하세....",
+   "desc": "킨포레스트의 '파라다이스 그레인 버닝 에센셜', 바이온랩의... 강조했고, 바이온랩도 기존보다 함량을 두 배로 늘린 리뉴얼 제품을... 킨포레스트의 '버닝 에센셜', 바이온랩의 '버닝 2X', 코어데이즈의 '버닝...",
+   "url": "https://blog.naver.com/imbrem/224437460227",
+   "published": "2026-10-11",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "insight 찾아보자"
+   }
+  },
+  {
+   "id": "3da2b2469dde111ccef5f17e0bdfb5e45f93946b",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스 그레인 한 달 후기, 효능·부작용·먹는법까지 솔직하게 ....",
+   "desc": "굶지 않고 태운다는 그 성분 찾아보니 올해 들어 바이온랩, 킨포레스트, 닥터린, 코어데이즈 같은 여러... 2026년 요즘 이 원료가 뜨는 이유 올해 들어 바이온랩, 킨포레스트, 닥터린, 코어데이즈, 퍼니트 등 여러...",
+   "url": "https://blog.naver.com/rubiroo/224437503114",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "살림노트"
+   }
+  },
+  {
+   "id": "83044a7ad4f08344b2c15b946d80139de98cc290",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 진짜일까, 부작용까지 솔직하게 따라가봤어....",
+   "desc": "최근 몇 달 사이에 바이온랩, 킨포레스트, 닥터린, 새김온 같은 여러... 밝혔고, 바이온랩은 아예 기존 제품을 전량 소진시키고 함량을 두... 바이온랩은 리뉴얼을 거치면서 1일 섭취량 기준 순수...",
+   "url": "https://blog.naver.com/gracewealth/224437470621",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "gracewealth님의 블로그"
+   }
+  },
+  {
+   "id": "4d7c34f5f85cd981bd1d1919586a82550af6fbee",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "요즘 다이어트 원료로 난리난 파라다이스그레인, 효능부터 부작용....",
+   "desc": "굶지 않고 태운다는 성분, 과연 사실일까요 최근 몇 달 사이 바이온랩, 킨포레스트, 닥터린, 코어데이즈... 예를 들어 킨포레스트의 버닝 에센셜은 하루 2정 기준으로 1000mg을 섭취하도록 설계됐고, 바이온랩은...",
+   "url": "https://blog.naver.com/spah5623/224437388237",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "다이어트"
+   ],
+   "extra": {
+    "blog": "나랏돈 챙기는 법"
+   }
+  },
+  {
+   "id": "a42b23be5f4cd7efbd308dd2369a1bda0853d715",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능, 세대별 차이와 복용법 총정리",
+   "desc": "1세대는 파라다이스그레인 씨앗추출물을 주원료로 하며, 바이온랩은 리뉴얼 제품에서 핵심 원료인 파라다이스그레인 함량을 기존보다 두 배 높였다. 2세대는 킨포레스트가 출시한 '파라다이스 그레인 버닝...",
+   "url": "https://blog.naver.com/jiyeon_health/224437245663",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "52de8892db565474e947a980abc8b39d02079a88",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 1세대 2세대 차이점! 유방암 환자 먹어도 될까?",
+   "desc": "바이온랩은 파라다이스그레인 함량을 기존보다 두 배 높인 리뉴얼 제품을 선보인 사례가 있다. 3세대는 6-파라돌 외에 다른 활성 성분과의 복합 배합을 통해 시너지 효과를 노리거나, 제형 변화를 통해 섭취...",
+   "url": "https://blog.naver.com/sweetja0110/224437181442",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "술따라 여행다니는 다이나믹 소주탱크"
+   }
+  },
+  {
+   "id": "aff45c128457492e60ba1d47b5f797de563c0a09",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "굶지 않고 태운다는 파라다이스그레인, 효능 진짜일까 먹는법까지 ....",
+   "desc": "올해 들어 킨포레스트, 바이온랩, 닥터린, 코어데이즈, 퍼니트 등 여러 건강식품 브랜드가 연이어 파라다이스그레인 관련 신제품을 내놓고 있습니다. 함량을 두 배로 올리거나 다른 성분을 더해 리뉴얼하는...",
+   "url": "https://blog.naver.com/damon_89/224436850404",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "상대가궁금하다"
+   }
+  },
+  {
+   "id": "8bebe3657959c1a2fbbaae96f89d382b1781cc1c",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능부터 부작용까지, 제품마다 함량이 다른 이....",
+   "desc": "에센셜, 바이온랩의 함량 2배 리뉴얼, 퍼니트와 코어데이즈의... 바이온랩의 리뉴얼 제품은 1일 섭취량 기준 순수 파라다이스그레인... 바이온랩처럼 리뉴얼하면서 복합물 전체 중량과 원료 자체 함량을 구분해...",
+   "url": "https://blog.naver.com/bu-ji-run/224436704997",
+   "published": "2026-10-10",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-10",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "bujirun님의 블로그"
+   }
+  },
+  {
+   "id": "85b8bf4f16faa1e89781844de29b651dd542d7fd",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스 그레인 가격 비교, 추천 제품 후기부터 보세요",
+   "desc": "두 제품의 구성을 나란히 놓으면 항목(제조사 발표 기준) 닥터린 파라다이스그레인 버닝 바이온랩... 정제 형태와 포장도 비교 항목입니다 두 제품 모두 소형 정제 형태이고, 바이온랩 제품은 개별 PTP...",
+   "url": "https://blog.naver.com/dydtngidal/224436446252",
+   "published": "2026-10-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-09",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "건강업업 | 매일 읽는 생활건강"
+   }
+  },
+  {
+   "id": "3cc1a7337d715d0ae3b02084a7ad21957345698e",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스 그레인 효능먹는법 이렇게만 하면 됩니다, 부작용·섭취....",
+   "desc": "1정이고, 바이온랩 파라다이스그레인 버닝 2X는 1일 섭취량 기준 파라다이스그레인 500mg입니다. 같은... 바이온랩 제품은 한 박스에 파라다이스그레인 15,000mg이 들어 있어서 15,000을 500으로 나누면 30일분입니다....",
+   "url": "https://blog.naver.com/dydtngidal/224436438644",
+   "published": "2026-10-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-09",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "건강업업 | 매일 읽는 생활건강"
+   }
+  },
+  {
+   "id": "433aa080ff74a9a0fa59aea783df95d5a87ef1ea",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스 그레인 효능 진짜일까? 갈색지방 6파라돌 근거부터 따져....",
+   "desc": "제조사 발표 기준으로 닥터린 파라다이스그레인 버닝은 1정에 파라다이스그레인 300mg이 들어 있고, 바이온랩 파라다이스그레인 버닝 2X는 1일 섭취량 기준 500mg입니다. 복합물 전체 무게와 파라다이스그레인...",
+   "url": "https://blog.naver.com/dydtngidal/224436435566",
+   "published": "2026-10-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "건강업업 | 매일 읽는 생활건강"
+   }
+  },
+  {
+   "id": "02abc44be444763911c26a5503d524451e7d5431",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인, 제품별 함량부터 먹는법까지 비교!",
+   "desc": "바이온랩 역시 리뉴얼 제품에서 파라다이스그레인 함량을 높이는 등, 소비자들은 더 높은 함량의 제품을 선택할 수 있다. 어떤 제품을 선택할까? 파라다이스그레인 제품을 고를 때는 핵심 성분인 6-파라돌의...",
+   "url": "https://blog.naver.com/jiyeon_health/224434171258",
+   "published": "2026-10-09",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "21e754666702a8a7699e31b59773c669f9a7121a",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 제품 선택 시 6-파라돌 함량 확인법",
+   "desc": "특징 바이온랩 파라다이스그레인 버닝 2엑스 제품 선택과 섭취 시... 제품명 하루 섭취량 주요 지표 킨포레스트 2정 4.18mg 바이온랩 2엑스... 바이온랩 파라다이스그레인 버닝 2엑스 바이온랩은 기존 제품 대비...",
+   "url": "https://blog.naver.com/gocaleb/224435662891",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "정보 저장 창고"
+   }
+  },
+  {
+   "id": "b219ab50b5d55af1639ccde5b530eb9793b46f76",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인, 최근 관심받는 이유와 알아두면 좋은 정보",
+   "desc": "바이온랩, 킨포레스트, 코어데이즈, 퍼니트, 닥터린 등 다양한 건강식품 브랜드들이 파라다이스그레인을 활용한 제품을 연이어 출시하며 시장 경쟁이 치열해지고 있습니다. 새김온과 같은 브랜드는...",
+   "url": "https://blog.naver.com/whehdwo7767/224435172928",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "산속에 사는 남자"
+   }
+  },
+  {
+   "id": "d489277045bed37dd7c719b94e46163f604e05a2",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 줄 알았는데 달랐던 킨포레스트와 바이온랩 차이....",
+   "desc": "킨포레스트와 바이온랩 같은 여러 브랜드에서 관련 제품을 경쟁적으로 선보이고 있답니다. 킨포레스트와 바이온랩 제품 비교 두 브랜드의... 구분 킨포레스트 버닝 에센셜 바이온랩 리뉴얼 제품 제품 형태 정제...",
+   "url": "https://blog.naver.com/pinkylounge/224434988971",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "pinkylounge님의 블로그"
+   }
+  },
+  {
+   "id": "2b2062cf927711ea11e6eff79c9b207e030c516c",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 제품 비교와 6-파라돌 핵심 포인트",
+   "desc": "킨포레스트와 바이온랩의 구성을 꼼꼼하게 비교해보았어요. 하루... 구분 킨포레스트 바이온랩 형태 정제 소형 정제 하루 함량 1,000mg 500mg... 바이온랩 리뉴얼 제품 특징 바이온랩 제품은 기존 구성이 바뀐 뒤...",
+   "url": "https://blog.naver.com/mydailyplace/224434985746",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "mydailyplace님의 블로그"
+   }
+  },
+  {
+   "id": "53ffa0ce1edb6292ba5e5d900df2ae5e30c952a5",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용, 먹기 전 가격까지 총정리",
+   "desc": "최근 몇 달 사이 킨포레스트, 바이온랩, 닥터린, 코어데이즈 같은 건강식품 브랜드들이 줄줄이 이 원료를 메인으로 내세운 제품을 새로 내놓거나 함량을 두 배로 늘린 리뉴얼판을 선보였습니다. 그만큼 소비자...",
+   "url": "https://blog.naver.com/yksik0808/224434822225",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "티끌모아"
+   }
+  },
+  {
+   "id": "4eb80c2bab52a648985cb462371eef2f5cce19b6",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 원료 성분 제품 함량 비교 섭취 주의사항",
+   "desc": "에센셜과 바이온랩 리뉴얼은 원문에서 서로 다른 형태와 함량으로... 비교 항목 킨포레스트 버닝 에센셜 바이온랩 리뉴얼 형태 정제 소형... 바이온랩 리뉴얼 제품은 순수 원료 함량을 높였다는 설명이 있어요....",
+   "url": "https://blog.naver.com/namaksin12/224434597186",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "책 읽는 아이들"
+   }
+  },
+  {
+   "id": "29c0cb8ff140815fdc4caff72701e862ce3022f5",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 제품별 특징과 섭취 주의사항 총정리",
+   "desc": "구분 킨포레스트 버닝 에센셜 바이온랩 리뉴얼 형태 정제 소형 정제 하루 섭취량 2정 500밀리그램 핵심... 반면 바이온랩 리뉴얼 제품은 순수 파라다이스그레인 함량을 더욱 높여서 선보였답니다. 이외에도 여러...",
+   "url": "https://blog.naver.com/bombamstory/224434303432",
+   "published": "2026-10-07",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "어쩌다 마주친 이야기"
+   }
+  },
+  {
+   "id": "025574bee4294fc7f7cc110a9c79319cc28641c9",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 먹는법, 직접 찾아보니 부작용까지 이렇더....",
+   "desc": "바이온랩처럼 함량을 아예 2배로 늘린 리뉴얼 제품도 나왔습니다.... 바이온랩이 리뉴얼하면서 두 수치를 구분해 공개하기로 한 것도... 킨포레스트, 바이온랩, 퍼니트, 뉴트리코어, 비비랩, 닥터린 등 이름만...",
+   "url": "https://blog.naver.com/imbrem/224433144115",
+   "published": "2026-10-06",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-06",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "insight 찾아보자"
+   }
+  },
+  {
+   "id": "9fe40672acee96ad67a794236f7daa9e13b2afe7",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용, 제품별 함량 비교로 구매 전 확인....",
+   "desc": "제품 공개된 하루 섭취량 확인된 특징 킨포레스트 1,000mg 씨앗추출물 95%, 6-파라돌 4.18mg 이상 바이온랩... 18mg 이상을, 바이온랩은 하루 500mg의 순수 원료 함량을 공개했어요. 반면 코어데이즈와 새김온 관련...",
+   "url": "https://blog.naver.com/manta_ray0810/224432529188",
+   "published": "2026-10-06",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-06",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "미도리의 별다잡 블로그"
+   }
+  },
+  {
+   "id": "3b3ee617510f634e145d8a8f9955b6d067a91827",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용, 먹는법까지 정리해봤어요",
+   "desc": "최근 몇 달 사이 바이온랩, 킨포레스트, 코어데이즈, 닥터린, 퍼니트... 특히 바이온랩은 기존 제품이 전량 소진되자 파라다이스그레인... 바이온랩의 '파라다이스그레인 버닝 2X', 킨포레스트의 '파라다이스...",
+   "url": "https://blog.naver.com/jcflow24/224431410827",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "jcf님의 블로그"
+   }
+  },
+  {
+   "id": "46c9cf69999846f430bed9beeaa334464afdf73e",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 6-파라돌 함량 2배? 세대별 비교 가이드",
+   "desc": "바이온랩은 '파라다이스그레인' 함량을 기존보다 두 배 높인 리뉴얼 제품을 선보였다. 이는 씨앗의 매운맛을 만드는 바닐로이드 계열 성분인 '6-파라돌'의 효능을 더욱 강화한 것이다. 또한, 킨포레스트는...",
+   "url": "https://blog.naver.com/jiyeon_health/224431125431",
+   "published": "2026-10-04",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "디지털 건강센터"
+   }
+  },
+  {
+   "id": "1b130a7b23154e16b50fd12165ea8139982351cb",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 효과와 버닝 2X 에센셜 함량 비교 총정리",
+   "desc": "바이온랩 vs 킨포레스트 제품 비교 현재 시장에서 가장 주목받는 두 브랜드의 제품 스펙을 비교해 보면 선택이 쉬워져요. 바이온랩 버닝 2X는 하루 500mg의 순수 원료를 제공하며 2,500% 농축된 고농축 원료를...",
+   "url": "https://blog.naver.com/vuittons1223/224431160516",
+   "published": "2026-10-04",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-04",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "김매니저"
+   }
+  },
+  {
+   "id": "bfd9d68e764841282d52001b735c5f4c240438a3",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 함량 비교 바이온랩 킨포레스트 선택 기....",
+   "desc": "원리 바이온랩 vs 킨포레스트 고함량 제품 비교 브랜드별 원료 공개... 2026년 10월 4일 기준 바이온랩과 킨포레스트 등 주요 브랜드에서... 바이온랩 vs 킨포레스트 고함량 제품 비교 최근 출시된 대표 고함량...",
+   "url": "https://blog.naver.com/msblog01/224430827846",
+   "published": "2026-10-04",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "정보 정리"
+   }
+  },
+  {
+   "id": "9e42ba67b70f38b0ed992af0bdc23cac9d28cf29",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능과 부작용, 직접 먹어보고 느낀 파라다이스 ....",
+   "desc": "막상 검색해보니 바이온랩, 닥터린, 킨포레스트, 퍼니트 같은... 요즘 바이온랩, 닥터린, 킨포레스트, 퍼니트 등 여러 브랜드가 거의... 바이온랩은 기존 제품이 소진되자 함량을 2배 높인 '파라다이스그레인...",
+   "url": "https://blog.naver.com/whynot_go/224430169577",
+   "published": "2026-10-03",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-03",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "초보상회의 모르는 게 아니라, 아직 모를 뿐"
+   }
+  },
+  {
+   "id": "48265a2a0a115f40318abacd42d15b83adffc9bc",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스 그레인 효능 3가지, 6-파라돌 연구와 성분 정리",
+   "desc": "순수 파라다이스그레인 원료 함량 강화 제품의 특징 바이온랩은 복합 추출물 대신 순수 원료 자체의 함량을 강조한 제품을 선보였습니다. 1일 섭취량 기준 순수 원료 함량을 500mg으로 늘려 표기하고...",
+   "url": "https://blog.naver.com/basketman88/224430209735",
+   "published": "2026-10-03",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-03",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "데일리 이슈룸"
+   }
+  },
+  {
+   "id": "946293a2b0b2efedb7a1f085b5c8c420c3a2a22d",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 1세대 2세대 차이? 함량 비교로 고르는 법",
+   "desc": "바이온랩은 파라다이스그레인 함량을 기존보다 두 배 높인 리뉴얼 제품을 선보이며 2세대라는 명칭을 사용한다. 즉, 2세대는 단순히 연식의 차이가 아니라 성분 함량이 개선된 제품을 의미한다. 이러한 세대...",
+   "url": "https://blog.naver.com/sweetja0110/224429418203",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "술따라 여행다니는 다이나믹 소주탱크"
+   }
+  },
+  {
+   "id": "6e40876a0e76723c00a5d8e39bb168bed071966d",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효과 진짜 있을까? 6-파라돌 함량과 브랜드별 차....",
+   "desc": "브랜드 핵심 포인트 킨포레스트 6-파라돌 4.18mg 이상 바이온랩 순수 원료 500mg 함유 새김온 특허 출원 포트폴리오 3건 동국제약 마이핏 버닝 라인업 브랜드마다 집중하는 포인트가 달라서 함량 중심인지 혹은...",
+   "url": "https://blog.naver.com/1009ysrm/224429048645",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "놀라운 천국, 1009로 오심을 환영합니다"
+   }
+  },
+  {
+   "id": "10cc2b472bd2946d9c3a95cb0f65f045773cd0b4",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "갱년기 갈색지방 뉴트리케이 파라다이스 그레인 효능 부작용 먹는....",
+   "desc": "여러 제품을 알아보다 뉴트리케이 파라다이스 그레인 버닝컷을 직접 구매했고, 지금은 4일 정도 먹어봤어요. 하루 한 번이라 먹는 방법은 간단했지만, 식후 배가 따뜻해지는 느낌과 꾸르륵거리는 소리가...",
+   "url": "https://blog.naver.com/sunny-lecture/224458338548",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "리뷰하는 써니"
+   }
+  },
+  {
+   "id": "8e69d52ec4b5e66a9d31f544eaf19af703152fcf",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "파라다이스 그래인 제품 추천 TOP3 — 가성비 최우선의 제품들",
+   "desc": "뉴트리케이 파라다이스 그레인: 버닝컷 제품이며, 6개 구성이지만 ✅ 3. 정품 파라다이스 그레인: 100% 정품으로 질이 다릅니다. ✅ 다만, 가격 차이가 큰 만큼 선택 시 비교가 필요합니다. ✅ 각 점포별 쿠폰...",
+   "url": "https://blog.naver.com/ssbekfxuwe/224457436834",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "쿠폰",
+    "%"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "Remi’s Moment"
+   }
+  },
+  {
+   "id": "91c794fdebcc152ec1cb6edf204f95c96da27a94",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "샤인머스캣 23브릭스 수확 및 해외 수출",
+   "desc": "시기별 처방 내역 5~6월: 셀초이+헥토나(엽면시비), 오스모루팅+유토메이트(관주) 7월: 시카 + 셀초이 (2회 엽면시비) 8월: 헥토나(엽면시비) 9월: 뉴트리케이(엽면시비) 현장 방문 총평 & 제품 문의 안내 지난...",
+   "url": "https://blog.naver.com/sinilbatech/224456803424",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "수출"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "신일바텍R&D"
+   }
+  },
+  {
+   "id": "b6d79cf3500f923c4924c537a6a76db6c9a4a067",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "가성비 좋은 알부민 3종, 어떤 게 못지않을까?",
+   "desc": "뉴트리케이 프리미엄 맥스 골드 90개 포함 ✅ 3. 네이처 알부민 365 프리미엄 30포 포함 ⚠️ 다만 고가의 제품은 성분을 꼭 비교해보세요. 셋 중 하나만 고른다면 1번입니다 — 당분이 없어서 더 좋습니다....",
+   "url": "https://blog.naver.com/4vfdfqkls/224456731426",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "건강한 동안주치의 권준연"
+   }
+  },
+  {
+   "id": "e0b646cc979cf7f8e16fafefc247525c011050d4",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "파라다이스 그레인 버닝컷 6파라돌 내돈내산 1달 섭취 후기 (체중관....",
+   "desc": "특히 나이가 들수록 식사 조절이나 운동만으로는 체중이나 라인 관리가 쉽지 않은 부분들이 있어서 이것저것 비교해보다가 이번에는 뉴트리케이 파라다이스 그레인 버닝컷 6파라돌을 선택해봤어요. 제가...",
+   "url": "https://blog.naver.com/tysy2005/224452531514",
+   "published": "2026-10-24",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "부지런"
+   }
+  },
+  {
+   "id": "fa723caa590f5848750db02cfb6f77fb08529226",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "뉴트리케이 두뇌엔 포커스 PS 80 포스파티딜세린 식약청인증 순도 80%....",
+   "desc": "https://link.coupang.com/a/h6H0oaYLfg 제목: 뉴트리케어 두니엔 포커스 PS80... 뉴트리케어 두니엔 포커스 PS80은 포 스파티딜세린을 주원료로 한... 뉴트리케어 두니엔 포커스 PS80의 구성과 가격, 할인 혜택이...",
+   "url": "https://blog.naver.com/jya678612/224452386098",
+   "published": "2026-10-24",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [],
+   "extra": {
+    "blog": "jya678612님의블로그"
+   }
+  },
+  {
+   "id": "c180d4595989825ee6cb1083c5298fae4e8978db",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 31일 토요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련으로...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=150412",
+   "published": "2026-10-31",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-31",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "6e0b478a7cbc9649c014dcf5ce6dae7ee8d0427c",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 30일 금요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련으로...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=150298",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "8fd005d3eb608ba1edef5a82f14dce220a889437",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "바르는 화장품 넘어 ‘먹는 뷰티’로… 독일 이너뷰티 시장의 기회",
+   "desc": "예를 들어 네덜란드의 K-뷰티 전문몰 NoticeMe와 뷰티 온라인몰 Boozyshop은 각각 뉴트리원의 비비랩(BB LAB) 콜라겐 제품과 푸드올로지(FOODOLOGY)의 젤리 제품을 독일 소비자에게 판매하고 있다. 독일 내 아시아...",
+   "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=244777",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "45aeb46ef0816f80fb8ee809d6a7db83a0e46629",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 29일 목요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련으로...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=150291",
+   "published": "2026-10-29",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "68757e8d4844c78e8efa9b2e4c46cb70fd69920f",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 28일 수요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=150066",
+   "published": "2026-10-28",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "5ab3dcb6abae5f0b2cd7f07da786f15f23d77163",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 27일 화요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=150054",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "9f6ce3827e6f372fed46de82c30c1ee273e48832",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 26일 월요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149915",
+   "published": "2026-10-26",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "8f648c6beacf50c3b6872c627d08ffb25949a224",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 25일 일요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149791",
+   "published": "2026-10-25",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "0cdd459b44c1d94967a0d9729bd69ba463649c47",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 24일 토요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149790",
+   "published": "2026-10-24",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "6e3812840d42f59b7181654d9db5b0edd69beac5",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 23일 금요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련으로...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149657",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "8e93791da6ade1ecc5015466cfab6b1646cc6ce2",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 22일 목요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149591",
+   "published": "2026-10-22",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "116533a65a8bfa6f853b42498fbb1926b8528c7b",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "라면 매대 뒤 립틴트…이마트24, '뷰티 편의점' 열었다",
+   "desc": "이외에도 신세계그룹 계열 패션 플랫폼 W컨셉과의 협업으로 양말과 티셔츠, 브라톱 등 18종이 마련됐으며 건강 관련 상품의 경우 휴온스엔과 비비랩 등 주요 브랜드의 제품 약 80종이 1000~3000원대로 책정됐다. 이마트24는...",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=577841&class=17&grp=",
+   "published": "2026-10-21",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "61c538368357abe80fec921fae7a39cea77d0430",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 21일 수요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149397",
+   "published": "2026-10-21",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-21",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "5c4e3c5ab3ad811a4a19da2ab8d8b68e9d659d95",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 20일 화요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련으로...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149250",
+   "published": "2026-10-20",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "19adfdf21791e9660ebcc49b9aaf0cc6a80e06ac",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24 '랩' 실험의 다음 단계…일반 점포서도 돈 될까",
+   "desc": "헬스존에는 휴온스엔·비비랩 협업 상품 등 약 80종을, 패션존에는 W컨셉의 상품 기획 노하우를 반영한 의류·잡화 18종을 배치했다. 올데이케어랩점은 이마트24가 이어온 '랩(Lab)' 시리즈의 연장선이다. 지난해 11월...",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=676019",
+   "published": "2026-10-19",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "eef7e8ebf5d9784ba38659af3b3bffd1ac735ddd",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 19일 월요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련으로...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149218",
+   "published": "2026-10-19",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "3c0ccb18b2f2091675af3092566c00fec806a666",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스∙뷰티∙패션 특화점 오픈…380여 종 구성",
+   "desc": "헬스존은 휴온스엔, 비비랩 등과 협업한 상품을 포함해 약 80종으로 구성했다. 모델들이 'W컨셉'과 협업한 러닝양말과 티셔츠 제품을 소개하고 있다. 패션존에서는 W컨셉과 협업한 러닝양말과 티셔츠 등 18종을...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=189460",
+   "published": "2026-10-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업",
+    "모델"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "6a5d076df3658f447936196de6ae9bcacb1c178f",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 18일 일요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "앞서 전날인 지난 17일 출제된 문제는 \"가을 밸런스 PICK 취향대로 픽, 선물도 픽!\"...(후략)\" 관련으로 정답은 '300명'이었다 또 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149177",
+   "published": "2026-10-18",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "93e4f3a856fa464a2c27930be1115e85a41f0fd2",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "“스무디 마시며 틴트 고른다”…편의점계 신세계 연 이마트24 [르포]",
+   "desc": "휴온스엔, 비비랩 등 주요 제약 브랜드와 협업해 제품의 전문성은 높였다. 1000~3000원대로 부담은 낮췄다. 헬스·뷰티·패션 카테고리를 강화했지만, 편의점의 기본은 유지했다. 과자와 컵라면, 음료 등 기존 상품에...",
+   "url": "https://biz.heraldcorp.com/article/10905132?ref=naver",
+   "published": "2026-10-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "53f9d201f52355a827608979ac11e096600d418b",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 17일 토요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "정답은 '300명'이다 앞서 지난 16일 출제된 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련으로 정답은 '저분자 콜라겐+히알루론산'이었다. 또 지난 15일 출제된 문제는...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149061",
+   "published": "2026-10-17",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "68f260ae158c34ef7517d33fb1fa4e1aee01df07",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "[현장] 편의점에 화장품 테스터가…이마트24 ‘올데이케어랩점’ 가보니",
+   "desc": "휴온스엔, 비비랩 등 관련 브랜드 상품 약 80종을 갖췄으며, 가격은 1000~3000원대다. 제품은 스틱형 분말과 샷, 음료 등 물 없이 간편하게 섭취할 수 있는 형태를 중심으로 구성했다. 이마트24 관계자는 “제품 용량을 하루...",
+   "url": "https://www.donga.com/news/Economy/article/all/20261016/134857490/2",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "02f2d41bfe5d4d66ca130ff50f68311ebc82c293",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "\"올리브영 영역까지 넘본다\"…이마트24, 헬스·뷰티·패션 특화점포 오...",
+   "desc": "스틱형 분말과 샷, 음료 형태 등 간편하게 섭취할 수 있는 제품을 중심으로 구성하고, 휴온스엔과 비비랩 등 제약·건강 브랜드와 협업했다. 일부 단독 상품은 올데이케어랩점을 시작으로 전국 점포에 순차적으로...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065610585519584",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업",
+    "올리브영"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "cbfdf72e819c1c18b3d538313234a02874e80ed8",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "도시락 옆 화장품·양말…이마트24, 세 번째 특화점포 '올데이케어랩점...",
+   "desc": "휴온스엔·비비랩 등 건강 브랜드와 협업한 상품도 선보이며, 이마트24 단독 상품은 전국 매장에 순차적으로 도입할 계획이다. 다만 특화점포 자체를 동일한 형태로 전국에 확대하는 방식은 아니다. 올데이케어랩점은...",
+   "url": "https://www.g-enews.com/view.php?ud=2026101615401839671d2373fc0f_1",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "6fe070be0a39d7b4791c1a418e17f5f47bb82ef9",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "다이소인 줄 알았는데…1000원대 비타민 파는 '이곳' 정체 [현장+]",
+   "desc": "이와 함께 비타민·미네랄, 피로·활력, 면역 등 기능별로 세분화된 80여 종의 헬스 상품도 휴온스엔, 비비랩 등과의 협업을 통해 1000~3000원대의 부담 없는 가격으로 마련했다. \"일상 동선 속 가벼운 자기관리\" 이마트24...",
+   "url": "https://www.hankyung.com/article/202610165805g",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "5cccdc50c7d098eb54299011f72637cc2075ae14",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB Pay 오늘의 퀴즈 정답 10월 16일",
+   "desc": "비비랩 저분자 콜라겐의 핵심 성분 조합 확인 16일 오전 10시 KB Pay 오늘의 퀴즈는 뉴트리원 비비랩 저분자 콜라겐의 성분 조합을 묻는다. 문항은 해당 제품의 핵심 성분 조합을 고르는 내용이다. 정답은 ‘저분자...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=392938",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "66a5522f5ccb2f44e1447e3f64ef419b888fbca2",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "10월 16일 KB Pay·스타퀴즈·한국사 퀴즈 정답은?",
+   "desc": "이날 문제는 “뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?”라는 내용이다.... 이날 문제는 “뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?”라는 내용이다. 보기로는 ①...",
+   "url": "https://www.wikitree.co.kr/articles/1166665",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "c549a90d49e655362e376cbb7f616c9c9bbf3243",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "KB 페이(KB Pay) '리브메이트', 10월 16일 금요일 자 '오늘의 퀴즈' 정답...",
+   "desc": "이번 문제는 \"뉴트리원 비비랩 저분자 콜라겐의 핵심 성분 조합은 무엇일까요?\" 관련이다. 정답은 '저분자 콜라겐+히알루론산'이다 앞서 전날인 지난 15일 출제된 문제는 \"캐비로또에서는 OO을(를) 달성하면 최대...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=149042",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "콜라겐"
+   ]
+  },
+  {
+   "id": "cc6cce65fa8de4d200c012da852959467848e521",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "\"틴트 바르고 러닝양말 사고\"…이마트24, 헬스·뷰티·패션 특화점포 오...",
+   "desc": "'휴온스엔', '비비랩' 등 브랜드 상품과 함께 1000~3000원대 상품을 선보인다. 매장 공간도 상품 특성에 맞춰 구성했다. 핑크빛 라벤더와 이마트24의 오렌지색을 활용했으며, 색조 화장품을 직접 사용해 볼 수 있는 테스트...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=555413",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "78a5df1e9f0bbeb4b80aa5c3d5bbcc23a9de98ba",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 뷰티·패션·헬스 특화점포 연다…상품 380종 한자리에",
+   "desc": "휴온스엔, 비비랩 등 건강 관련 브랜드와 협업해 스틱형 분말과 샷, 음료형 상품 등을 1000~3000원대에 판매한다. 매장 내부는 헬스·뷰티·패션 특화존과 일반 편의점 공간, 다이닝 공간으로 구분했다. 화장품을 직접...",
+   "url": "https://www.etoday.co.kr/news/view/2636314",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "b65c382c65ab412a036241ead760985100232a9c",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 뷰티·패션·헬스 380종 갖춘 특화점포 선봬…전국 확대 추진",
+   "desc": "휴온스엔, 비비랩 등 건강 관련 브랜드와 협업한 상품을 포함했으며, 스틱형 분말과 음료 등 간편하게 섭취할 수 있는 제품을 중심으로 구성했다. 매장에는 샐러드와 고단백 간편식, 프로틴 음료 등 식품도 함께...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=210917",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "프로틴"
+   ]
+  },
+  {
+   "id": "71bfa44ff5e6a8f4b6d24591cf8532fbcbe840da",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 특화 '올데이케어랩점' 16일 개점",
+   "desc": "휴온스엔, 비비랩 등과 협업했으며 스틱형 분말·샷·음료형 등을 1000~3000원대에 마련했다. 이마트24는 특화점포에서 고객 반응과 상품 경쟁력을 확인한 뒤 전국 점포에 관련 상품을 순차적으로 확대 적용할...",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=138025",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "45ac2b9b18ebccfc52619686e56586706c6d87d2",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "[리테일 인사이드] 배민·쿠팡·G마켓·이마트24·SSG닷컴...\"할인에 체험...",
+   "desc": "패션 분야에서는 W컨셉과 협업한 러닝양말과 티셔츠 등 18종을 선보이며, 헬스 분야는 휴온스엔·비비랩 등과 협업해 비타민·미네랄부터 피로·활력 관리까지 건강 상품 약 80종을 구성한다. 매장에는 신선식품에서 뷰티...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=189346",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "d172073d0c4051cf254e4f9c26c5c034d63ab03a",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "라면 다음은 화장품·러닝복…이마트24, 편의점 실험 넓힌다",
+   "desc": "건강 상품은 휴온스엔·비비랩 등과 협업해 약 80종을 마련했다. 비타민·미네랄 등 상품군을 세분화하고, 스틱형 분말과 샷·음료형 등 간편하게 섭취할 수 있는 형태를 갖췄다. 주요 협업 상품 가격은 1000~3000원대다....",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=751129",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "7ee76ab139eb639e4f79cc99c0d5278e5d15a458",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 특화점포 ‘올데이케어랩’ 연다",
+   "desc": "휴온스엔, 비비랩 등과 협업한 상품도 포함됐으며 가격은 1000~3000원대다. 식품 공간에서는 샐러드와 고단백 간편식, 단백질 음료 등을 판매한다. 별도 스무디 공간에서는 트리플베리 스무디와 딸기망고블루베리...",
+   "url": "https://www.fntimes.com/html/view.php?ud=202610151433177096b5b890e35c_18",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "단백질"
+   ]
+  },
+  {
+   "id": "d105a50abb94fec616c77e2aa6c8afb62be5bf18",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "[편의점 브리핑] CU 꼬마김밥 400만개·GS25 화가 점주 협업·이마트24 뷰...",
+   "desc": "휴온스엔, 비비랩 등과 협업한 제품을 포함하며 가격은 1000~3000원대다. 매장에서는 샐러드와 고단백 간편식, 스무디 6종도 판매한다. 이마트24는 이번 특화점을 신상품 검증을 위한 시험 매장으로 활용한다. 고객...",
+   "url": "http://www.issuenbiz.com/news/articleView.html?idxno=80663",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "9df0637e0ca7c205efb0508b5728d3760b5320f0",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "“화장품에 러닝 의류까지 판매”…이마트 24, 헬스·뷰티·패션 특화매...",
+   "desc": "휴온스엔, 비비랩 등 주요 제약·건강 브랜드와 협업해 1000~3000원대에 분말·샷·음료 등을 다양하게 만날 수 있다. 패션은 신세계그룹 관계사 W컨셉과 협업해 18종 등을 내놨다. 최근 인기를 끄는 러닝 관련 수요에...",
+   "url": "https://www.mk.co.kr/article/12176663",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "c46c49db6bdf02642b94465ef1c9c8645fb15f80",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 특화점 ‘올데이케어랩점’ 16일 개점",
+   "desc": "‘휴온스엔’, ‘비비랩’ 등 제약·건강 브랜드와 협업한 제품도 1000~3000원대에 판매한다. 이마트24에서만 구매할 수 있는 단독 상품은 올데이케어랩점을 비롯한 전국 매장에 순차적으로 선보일 예정이다. 매장 동선은...",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000100912",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "3597f541d2c1953e36bf71399c8fda46a0069671",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24 '올데이케어랩' 오픈... 헬스·뷰티·패션 한곳에",
+   "desc": "특히 '휴온스엔', '비비랩' 등 주요 제약·건강 브랜드와 협업해 상품의 전문성을 높이고, 1000~3000원 대의 부담 없는 가격으로 선보여 소비 문턱을 낮췄다. 여기에 이마트24에서만 만날 수 있는 단독 상품을...",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=45516",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "2a63435e477804e2bdb81fe60ab42f3c6818805a",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 신설동에 헬스·뷰티·패션 특화점…관련 상품 380종 판매",
+   "desc": "휴온스엔과 비비랩 등과 협업한 제품을 준비했다. 매장 내부에는 화장품을 직접 사용해 볼 수 있는 테스트 공간도 마련했다. 샐러드와 고단백 간편식, 프로틴 음료 등 식품을 판매하는 공간과 스무디 판매 공간도 함께...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1415124",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "프로틴"
+   ]
+  },
+  {
+   "id": "5cc4961d41797a90aa8ae07c621f390d6fa26319",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 뷰티·패션에 헬스까지 총집합…'올데이케어랩점' 오픈",
+   "desc": "'휴온스엔' '비비랩' 등과 협업한 단독 상품은 전국 매장에서 순차적으로 선보인다. 핑크빛 라벤더와 이마트24 오렌지를 메인 컬러로 쓰고, 색조 상품을 직접 발라볼 수 있는 테스트 공간을 마련했다. 동선은 신선식품...",
+   "url": "https://www.etnews.com/20261015000180",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "510c3c738a119b0a9c7bf697cfcbf3de787179b0",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 특화점포 '올데이케어랩점' 오픈",
+   "desc": "헬스 카테고리는 휴온스엔, 비비랩 등과 협업한 건강 상품 약 80종을 판매한다. 비타민·미네랄, 피로·활력, 면역 등 기능별로 구성했고, 스틱형·샷·음료형 등 물 없이 먹을 수 있는 제품도 마련했다. 이마트24는...",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=856562",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "089dc1ca0ee6417d8902f7d7d890524200f5a3b8",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "편의점서 화장품 바르고 러닝복 구매... 이마트24, 업계 최초 'H&B' 특화...",
+   "desc": "'휴온스엔', '비비랩' 등 제약·건강 브랜드와 협업해 저렴한 가격으로 판매한다. 또 이마트24에서만 만날 수 있는 단독 상품을 '올데이케어랩점'을 포함한 전국 매장에 순차적으로 선보이며 상품 경쟁력을 한층...",
+   "url": "https://www.insight.co.kr/news/577808",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7b8c1b6d7c7300487355863aa4dc3d519929bc12",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 특화점포 '올데이케어랩점' 오픈…\"일반 점포 대비 10배 많은...",
+   "desc": "휴온스엔, 비비랩 등 제약·건강 관련 브랜드와 협업한 상품도 판매한다. 이마트24는 향후 단독 상품을 전국 매장으로 순차 확대할 계획이다. 매장 내부는 헬스·뷰티·패션 특화존과 일반 편의점 공간, 다이닝 공간 등으로...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2006210",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "407d9167432926127718ce646bc7192abbacd8ef",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 뷰티·패션 특화 편의점 선봬…신설동에 ‘올데이케어랩’ 개...",
+   "desc": "‘휴온스엔’, ‘비비랩’ 등 제약·건강 브랜드와 협업했으며 가격대는 1000~3000원대다. 이마트24 단독 상품도 올데이케어랩점을 포함한 전국 점포에 순차적으로 선보일 예정이다. ◇ 특화점포서 반응 검증…전국...",
+   "url": "https://www.socialvalue.kr/news/view/1065574616462823",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "695e6131e18144afa505204f6485ec709663fe98",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "편의점서 화장품·러닝웨어·건강식품 판다…이마트24, '올데이케어랩점...",
+   "desc": "휴온스엔과 비비랩 등 관련 브랜드와 협업하고, 가격대도 1000~3000원 수준으로 설정해 접근성을 높였다. 먹거리에서 뷰티·패션까지…매장 경험도 차별화 상품 구색뿐 아니라 매장 공간 설계에도 변화를 줬다. 핑크빛...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=90436",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "8128f6df6a46cdd329c0c248eebe57b301575cd0",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 신설동에 '올데이케어랩' 개점...뷰티·건강 상품 380종 집결",
+   "desc": "휴온스엔, 비비랩 등 관련 브랜드 상품을 1000~3000원대 가격으로 판매한다. 샐러드와 고단백 간편식, 단백질 음료 등도 함께 배치해 식품과 건강 관련 상품 간 연계성을 높였다. 매장 동선도 자기관리 관련 상품을...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=137375",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "단백질"
+   ]
+  },
+  {
+   "id": "0d55b760152d23b4529a12b356d2ae5b905270ee",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 특화점포 ‘올데이케어랩점’ 연다",
+   "desc": "헬스 카테고리는 휴온스엔, 비비랩 등과 협업해 스틱형·샷 형태의 건강 상품 80여종을 1000~3000원대에 선보인다. 이마트24는 특화점포를 테스트베드로 활용해 고객 반응과 상품 경쟁력을 검증한 뒤, 관련 상품을 전국...",
+   "url": "https://www.mydaily.co.kr/page/view/2026101509491211113",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "57a05831e864f0faa233e4aa6fd1e673b21908c7",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "틴트부터 러닝양말까지…이마트24, 헬스·뷰티·패션 특화점 선봬",
+   "desc": "휴온스엔·비비랩 등과 협업했으며, 스틱형 분말과 샷·음료 등 물 없이 섭취할 수 있는 제품을 중심으로 1000~3000원대에 판매한다. 단독 상품도 전국 점포에 순차적으로 출시할 계획이다. 올데이케어랩점의 핵심은 헬스...",
+   "url": "https://zdnet.co.kr/view/?no=20261015091822",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "0149cc80787c5ce91b9f7a82dd298bc7ed772b4b",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 특화점포 '올데이케어랩점' 전격 오픈",
+   "desc": "헬스 카테고리 역시 휴온스엔, 비비랩 등 주요 제약 및 건강 브랜드와 손잡고 물 없이 바로 섭취 가능한 분말과 음료 형태의 건강 상품 80여 종을 배치했습니다. 매장 인테리어 또한 라벤더와 오렌지 컬러를 메인으로...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4112335",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "1dbb4e10d07b949ce0072fedadf76bd7c0d67d2d",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 뷰티·패션 특화 매장 승부수… '올데이케어랩점' 출점",
+   "desc": "휴온스엔, 비비랩 등 주요 건기식 브랜드와 협력해 접근성을 높였다. 매장 동선은 간편식(FF)에서 시작해 뷰티, 패션, 건강식품으로 이어지도록 일방통행 구조를 적용했다. 고객이 이동하며 자연스럽게 관련 상품군을...",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=120012",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "567a0d2f36139571d2f45893542cb77b8f26d2c0",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "특화점포 확대하는 이마트24… 헬스·뷰티·패션 ‘올데이케어랩점’ 오...",
+   "desc": "휴온스엔·비비랩 등과 협업했으며, 물 없이 섭취할 수 있는 스틱형 분말과 샷·음료형 상품을 1000~3000원대에 마련했다. 단독 상품은 전국 매장에 순차적으로 확대할 예정이다. 매장 동선은 간편식에서 뷰티·패션...",
+   "url": "https://www.viva100.com/article/20261015500223",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "eda38a9a49a721f15c02b15e4c55e9438e697218",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 결합 '올데이케어랩점' 오픈",
+   "desc": "'휴온스엔', '비비랩' 등 주요 제약·건강 브랜드와 협업하고, 가격대는 1000~3000원 수준으로 낮췄다. 양호승 이마트24 MD 상무는 \"올데이케어랩점은 편의점에서만 경험 가능한 새로운 쇼핑 공간 구현 특화점포\"라며...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=280542",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "cb0d28bfbea38e3a28cc5e0ae9468f32e15951b5",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 뷰티·패션·헬스로 영토 확장 … 특화점포 '올데이케어랩점...",
+   "desc": "휴온스엔·비비랩 등 건강 전문 브랜드와 협업해 1000~3000원대 상품을 중심으로 구성했다. 매장은 헬스·뷰티·패션 특화존과 일반 편의점 공간, 다이닝 공간으로 나뉜다. 화장품 테스트 공간을 비롯해 샐러드·고단백...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/15/2026101500021.html",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "ab17d331599b5423a3720814eeda71ef14b79d21",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "[유통딜리버리] 신세계百ㆍ현대百ㆍ롯데마트ㆍ이마트ㆍ홈플러스익스프...",
+   "desc": "헬스 카테고리는 휴온스엔, 비비랩 등과 협업한 건강 상품 약 80종을 갖췄다. ▲SSG닷컴 ‘쓱7클럽’ 티빙형, 출시 반년 만에 가입자 3배 증가 SSG닷컴은 멤버십 ‘쓱7클럽’ 티빙형 가입자가 9월 기준 출시 첫 달인 3월...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202610150911543790655",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "85348b48e07b63fac92ebb554671d00310d53a40",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 특화점 '올데이케어랩' 오픈",
+   "desc": "스틱형 분말과 샷, 음료형 등 물 없이 섭취할 수 있는 제품을 중심으로 구성했으며 휴온스엔과 비비랩 등 제약·건강 브랜드와 협업한 상품도 판매한다. 매장 내부는 간편식 공간에서 시작해 뷰티존과 패션존, 스무디...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=149437",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "e620864d5edc56a08972dd8157b1f6637ca12ba9",
+   "brand": "bblab",
+   "source": "naver_news",
+   "title": "이마트24, 헬스·뷰티·패션 한곳에…라이프스타일 특화 '올데이케어랩...",
+   "desc": "스틱형 분말과 샷, 음료형 등 간편하게 섭취할 수 있는 제품을 중심으로 구성했으며 '휴온스엔', '비비랩' 등 건강 관련 브랜드와 협업해 상품 구색을 다양화했다. 이마트24는 단독 상품도 전국 점포에 순차적으로 확대할...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=136044",
+   "published": "2026-10-15",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "1e536c7e818d4720694dd6a4f4377b084028bdb6",
+   "brand": "nutricore",
+   "source": "naver_news",
+   "title": "뉴트리코어, 호주산 발효 양태반 담은 '플라세넥스 발효 양태반 맥스' 출...",
+   "desc": "자연주의 비타민 브랜드 뉴트리코어가 중년 이후 활력과 영양 관리를 위한 신제품 '뉴트리코어 x Dr 플라세넥스 발효 양태반 맥스'를 출시했다고 밝혔다. 이번에 새롭게 선보인 '플라세넥스 발효 양태반 맥스'는 청정...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=55611",
+   "published": "2026-10-23",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민"
+   ]
+  },
+  {
+   "id": "7ea1280fa8ea0599c777f558ecc78d987b3a035a",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, 현대이지웰 '2026년 우수 협력사' 베스트 파트너상 수상",
+   "desc": "건강기능식품 전문 브랜드 내츄럴플러스를 운영하는 ㈜헬스하우스가 지난 10월 15일 현대이지웰 본사에서 열린 '2026년 우수 협력사' 시상식에서 베스트 파트너상을 수상했다고 밝혔다. ㈜헬스하우스는 '내 몸에...",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=248702",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "6a8eeb9efa65748457c535a5a4caea5cf50f36bc",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "내츄럴플러스, 스페인산 ‘유기농 레드와인비니거 100’ 출시",
+   "desc": "내츄럴플러스 제공 내츄럴플러스가 스페인산 유기농 레드와인을 원료로 약 3개월간의 숙성 과정을 거쳐 완성한 ‘유기농 레드와인비니거 100’을 출시했다. ‘내츄럴플러스 유기농 레드와인비니거 100’은 스페인의...",
+   "url": "http://www.segyebiz.com/newsView/20261016511280?OutUrl=naver",
+   "published": "2026-10-19",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "34203f831a50e5e5ec3aff4f6fffa2016d3fffd2",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, 앱 전용 행사 '퍼스트앱더블데이' 연다",
+   "desc": "판매 상품은 ▲코오롱제약 마이크로바이옴 20억 생유산균과 내츄럴플러스 알부민·비타민D·오메가3 등 9000원대 상품부터 ▲K2 베이직 슬림 다운, 내셔널지오그래픽 레이만 하이넥 덕다운 점퍼 등 10만원대 아우터까지...",
+   "url": "https://zdnet.co.kr/view/?no=20261005104532",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "da121e035abd5c68e70412667656e7e037dc131f",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, 앱 전용 '퍼스트앱더블데이' 진행…할인·적립 혜택 강화",
+   "desc": "환절기 건강관리를 위한 코오롱제약 마이크로바이옴 20억 생유산균, 내츄럴플러스 알부민·비타민D·오메가3 등 9000원대 상품부터 K2 베이직 슬림 다운, 내셔널지오그래픽 레이만 하이넥 덕다운 점퍼 등 10만 원대...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=148302",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "22ac8aa6bcf96a754efa58aa3c165612d58049fd",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, '퍼스트앱더블데이' 10월 행사 진행",
+   "desc": "환절기 건강관리를 위한 코오롱제약 마이크로바이옴 20억 생유산균, 내츄럴플러스 알부민·비타민D·오메가3 등 9000원대 상품부터 K2 베이직 슬림 다운, 내셔널지오그래픽 레이만 하이넥 덕다운 점퍼 등 10만 원대...",
+   "url": "http://www.metroseoul.co.kr/article/20261005500010",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "8d955266dc367b888ebcca363d4e0431eafaecc9",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, 앱 전용 '퍼스트앱더블데이'…할인·적립 혜택 강화",
+   "desc": "코오롱제약 마이크로바이옴 20억 생유산균과 내츄럴플러스 알부민·비타민D·오메가3 등 건강 관련 상품부터 K2 베이직 슬림 다운, 내셔널지오그래픽 레이만 하이넥 덕다운 점퍼 등 아우터까지 선보인다. 김은수 롯데온...",
+   "url": "https://www.etnews.com/20261005000016",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "0affbbd0ce68f006602b2a3cc3f2402fc0f1433a",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, 6일까지 앱 전용 '퍼스트앱더블데이'…할인·적립 혜택 강화",
+   "desc": "유한킴벌리·아이닉·히말라야·내셔널지오그래픽·프로쉬·JMW 등이 참여하며, 환절기 건강관리용 코오롱제약 마이크로바이옴 20억 생유산균, 내츄럴플러스 알부민·비타민D·오메가3 등 9000원대 상품부터 K2...",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=312506",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "7a1435aa3aa580cd84c785561dd251fb4262ee3c",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, 앱 전용 '퍼스트앱더블데이'...할인·적립 혜택",
+   "desc": "환절기 건강관리를 위한 코오롱제약 마이크로바이옴 20억 생유산균, 내츄럴플러스 알부민·비타민D·오메가3 등 9,000원대 상품부터 K2 베이직 슬림 다운, 내셔널지오그래픽 레이만 하이넥 덕다운 점퍼 등 10만원대...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=770999",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "457eb58a0cb3d64402d87f6c186db7c0c995726e",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, '퍼스트앱더블데이' 10월 행사 진행…할인·적립 혜택 강화",
+   "desc": "환절기 건강관리를 위한 코오롱제약 마이크로바이옴 20억 생유산균, 내츄럴플러스 알부민·비타민D·오메가3 등 9천원대 상품부터 K2 베이직 슬림 다운, 내셔널지오그래픽 레이만 하이넥 덕다운 점퍼 등 10만 원대...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=134918",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "9aef18668044f6974e7ef07ae6f6e6274a3278b1",
+   "brand": "naturalplus",
+   "source": "naver_news",
+   "title": "롯데온, 앱 전용 '퍼스트앱더블데이'…할인·적립 혜택 강화",
+   "desc": "환절기 건강관리를 위한 코오롱제약 마이크로바이옴 20억 생유산균, 내츄럴플러스 알부민·비타민D·오메가3 등 9000원대 상품부터 K2 베이직 슬림 다운, 내셔널지오그래픽 레이만 하이넥 덕다운 점퍼 등 10만원대...",
+   "url": "https://www.newsis.com/view/NISX20261002_0003813080",
+   "published": "2026-10-05",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립"
+   ],
+   "products": [
+    "유산균",
+    "비타민",
+    "비타민D",
+    "오메가3"
+   ]
+  },
+  {
+   "id": "5eb7744042dc88f8ba364aabf2694bce33110961",
+   "brand": "coretamin",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 플러스 120정 후기, 맥스와 비교하니 여기서 선택....",
+   "desc": "쿠팡 반면 비교 대상으로 많이 보이는 코어타민 파라다이스 그레인 맥스 플러스 역시 600mg × 120정 구성이고, 공식 판매 페이지의 노출 가격은 19,800원이었습니다. 코어타민 여기에서 저는 한 번 멈췄습니다....",
+   "url": "https://blog.naver.com/279ilvan/224439439339",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "건강정보연구소"
+   }
+  },
+  {
+   "id": "4c56ce9d42e6b9531adbdf2b75a8299017dda407",
+   "brand": "myfit",
+   "source": "naver_news",
+   "title": "동국제약, 센텔리안24 해외 확장 속 올해 매출 1조 돌파 전망",
+   "desc": "센텔리안24의 피부관리 제품군을 넓히는 동시에 건강기능식품 브랜드 '마이핏'도 헬스케어 영역의 새로운 성장축으로 육성하고 있다. 리포트는 이러한 채널과 브랜드 확장이 향후 화장품 사업 성장의 핵심이 될...",
+   "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70045",
+   "published": "2026-10-27",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "d43b26f032de8fb0b48946cd04b5df6a4eb0339b",
+   "brand": "myfit",
+   "source": "naver_news",
+   "title": "'제약' 떼는 동국제약, 실적은 이미 '토탈 헬스케어'",
+   "desc": "센텔리안24 마데카프라임 등 미용기기를 선보였으며, 건강기능식품과 생활용품 분야에서도 마이핏, 센시안, 덴트릭스 등 다양한 브랜드를 운영하고 있다. 2024년에는 사업 확장을 위한 인수합병에도 나섰다. 4월...",
+   "url": "http://www.press9.kr/news/articleView.html?idxno=84183",
+   "published": "2026-10-14",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "f43c81c1e2942b3ea962c08a6043d03b149837bf",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, 네이버 '슈퍼적립 위크' 돌입… \"건강식품 최대 15% 적립...",
+   "desc": "헬스케어 전문 브랜드 GNM자연의품격이 네이버와 손잡고 대규모 적립 프로모션과 신제품 할인 이벤트에 나선다. GNM자연의품격은 2026년 11월 1일부터 8일까지 네이버 브랜드스토어에서 '슈퍼적립 위크' 기획전을...",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=66732",
+   "published": "2026-10-30",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "기획전",
+    "이벤트"
+   ],
+   "promo": [
+    "할인",
+    "이벤트",
+    "적립",
+    "%"
+   ],
+   "products": []
+  },
+  {
+   "id": "5f1cd5f50fd9a7ffaf72ce6e0364f59ba5b2fd97",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, 체지방 감소 기능성 '비피더스 B3 유산균 다이어트 프로...",
+   "desc": "지엔엠라이프의 헬스케어 전문 브랜드 GNM자연의품격이 장 건강과 체지방 감소를 동시에 고려한 신제품 '비피더스 B3 유산균 다이어트 프로'를 출시했다. 이번 신제품은 국내에서 처음으로 체지방 감소 기능성을...",
+   "url": "https://www.ikunkang.com/news/articleView.html?idxno=51707",
+   "published": "2026-10-26",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "유산균",
+    "다이어트"
+   ]
+  },
+  {
+   "id": "2ceabca2e7d6289c76f6707ad0e46dc93a0280bf",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, '액상 젖산 마그네슘' 신제품 2종 출시",
+   "desc": "지엔엠라이프의 헬스케어 전문 브랜드 'GNM자연의품격'이 체내 흡수율을 높인 유기염 젖산 마그네슘과 비타민B군, 아연을 더한 액상 마그네슘 신제품 2종을 새로 선보였다. 이번 신제품은 포장 형태와 맛에 따라 ▲액상...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=55302",
+   "published": "2026-10-16",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "비타민",
+    "마그네슘",
+    "아연"
+   ]
+  },
+  {
+   "id": "36a0316c4d305cfcfd3209047a55a6eaa9fbc609",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, 건강기능식품 ‘프리미엄 강황 커큐민 맥스’ 출시",
+   "desc": "(주)지엔엠라이프의 헬스케어 전문 브랜드 ‘GNM자연의품격’이 건강기능식품 라인의 신제품 ‘프리미엄 강황 커큐민 맥스’를 선보였다. ‘GNM 프리미엄 강황 커큐민 맥스’의 핵심 원료인 강황추출물은 국내에서...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592337993191",
+   "published": "2026-10-12",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "7672e156bd0696fb54e36032179266e482e4fcb2",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "관절 건기식도 1200mg 전쟁…풀무원·유한·대원·동원, 액티브 시니어 ...",
+   "desc": "대전충남소비자연맹이 지난해 시중 제품을 구입해 실시한 시험·평가에는 GNM자연의품격, JW중외제약, 뉴트리원, 대상웰라이프, 종근당, 종근당건강, 한미양행 등 7개 브랜드 제품이 포함됐다. 기존 건강기능식품...",
+   "url": "https://www.segye.com/newsView/20261011503254?OutUrl=naver",
+   "published": "2026-10-11",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": []
+  },
+  {
+   "id": "c73c071efdb59fc4a99fd758e2c92e26c3028613",
+   "brand": "gnm",
+   "source": "naver_news",
+   "title": "GNM자연의품격, 멜라토닌 신제품 '멜라루나 구미젤리' 출시",
+   "desc": "지엔엠라이프의 헬스케어 전문 브랜드 'GNM자연의품격'이 헬시푸드 라인의 멜라토닌 신제품 '멜라루나 구미젤리'를 선보였다. 이번 신제품은 건강한 나이트 루틴을 만들고 싶은 소비자를 겨냥한 구미 젤리 형태의...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=54901",
+   "published": "2026-10-02",
+   "firstSeen": "2026-12-14",
+   "date": "2026-10-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "출시"
+   ],
+   "promo": [],
+   "products": []
+  }
+ ]
+}

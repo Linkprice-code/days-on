@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "77b4008124bef4153218817b06ecb48defad6d8b",
+   "brand": "labonlab",
+   "source": "naver_news",
+   "title": "랩온랩, 고단백 결정체 초유프로틴",
+   "desc": "단백질을 22%나 함유한 고단백 결정체로 인기몰이 중인 초유 프로틴, 그 중에서도 랩온랩 프리미엄 초유 프로틴이 연일 강세다. 이미 초유 관련 식품군 다수의 부문에서 1위를 달성한 바 있는 랩온랩 초유 프로틴은 일부...",
+   "url": "http://www.gukjenews.com/news/articleView.html?idxno=2156995",
+   "published": "2021-02-04",
+   "firstSeen": "2026-12-14",
+   "date": "2021-02-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "단백질",
+    "프로틴"
+   ]
+  }
+ ]
+}
