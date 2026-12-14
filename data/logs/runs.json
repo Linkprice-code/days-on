@@ -1,0 +1,435 @@
+[
+ {
+  "runAt": "2026-12-14T10:32:09.829+09:00",
+  "date": "2026-12-14",
+  "trigger": "workflow_dispatch",
+  "durationMs": 38363,
+  "summary": {
+   "ok": 15,
+   "skipped": 0,
+   "error": 45
+  },
+  "results": [
+   {
+    "collector": "naver_news",
+    "brand": "dayzon",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "dayzon",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "dayzon",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "drlean",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "drlean",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "drlean",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "bionlab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "bionlab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "bionlab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "nutrikey",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "nutrikey",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "nutrikey",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "bblab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "bblab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "bblab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "nutricore",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "nutricore",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "nutricore",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "naturalplus",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "naturalplus",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "naturalplus",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "labonlab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "labonlab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "labonlab",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "jayeonbareum",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "jayeonbareum",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "jayeonbareum",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "jayeonsaegin",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "jayeonsaegin",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "jayeonsaegin",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "coretamin",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "coretamin",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "coretamin",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "myfit",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "myfit",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "myfit",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "goodhabit",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "goodhabit",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "goodhabit",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "newcentury",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "newcentury",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "newcentury",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "gnm",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "gnm",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "gnm",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 401: {\"error\":{\"errorCode\":401,\"message\":\"요청한 API는 이 Application에서 활성화되어 있지 않습니다.\"}}"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "dayzon",
+    "status": "ok",
+    "count": 14,
+    "message": "'데이즈온' 최근 26주 클릭 지수(최고 0.9)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "drlean",
+    "status": "ok",
+    "count": 25,
+    "message": "'닥터린' 최근 26주 클릭 지수(최고 23.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "bionlab",
+    "status": "ok",
+    "count": 5,
+    "message": "'바이온랩' 최근 26주 클릭 지수(최고 0.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "nutrikey",
+    "status": "ok",
+    "count": 25,
+    "message": "'뉴트리케이' 최근 26주 클릭 지수(최고 13.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "bblab",
+    "status": "ok",
+    "count": 3,
+    "message": "'비비랩' 최근 26주 클릭 지수(최고 0.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "nutricore",
+    "status": "ok",
+    "count": 25,
+    "message": "'뉴트리코어' 최근 26주 클릭 지수(최고 29)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "naturalplus",
+    "status": "ok",
+    "count": 25,
+    "message": "'내츄럴플러스' 최근 26주 클릭 지수(최고 6.1)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "labonlab",
+    "status": "ok",
+    "count": 25,
+    "message": "'랩온랩' 최근 26주 클릭 지수(최고 93.4)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "jayeonbareum",
+    "status": "ok",
+    "count": 25,
+    "message": "'자연바름' 최근 26주 클릭 지수(최고 100)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "jayeonsaegin",
+    "status": "ok",
+    "count": 23,
+    "message": "'자연새긴' 최근 26주 클릭 지수(최고 1.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "coretamin",
+    "status": "ok",
+    "count": 24,
+    "message": "'코어타민' 최근 26주 클릭 지수(최고 18.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "myfit",
+    "status": "ok",
+    "count": 23,
+    "message": "'마이핏' 최근 26주 클릭 지수(최고 1.6)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "goodhabit",
+    "status": "ok",
+    "count": 21,
+    "message": "'올바른습관' 최근 26주 클릭 지수(최고 7.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "newcentury",
+    "status": "ok",
+    "count": 25,
+    "message": "'뉴센트리' 최근 26주 클릭 지수(최고 2.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "gnm",
+    "status": "ok",
+    "count": 25,
+    "message": "'GNM자연의품격' 최근 26주 클릭 지수(최고 21.3)"
+   }
+  ]
+ }
+]
