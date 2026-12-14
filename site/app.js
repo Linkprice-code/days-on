@@ -345,18 +345,20 @@ function renderStatus() {
   const cols = [...new Set((last?.results || []).map((x) => x.collector))];
   const cell = (rr) => (!rr ? '<span class="no">–</span>' : `<span class="tag ${rr.status === 'ok' ? 'pos' : rr.status === 'error' ? 'neg' : ''}" title="${esc(rr.message)}">${rr.status === 'ok' ? `정상 ${rr.count}` : rr.status === 'error' ? '오류' : '미설정'}</span>`);
   const errs = D.runs.flatMap((run) => run.results.filter((x) => x.status === 'error').map((x) => ({ ...x, runAt: run.runAt }))).slice(0, 60);
-  $('#tab-status').innerHTML = `<h2>매체별 자동 수집 가능 범위 <small>검증일 ${esc(D.cov.verifiedAt)}</small></h2>
+  // 수집 범위·근거 표는 평소엔 접어 두고, 필요할 때만 펼쳐 봄
+  const cov = `<details class="fold"><summary>매체별 자동 수집 가능 범위·근거 <small>검증일 ${esc(D.cov.verifiedAt)} · 눌러서 펼치기</small></summary>
     <p class="note">${esc(D.cov.summary)}</p>
     <div class="scroll"><table class="wide"><thead><tr><th>매체</th><th>대상</th><th>방식</th><th>필요 설정</th><th>근거</th></tr></thead><tbody>
-    ${D.cov.items.map((c) => `<tr><td>${pfBadge(c.platform)}</td><td class="txt">${esc(c.target)}</td><td class="txt">${c.mode === 'auto' ? '<span class="tag pos">자동</span>' : c.mode === 'auto-optional' ? '<span class="tag warn">자동(설정 시)</span>' : '<span class="tag">수동 등록</span>'}<div class="note">${esc(c.method)}</div></td><td class="note">${esc(c.needs)}</td><td class="note">${esc(c.evidence)}</td></tr>`).join('')}</tbody></table></div>
-    <h2>최근 실행 결과 <small>${last ? `${esc(last.runAt.slice(0, 16).replace('T', ' '))} · ${esc(last.trigger)} · 정상 ${last.summary.ok} / 미설정 ${last.summary.skipped} / 오류 ${last.summary.error}` : '실행 기록 없음'}</small></h2>
+    ${D.cov.items.map((c) => `<tr><td>${pfBadge(c.platform)}</td><td class="txt">${esc(c.target)}</td><td class="txt">${c.mode === 'auto' ? '<span class="tag pos">자동</span>' : c.mode === 'auto-optional' ? '<span class="tag warn">자동(설정 시)</span>' : '<span class="tag">수동 등록</span>'}<div class="note">${esc(c.method)}</div></td><td class="note">${esc(c.needs)}</td><td class="note">${esc(c.evidence)}</td></tr>`).join('')}</tbody></table></div></details>`;
+  $('#tab-status').innerHTML = `<h2>최근 실행 결과 <small>${last ? `${esc(last.runAt.slice(0, 16).replace('T', ' '))} · ${esc(last.trigger)} · 정상 ${last.summary.ok} / 미설정 ${last.summary.skipped} / 오류 ${last.summary.error}` : '실행 기록 없음'}</small></h2>
     ${last ? `<div class="scroll"><table><thead><tr><th>경쟁사</th>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${D.brands.map((b) => `<tr><td>${esc(D.brandName[b])}</td>${cols.map((c) => `<td class="c">${cell(last.results.find((x) => x.brand === b && x.collector === c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="note">칸에 마우스를 올리면 상세 메시지가 보입니다.</p>` : '<div class="empty">아직 자동 수집이 실행되지 않았습니다.</div>'}
     <h2>오류 기록 <small>최근 ${errs.length}건</small></h2>
     ${errs.length ? `<div class="scroll"><table><thead><tr><th>실행 시각</th><th>수집기</th><th>경쟁사</th><th>메시지</th></tr></thead><tbody>${errs.map((e) => `<tr><td>${esc(e.runAt.slice(0, 16).replace('T', ' '))}</td><td>${esc(e.collector)}</td><td>${esc(D.brandName[e.brand] || e.brand)}</td><td class="note">${esc(e.message)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">기록된 오류가 없습니다.</div>'}
     <h2>수동 등록 파일 검사</h2>
     ${(D.site.buildErrors || []).length ? `<div class="scroll"><table><thead><tr><th>파일</th><th>문제</th></tr></thead><tbody>${D.site.buildErrors.map((e) => `<tr><td>${esc(e.file)}</td><td class="down txt">${esc(e.message)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">문제 없음</div>'}
     <h2>실행 이력</h2><div class="scroll"><table><thead><tr><th>시각</th><th>방식</th><th>소요</th><th>정상</th><th>미설정</th><th>오류</th></tr></thead><tbody>
-    ${D.runs.slice(0, 30).map((x) => `<tr><td>${esc(x.runAt.slice(0, 16).replace('T', ' '))}</td><td>${esc(x.trigger)}</td><td class="num">${Math.round(x.durationMs / 1000)}초</td><td class="num">${x.summary.ok}</td><td class="num">${x.summary.skipped}</td><td class="num">${x.summary.error}</td></tr>`).join('')}</tbody></table></div>`;
+    ${D.runs.slice(0, 30).map((x) => `<tr><td>${esc(x.runAt.slice(0, 16).replace('T', ' '))}</td><td>${esc(x.trigger)}</td><td class="num">${Math.round(x.durationMs / 1000)}초</td><td class="num">${x.summary.ok}</td><td class="num">${x.summary.skipped}</td><td class="num">${x.summary.error}</td></tr>`).join('')}</tbody></table></div>
+    ${cov}`;
 }
 
 /* ---------- 수동 등록 ---------- */
