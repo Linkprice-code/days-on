@@ -315,7 +315,7 @@ async function renderSocial() {
   const recent = ms.slice(0, 150);
   const mlist = recent.length ? `<div class="scroll"><table><thead><tr><th>날짜</th><th>경쟁사</th><th>출처</th><th>반응</th><th>내용</th></tr></thead><tbody>
     ${recent.map((m) => `<tr><td>${m.date}${m.published ? '' : '<div class="note">수집일</div>'}</td><td>${esc(D.brandName[m.brand])}</td><td>${SRC[m.source] || m.source}</td><td>${sentTag(m.sentiment)}</td>
-      <td><a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.title)}</a><div class="note">${esc(m.desc)}</div></td></tr>`).join('')}</tbody></table></div>${ms.length > 150 ? `<p class="note">최근 150건만 표시 (전체 ${ms.length}건)</p>` : ''}`
+      <td class="txt"><a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.title)}</a><div class="note">${esc(m.desc)}</div></td></tr>`).join('')}</tbody></table></div>${ms.length > 150 ? `<p class="note">최근 150건만 표시 (전체 ${ms.length}건)</p>` : ''}`
     : '<div class="empty">선택 기간에 수집된 언급이 없습니다.</div>';
 
   $('#tab-social').innerHTML = `<h2>언급량 <small>${rangeText(r)} · 네이버 뉴스·블로그·카페</small></h2>
@@ -331,10 +331,10 @@ async function renderIssues() {
   const ms = await mentions(r);
   const risk = ms.filter((m) => m.issue?.length), mk = ms.filter((m) => m.marketing?.length || m.promo?.length);
   const notes = D.notes.items.filter((n) => S.brands.has(n.brand));
-  const row = (m, tags) => `<tr><td>${m.date}</td><td>${esc(D.brandName[m.brand])}</td><td>${SRC[m.source] || m.source}</td><td>${tags.map((t) => `<span class="tag ${t[1]}">${esc(t[0])}</span>`).join('')}</td><td><a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.title)}</a></td></tr>`;
+  const row = (m, tags) => `<tr><td>${m.date}</td><td>${esc(D.brandName[m.brand])}</td><td>${SRC[m.source] || m.source}</td><td class="tags">${tags.map((t) => `<span class="tag ${t[1]}">${esc(t[0])}</span>`).join('')}</td><td class="txt"><a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.title)}</a></td></tr>`;
   const tbl = (arr, fn) => (arr.length ? `<div class="scroll"><table><thead><tr><th>날짜</th><th>경쟁사</th><th>출처</th><th>키워드</th><th>제목</th></tr></thead><tbody>${arr.map(fn).join('')}</tbody></table></div>` : '<div class="empty">해당 기간에 감지된 항목이 없습니다.</div>');
   $('#tab-issues').innerHTML = `<h2>경쟁사별 주요 마케팅 특이사항 <small>직접 확인 후 등록한 내용</small></h2>
-    ${notes.length ? `<div class="scroll"><table><thead><tr><th>확인일</th><th>경쟁사</th><th>내용</th><th>출처</th></tr></thead><tbody>${notes.map((n) => `<tr><td>${n.confirmedDate}</td><td>${esc(D.brandName[n.brand])}</td><td>${esc(n.text)}</td><td><a href="${esc(safeUrl(n.sourceUrl))}" target="_blank" rel="noopener">출처</a></td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">등록된 특이사항이 없습니다. 수동 등록 탭에서 ‘특이사항’으로 추가할 수 있습니다.</div>'}
+    ${notes.length ? `<div class="scroll"><table><thead><tr><th>확인일</th><th>경쟁사</th><th>내용</th><th>출처</th></tr></thead><tbody>${notes.map((n) => `<tr><td>${n.confirmedDate}</td><td>${esc(D.brandName[n.brand])}</td><td class="txt">${esc(n.text)}</td><td><a href="${esc(safeUrl(n.sourceUrl))}" target="_blank" rel="noopener">출처</a></td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">등록된 특이사항이 없습니다. 수동 등록 탭에서 ‘특이사항’으로 추가할 수 있습니다.</div>'}
     <h2>브랜드 이슈 감지 <small>${rangeText(r)} · 허위·과대광고·부작용·회수·식약처 등 위험 키워드</small></h2>${tbl(risk, (m) => row(m, m.issue.map((t) => [t, 'neg'])))}
     <h2>마케팅·프로모션 언급 <small>신제품·출시·협업·할인 등 키워드</small></h2>${tbl(mk, (m) => row(m, [...(m.marketing || []).map((t) => [t, '']), ...(m.promo || []).map((t) => [t, 'warn'])]))}`;
 }
@@ -348,13 +348,13 @@ function renderStatus() {
   $('#tab-status').innerHTML = `<h2>매체별 자동 수집 가능 범위 <small>검증일 ${esc(D.cov.verifiedAt)}</small></h2>
     <p class="note">${esc(D.cov.summary)}</p>
     <div class="scroll"><table class="wide"><thead><tr><th>매체</th><th>대상</th><th>방식</th><th>필요 설정</th><th>근거</th></tr></thead><tbody>
-    ${D.cov.items.map((c) => `<tr><td>${pfBadge(c.platform)}</td><td>${esc(c.target)}</td><td>${c.mode === 'auto' ? '<span class="tag pos">자동</span>' : c.mode === 'auto-optional' ? '<span class="tag warn">자동(설정 시)</span>' : '<span class="tag">수동 등록</span>'}<div class="note">${esc(c.method)}</div></td><td class="note">${esc(c.needs)}</td><td class="note">${esc(c.evidence)}</td></tr>`).join('')}</tbody></table></div>
+    ${D.cov.items.map((c) => `<tr><td>${pfBadge(c.platform)}</td><td class="txt">${esc(c.target)}</td><td class="txt">${c.mode === 'auto' ? '<span class="tag pos">자동</span>' : c.mode === 'auto-optional' ? '<span class="tag warn">자동(설정 시)</span>' : '<span class="tag">수동 등록</span>'}<div class="note">${esc(c.method)}</div></td><td class="note">${esc(c.needs)}</td><td class="note">${esc(c.evidence)}</td></tr>`).join('')}</tbody></table></div>
     <h2>최근 실행 결과 <small>${last ? `${esc(last.runAt.slice(0, 16).replace('T', ' '))} · ${esc(last.trigger)} · 정상 ${last.summary.ok} / 미설정 ${last.summary.skipped} / 오류 ${last.summary.error}` : '실행 기록 없음'}</small></h2>
     ${last ? `<div class="scroll"><table><thead><tr><th>경쟁사</th>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${D.brands.map((b) => `<tr><td>${esc(D.brandName[b])}</td>${cols.map((c) => `<td class="c">${cell(last.results.find((x) => x.brand === b && x.collector === c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="note">칸에 마우스를 올리면 상세 메시지가 보입니다.</p>` : '<div class="empty">아직 자동 수집이 실행되지 않았습니다.</div>'}
     <h2>오류 기록 <small>최근 ${errs.length}건</small></h2>
     ${errs.length ? `<div class="scroll"><table><thead><tr><th>실행 시각</th><th>수집기</th><th>경쟁사</th><th>메시지</th></tr></thead><tbody>${errs.map((e) => `<tr><td>${esc(e.runAt.slice(0, 16).replace('T', ' '))}</td><td>${esc(e.collector)}</td><td>${esc(D.brandName[e.brand] || e.brand)}</td><td class="note">${esc(e.message)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">기록된 오류가 없습니다.</div>'}
     <h2>수동 등록 파일 검사</h2>
-    ${(D.site.buildErrors || []).length ? `<div class="scroll"><table><thead><tr><th>파일</th><th>문제</th></tr></thead><tbody>${D.site.buildErrors.map((e) => `<tr><td>${esc(e.file)}</td><td class="down">${esc(e.message)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">문제 없음</div>'}
+    ${(D.site.buildErrors || []).length ? `<div class="scroll"><table><thead><tr><th>파일</th><th>문제</th></tr></thead><tbody>${D.site.buildErrors.map((e) => `<tr><td>${esc(e.file)}</td><td class="down txt">${esc(e.message)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">문제 없음</div>'}
     <h2>실행 이력</h2><div class="scroll"><table><thead><tr><th>시각</th><th>방식</th><th>소요</th><th>정상</th><th>미설정</th><th>오류</th></tr></thead><tbody>
     ${D.runs.slice(0, 30).map((x) => `<tr><td>${esc(x.runAt.slice(0, 16).replace('T', ' '))}</td><td>${esc(x.trigger)}</td><td class="num">${Math.round(x.durationMs / 1000)}초</td><td class="num">${x.summary.ok}</td><td class="num">${x.summary.skipped}</td><td class="num">${x.summary.error}</td></tr>`).join('')}</tbody></table></div>`;
 }

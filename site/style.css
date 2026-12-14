@@ -95,6 +95,14 @@ td:first-child { font-weight: 700; color: var(--ink); white-space: nowrap; }
 th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 th.c, td.c { text-align: center; }
 td.note { font-size: 12.5px; }
+/* 짧은 칸(날짜·경쟁사·출처·반응 등)은 한 줄로 고정, 긴 글(제목·내용·메시지·근거)만 줄바꿈 */
+td { white-space: nowrap; }
+td.txt, td.note, td.tags { white-space: normal; }
+td.txt { min-width: 320px; width: 100%; }
+td.note { min-width: 220px; }
+td.tags { min-width: 140px; }
+td.txt a { font-weight: 600; }
+td.txt .note { margin-top: 2px; }
 .matrix th, .matrix td { text-align: center; white-space: nowrap; }
 .matrix th:first-child, .matrix td:first-child { text-align: left; position: sticky; left: 0; background: var(--card); z-index: 1; }
 .matrix thead th:first-child { background: var(--head); }
@@ -183,6 +191,7 @@ pre:empty { display: none; }
 .foot { color: var(--muted); font-size: 12px; padding: 18px 16px 36px; border-top: 1px solid var(--line); }
 .tabs::-webkit-scrollbar { display: none; }
 table.wide { min-width: 900px; }
+table.wide td.txt { width: auto; min-width: 150px; }
 table.wide td:nth-child(2) { min-width: 150px; } table.wide td:nth-child(3) { min-width: 180px; }
 table.wide td:nth-child(4) { min-width: 170px; } table.wide td:nth-child(5) { min-width: 320px; }
 @media (max-width: 640px) {
