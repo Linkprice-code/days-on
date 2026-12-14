@@ -1,24 +1,24 @@
 {
-  "_설명": "모니터링 대상. own=true 는 자사(데이즈온). 경쟁사는 brands 배열에 같은 형식으로 추가하세요. query=네이버 검색어, mustInclude=결과 제목·본문에 반드시 포함돼야 하는 단어(하나 이상), exclude=제외 단어, needCategory=true 이면 categoryWords 중 하나가 함께 나와야 통과(브랜드명이 일반 단어와 겹칠 때 사용), shoppingKeyword=쇼핑인사이트 검색어(없으면 query).",
+  "_설명": "모니터링 대상. own=true 는 자사(데이즈온). 경쟁사는 brands 배열에 같은 형식으로 추가하세요. query=네이버 검색어, mustInclude=결과 제목·본문에 반드시 포함돼야 하는 단어(하나 이상), exclude=제외 단어, needCategory=true 이면 categoryWords 중 하나가 함께 나와야 통과(브랜드명이 일반 단어와 겹칠 때 사용), shoppingKeyword=쇼핑인사이트 검색어(없으면 query). metaPageIds=메타 공식 페이지 ID(광고 라이브러리에서 확인), metaKeywords=메타 광고 링크 제목에 이 단어가 있으면 그 브랜드 광고로 봄(판매처 광고 포함).",
   "category": "건강기능식품",
   "categoryWords": ["건강기능식품", "건기식", "영양제", "유산균", "프로바이오틱스", "비타민", "오메가3", "콜라겐", "루테인", "밀크씨슬", "마그네슘", "단백질", "다이어트", "보조제", "식약처 인정", "기능성"],
-  "shopping": { "_설명": "네이버 쇼핑인사이트 키워드 클릭 추이. category=네이버쇼핑 카테고리 코드(50000023=식품>건강식품). anchor=묶음 간 척도를 맞출 기준 브랜드", "category": "50000023", "categoryName": "건강식품", "anchor": "dayzon", "weeks": 26 },
+  "shopping": { "_설명": "네이버 쇼핑인사이트 키워드 클릭 추이. category=네이버쇼핑 카테고리 코드(50000023=식품>건강식품). anchor=묶음 간 척도를 맞출 기준 브랜드", "category": "50000023", "categoryName": "건강식품", "anchor": "nutricore", "weeks": 26 },
   "brands": [
-    { "id": "dayzon", "name": "데이즈온", "own": true, "query": "데이즈온", "mustInclude": ["데이즈온", "dayzon"], "exclude": [], "needCategory": false },
-    { "id": "drlean", "name": "닥터린", "query": "닥터린", "mustInclude": ["닥터린"], "exclude": [], "needCategory": false },
-    { "id": "bionlab", "name": "바이온랩", "query": "바이온랩", "mustInclude": ["바이온랩"], "exclude": [], "needCategory": false },
-    { "id": "nutrikey", "name": "뉴트리케이", "query": "뉴트리케이", "mustInclude": ["뉴트리케이"], "exclude": [], "needCategory": false },
-    { "id": "bblab", "name": "비비랩", "query": "비비랩", "mustInclude": ["비비랩"], "exclude": [], "needCategory": false },
-    { "id": "nutricore", "name": "뉴트리코어", "query": "뉴트리코어", "mustInclude": ["뉴트리코어"], "exclude": [], "needCategory": false },
-    { "id": "naturalplus", "name": "내츄럴플러스", "query": "내츄럴플러스", "mustInclude": ["내츄럴플러스"], "exclude": [], "needCategory": false },
-    { "id": "labonlab", "name": "랩온랩", "query": "랩온랩", "mustInclude": ["랩온랩"], "exclude": [], "needCategory": true },
-    { "id": "jayeonbareum", "name": "자연바름", "query": "자연바름", "mustInclude": ["자연바름"], "exclude": [], "needCategory": true },
-    { "id": "jayeonsaegin", "name": "자연새긴", "query": "자연새긴", "mustInclude": ["자연새긴"], "exclude": [], "needCategory": false },
-    { "id": "coretamin", "name": "코어타민", "query": "코어타민", "mustInclude": ["코어타민"], "exclude": [], "needCategory": false },
-    { "id": "myfit", "name": "마이핏", "query": "마이핏", "mustInclude": ["마이핏"], "exclude": [], "needCategory": true },
-    { "id": "goodhabit", "name": "올바른습관", "query": "올바른습관", "mustInclude": ["올바른습관"], "exclude": [], "needCategory": true },
-    { "id": "newcentury", "name": "뉴센트리", "query": "뉴센트리", "mustInclude": ["뉴센트리"], "exclude": [], "needCategory": true },
-    { "id": "gnm", "name": "GNM자연의품격", "query": "GNM자연의품격", "mustInclude": ["자연의품격", "gnm자연"], "exclude": [], "needCategory": false, "shoppingKeyword": "GNM자연의품격" }
+    { "id": "dayzon", "name": "데이즈온", "own": true, "query": "데이즈온", "mustInclude": ["데이즈온", "dayzon"], "exclude": [], "needCategory": false, "metaPageIds": ["1741719046129778"], "metaKeywords": ["데이즈온"] },
+    { "id": "drlean", "name": "닥터린", "query": "닥터린", "mustInclude": ["닥터린"], "exclude": [], "needCategory": false, "metaPageIds": ["115480226765164"], "metaKeywords": ["닥터린"] },
+    { "id": "bionlab", "name": "바이온랩", "query": "바이온랩", "mustInclude": ["바이온랩"], "exclude": [], "needCategory": false, "metaPageIds": [], "metaKeywords": ["바이온랩"] },
+    { "id": "nutrikey", "name": "뉴트리케이", "query": "뉴트리케이", "mustInclude": ["뉴트리케이"], "exclude": [], "needCategory": false, "metaPageIds": [], "metaKeywords": ["뉴트리케이"] },
+    { "id": "bblab", "name": "비비랩", "query": "비비랩", "mustInclude": ["비비랩"], "exclude": [], "needCategory": false, "metaPageIds": ["106333829013114", "1957858741184563"], "metaKeywords": ["비비랩", "bblab"], "metaPageNote": "bblab.official + 운영사 뉴트리원 페이지(뉴트리원 페이지 광고는 비비랩 외 상품 포함 가능)" },
+    { "id": "nutricore", "name": "뉴트리코어", "query": "뉴트리코어", "mustInclude": ["뉴트리코어"], "exclude": [], "needCategory": false, "metaPageIds": ["105260352346548"], "metaKeywords": ["뉴트리코어"] },
+    { "id": "naturalplus", "name": "내츄럴플러스", "query": "내츄럴플러스", "mustInclude": ["내츄럴플러스"], "exclude": [], "needCategory": false, "metaPageIds": ["101887019560443"], "metaKeywords": ["내츄럴플러스"] },
+    { "id": "labonlab", "name": "랩온랩", "query": "랩온랩", "mustInclude": ["랩온랩"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["랩온랩"] },
+    { "id": "jayeonbareum", "name": "자연바름", "query": "자연바름", "mustInclude": ["자연바름"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["자연바름"] },
+    { "id": "jayeonsaegin", "name": "자연새긴", "query": "자연새긴", "mustInclude": ["자연새긴"], "exclude": [], "needCategory": false, "metaPageIds": [], "metaKeywords": ["자연새긴"] },
+    { "id": "coretamin", "name": "코어타민", "query": "코어타민", "mustInclude": ["코어타민"], "exclude": [], "needCategory": false, "metaPageIds": [], "metaKeywords": ["코어타민"] },
+    { "id": "myfit", "name": "마이핏", "query": "마이핏", "mustInclude": ["마이핏"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["마이핏"] },
+    { "id": "goodhabit", "name": "올바른습관", "query": "올바른습관", "mustInclude": ["올바른습관"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["올바른습관"] },
+    { "id": "newcentury", "name": "뉴센트리", "query": "뉴센트리", "mustInclude": ["뉴센트리"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["뉴센트리"] },
+    { "id": "gnm", "name": "GNM자연의품격", "query": "GNM자연의품격", "mustInclude": ["자연의품격", "gnm자연"], "exclude": [], "needCategory": false, "shoppingKeyword": "GNM자연의품격", "metaPageIds": [], "metaKeywords": ["자연의품격", "gnm"] }
   ],
   "media": {
     "naver_brand_pc": { "platform": "네이버", "label": "브랜드검색 PC", "auto": false },
@@ -26,6 +26,7 @@
     "naver_powerlink": { "platform": "네이버", "label": "파워링크", "auto": false },
     "naver_shopping": { "platform": "네이버", "label": "쇼핑검색광고", "auto": false },
     "naver_gfa": { "platform": "네이버", "label": "GFA", "auto": false },
-    "naver_smartstore": { "platform": "네이버", "label": "스마트스토어·브랜드스토어", "auto": false }
+    "naver_smartstore": { "platform": "네이버", "label": "스마트스토어·브랜드스토어", "auto": false },
+    "meta_library": { "platform": "메타", "label": "메타 광고(광고 라이브러리)", "auto": true }
   }
 }

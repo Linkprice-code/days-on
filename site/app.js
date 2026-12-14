@@ -4,6 +4,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const safeUrl = (u) => (/^https?:\/\//i.test(u || '') || /^data\/manual\//.test(u || '') ? u : '#');
 const fmt = (n) => (n == null ? '–' : Number(n).toLocaleString('ko-KR'));
 const SRC = { naver_news: '뉴스', naver_blog: '블로그', naver_cafe: '카페' };
+const crLink = (c) => (c.media === 'meta_library' ? '광고 라이브러리에서 보기' : '원본에서 보기');
 const SENT = { positive: ['긍정', 'pos'], negative: ['부정', 'neg'], neutral: ['중립', ''] };
 const COLORS = ['#2463eb', '#e8710a', '#12805c', '#c4302b', '#7c3aed', '#0891b2', '#a16207', '#db2777'];
 
@@ -111,7 +112,7 @@ async function renderOverview() {
     const first = list.map((c) => c.firstSeen).sort()[0], last = list.map((c) => c.lastSeen).sort().at(-1);
     return `<div class="card brandcard" style="--bc:${colorOf(b)}"><h3><span><span class="dot"></span>${esc(D.brandName[b])}</span><span class="tag">${list.length ? `소재 ${list.length}` : '광고 미확인'}</span></h3><dl>
       <dt>확인 매체</dt><dd>${medias.length ? medias.map(mediaTag).join('') : '<span class="no">미확인</span>'}</dd>
-      <dt>주력 광고 유형</dt><dd>${main ? `${esc(D.cfg.media[main[0]]?.label)} (${main[1]}건) · ${esc({ image: '이미지', video: '동영상', text: '텍스트' }[fmtMain[0]] || fmtMain[0])}` : '<span class="no">미확인</span>'}<div class="note">확인된 소재 기준</div></dd>
+      <dt>주력 광고 유형</dt><dd>${main ? `${esc(D.cfg.media[main[0]]?.label)} (${main[1]}건) · ${esc({ image: '이미지', video: '동영상', text: '텍스트', unknown: '형식 미확인' }[fmtMain[0]] || fmtMain[0])}` : '<span class="no">미확인</span>'}<div class="note">확인된 소재 기준</div></dd>
       <dt>최초 / 최근</dt><dd>${first ? `${first} / ${last}` : '<span class="no">미확인</span>'}</dd>
       <dt>광고 운영 변화</dt><dd>최근 7일 내 확인 ${actT}건 · 전일 ${delta(actT, actY)} · 전주 ${delta(actT, actW)}</dd>
       <dt>언급량</dt><dd>${ref.slice(5)} ${mD}건 (전일 ${delta(mD, mY)}) · 최근 7일 ${mW}건 (전주 ${delta(mW, mPW)})</dd>
@@ -203,7 +204,9 @@ async function mentionWeekly(src, n = 8) {
   const note = !start ? ''
     : noDate ? ` 카페 글은 API가 작성일을 주지 않아 매일 새로 발견된 글을 그날 수(수집일 기준)로 셉니다. 수집을 시작한 ${start} 이전 주는 '–'(미확인)입니다.`
     : ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로(브랜드를 나중에 추가한 경우 그 브랜드의 첫 수집일 기준), 첫 수집 때 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.`;
-  return `<p class="note wksub">네이버 ${info.label} ${info.unit} 수 · ${info.basis} · 최근 ${n}주(월~일)</p>
+  const lastErr = (D.runs?.[0]?.results || []).find((y) => y.collector === src && y.status === 'error');
+  const errBox = lastErr ? `<div class="empty" style="border-color:#c4302b;color:#c4302b;text-align:left"><b>최근 수집 실패 (${esc(D.runs[0].runAt.slice(0, 16).replace('T', ' '))})</b> — ${/활성화되어 있지 않/.test(lastErr.message) ? `네이버 클라우드 NAVER API HUB의 앱에서 <b>${info.label} 검색 API</b>가 켜져 있지 않습니다. 앱 설정에서 해당 API를 추가한 뒤 Actions에서 다시 실행하세요.` : esc(lastErr.message)}</div>` : '';
+  return `${errBox}<p class="note wksub">네이버 ${info.label} ${info.unit} 수 · ${info.basis} · 최근 ${n}주(월~일)</p>
   <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사</th>${head}<th class="num">${n}주 합계</th><th class="num">지난주 증감</th></tr></thead>
   <tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
   <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${note}</p>`;
@@ -253,10 +256,10 @@ function crCard(c, r) {
   const img = c.image || c.thumbnail;
   const thumb = img ? `<img src="${esc(safeUrl(img))}" alt="${esc(c.copy)}" loading="lazy" data-zoom="${esc(safeUrl(img))}" data-cap="${esc(D.brandName[c.brand] + ' · ' + c.copy)}">`
     : c.videoUrl ? `<a href="${esc(safeUrl(c.videoUrl))}" target="_blank" rel="noopener">▶ 광고 영상 보기</a>`
-    : `소재 이미지 미저장<br><a href="${esc(safeUrl(c.sourceUrls[0]))}" target="_blank" rel="noopener">원본에서 보기</a>`;
+    : `소재 이미지 미저장<br><a href="${esc(safeUrl(c.sourceUrls[0]))}" target="_blank" rel="noopener">${crLink(c)}</a>`;
   return `<div class="card cr">
     <div class="thumb">${thumb}</div>
-    <div><span class="tag ${isNew ? 'new' : ''}">${isNew ? '신규' : '기존'}</span>${mediaTag(c.media)}<span class="tag">${esc({ image: '이미지', video: '동영상', text: '텍스트' }[c.format] || c.format)}</span>${c.status === 'active' ? '<span class="tag pos">활성 확인</span>' : ''}</div>
+    <div><span class="tag ${isNew ? 'new' : ''}">${isNew ? '신규' : '기존'}</span>${mediaTag(c.media)}<span class="tag">${esc({ image: '이미지', video: '동영상', text: '텍스트', unknown: '형식 미확인' }[c.format] || c.format)}</span>${c.status === 'active' ? '<span class="tag pos">활성 확인</span>' : ''}</div>
     <div class="note"><b>${esc(D.brandName[c.brand])}</b></div>
     <div class="copy">${esc(c.copy || '(카피 없음)')}</div>
     ${c.hook && c.hook !== c.copy ? `<div class="note">후킹: “${esc(c.hook)}”</div>` : ''}
@@ -446,6 +449,7 @@ function initUI() {
   document.querySelectorAll('#gran button').forEach((b) => b.classList.toggle('on', b.dataset.g === S.gran));
   $('#gran').onclick = (e) => { const g = e.target.dataset.g; if (!g) return; S.gran = g; document.querySelectorAll('#gran button').forEach((b) => b.classList.toggle('on', b === e.target)); try { localStorage.setItem('dzo-ui', JSON.stringify({ gran: g })); } catch {} render(); };
   $('#refDate').onchange = (e) => { if (e.target.value) { S.ref = e.target.value; render(); } };
+  $('#platformSel').onchange = (e) => { S.platform = e.target.value; render(); };
   $('#brandChips').innerHTML = `<button class="chip on" data-b="*">전체</button>` + D.cfg.brands.map((b) => `<button class="chip on" data-b="${b.id}">${esc(b.name)}</button>`).join('');
   $('#brandChips').onclick = (e) => {
     const id = e.target.dataset.b; if (!id) return;
