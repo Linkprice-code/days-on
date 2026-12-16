@@ -16,7 +16,7 @@
     { "id": "jayeonsaegin", "name": "자연새긴", "query": "자연새긴", "mustInclude": ["자연새긴"], "exclude": [], "needCategory": false, "metaPageIds": [], "metaKeywords": ["자연새긴"] },
     { "id": "coretamin", "name": "코어타민", "query": "코어타민", "mustInclude": ["코어타민"], "exclude": [], "needCategory": false, "metaPageIds": [], "metaKeywords": ["코어타민"] },
     { "id": "myfit", "name": "마이핏", "query": "마이핏", "mustInclude": ["마이핏"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["마이핏"] },
-    { "id": "goodhabit", "name": "올바른습관", "query": "올바른습관", "mustInclude": ["올바른습관"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["올바른습관"] },
+    { "id": "goodhabit", "name": "올바른습관", "query": "올바른습관", "mustInclude": ["올바른습관"], "exclude": [], "needCategory": true, "metaPageIds": ["1279189755271965"], "metaKeywords": ["올바른습관"] },
     { "id": "newcentury", "name": "뉴센트리", "query": "뉴센트리", "mustInclude": ["뉴센트리"], "exclude": [], "needCategory": true, "metaPageIds": [], "metaKeywords": ["뉴센트리"] },
     { "id": "gnm", "name": "GNM자연의품격", "query": "GNM자연의품격", "mustInclude": ["자연의품격", "gnm자연"], "exclude": [], "needCategory": false, "shoppingKeyword": "GNM자연의품격", "metaPageIds": [], "metaKeywords": ["자연의품격", "gnm"] }
   ],
