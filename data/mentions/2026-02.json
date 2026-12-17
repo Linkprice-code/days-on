@@ -614,6 +614,25 @@
     "%"
    ],
    "products": []
+  },
+  {
+   "id": "979c3ee75b7f995f331e4075dc9e7e3bd6202553",
+   "brand": "drlean",
+   "source": "naver_news",
+   "title": "KT알파 쇼핑, 스포츠 대회 맞춤 심야 편성",
+   "desc": "먹는 건강을 생각하는 시청자를 위한 관절엔 아나파랙틴, 김소형 흑염소진액, 터루템 알부민, 닥터린 콘드로이친, 레이델 폴리코사놀, 비어랩 맥주효모 등도 선보인다. KT알파 쇼핑은 오는 6일부터 TV방송상품을 구매한...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=813744",
+   "published": "2026-02-02",
+   "firstSeen": "2026-12-17",
+   "date": "2026-02-02",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "흑염소"
+   ]
   }
  ]
 }
