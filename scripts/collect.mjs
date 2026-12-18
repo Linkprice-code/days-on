@@ -154,8 +154,55 @@ async function collectShopping() {
   } catch (e) { for (const b of cfg.brands) log('naver_shopping', b.id, 'error', 0, e.message); }
 }
 
+/* ---------------- 자사 제품 키워드별 쇼핑 클릭 추이 ---------------- */
+// 브랜드 비교와 같은 방식(상대 지수, 5개씩 묶고 첫 키워드로 척도 맞춤). 결과는 data/shopping-products.json
+async function collectProductShopping() {
+  const ps = cfg.productShopping;
+  if (!ps?.keywords?.length) return;
+  const id = process.env.NAVER_SHOP_CLIENT_ID || process.env.NAVER_CLIENT_ID;
+  const secret = process.env.NAVER_SHOP_CLIENT_SECRET || process.env.NAVER_CLIENT_SECRET;
+  if (!id || !secret) { log('naver_shopping_product', 'dayzon', 'skipped', 0, 'NAVER_SHOP_CLIENT_ID/SECRET 미설정'); return; }
+  const weeks = ps.weeks || 26;
+  const end = TODAY;
+  const wd = (new Date(end + 'T00:00:00Z').getUTCDay() + 6) % 7;
+  const s = new Date(end + 'T00:00:00Z'); s.setUTCDate(s.getUTCDate() - wd - 7 * (weeks - 1));
+  const start = s.toISOString().slice(0, 10);
+  const [anchor, ...others] = [...new Set(ps.keywords)];
+  const groups = [];
+  for (let i = 0; i < others.length; i += 4) groups.push([anchor, ...others.slice(i, i + 4)]);
+  if (!groups.length) groups.push([anchor]);
+  const series = {};
+  let anchorRef = null, unscaled = false;
+  try {
+    for (const group of groups) {
+      const j = await fetchJson('https://naverapihub.apigw.ntruss.com/shopping/v1/category/keywords', {
+        method: 'POST',
+        headers: { 'X-NCP-APIGW-API-KEY-ID': id, 'X-NCP-APIGW-API-KEY': secret, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ startDate: start, endDate: end, timeUnit: 'week', category: ps.category, keyword: group.map((k, i) => ({ name: `k${i}`, param: [k] })) }),
+      });
+      const got = {};
+      for (const r of j.results || []) got[group[+r.title.slice(1)]] = Object.fromEntries((r.data || []).map((d) => [d.period, d.ratio]));
+      const aSum = Object.values(got[anchor] || {}).reduce((x, y) => x + y, 0);
+      let k = 1;
+      if (anchorRef == null) anchorRef = aSum;
+      else if (aSum > 0 && anchorRef > 0) k = anchorRef / aSum;
+      else if (anchorRef > 0 || aSum > 0) unscaled = true; // 기준 키워드가 0이면 이 묶음은 척도를 맞출 수 없음(그대로 표시)
+      for (const kw of group) {
+        if (kw === anchor && series[kw]) continue;
+        series[kw] = Object.fromEntries(Object.entries(got[kw] || {}).map(([p, v]) => [p, v * k]));
+      }
+    }
+    const max = Math.max(0, ...Object.values(series).flatMap((o) => Object.values(o)));
+    for (const o of Object.values(series)) for (const p in o) o[p] = max ? Math.round((o[p] / max) * 1000) / 10 : 0;
+    writeJson(path.join(DATA, 'shopping-products.json'), { updatedAt: kstIso(), category: ps.category, categoryName: ps.categoryName || null, timeUnit: 'week', startDate: start, endDate: end, anchor, unscaled, keywords: [anchor, ...others], series });
+    const withData = Object.values(series).filter((o) => Object.values(o).some((v) => v > 0)).length;
+    log('naver_shopping_product', 'dayzon', 'ok', withData, `제품 키워드 ${others.length + 1}개 중 클릭 데이터 있음 ${withData}개${unscaled ? ' (일부 묶음 척도 미보정)' : ''}`);
+  } catch (e) { log('naver_shopping_product', 'dayzon', 'error', 0, e.message); }
+}
+
 await collectNaver();
 await collectShopping();
+await collectProductShopping();
 
 for (const [m, obj] of Object.entries(monthFiles)) writeJson(path.join(DATA, 'mentions', `${m}.json`), obj);
 writeJson(seenFile, seen);

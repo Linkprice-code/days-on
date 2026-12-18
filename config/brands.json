@@ -3,6 +3,8 @@
   "category": "건강기능식품",
   "categoryWords": ["건강기능식품", "건기식", "영양제", "유산균", "프로바이오틱스", "비타민", "오메가3", "콜라겐", "루테인", "밀크씨슬", "마그네슘", "단백질", "다이어트", "보조제", "식약처 인정", "기능성"],
   "shopping": { "_설명": "네이버 쇼핑인사이트 키워드 클릭 추이. category=네이버쇼핑 카테고리 코드(50000023=식품>건강식품). anchor=묶음 간 척도를 맞출 기준 브랜드", "category": "50000023", "categoryName": "건강식품", "anchor": "nutricore", "weeks": 26 },
+  "productShopping": { "_설명": "자사(데이즈온) 제품 키워드별 쇼핑 클릭 추이. 제품마다 분류(건강식품·다이어트식품·식용유 등)가 달라 상위 분류인 식품(50000006) 전체로 조회. 첫 번째 키워드가 묶음 간 척도를 맞추는 기준. 키워드는 자유롭게 추가·삭제 가능", "category": "50000006", "categoryName": "식품 전체", "weeks": 26,
+    "keywords": ["데이즈온", "데이즈온파라다이스", "데이즈온파라다이스그레인버닝", "데이즈온그린아세로라C", "데이즈온알파CD", "데이즈온홍화씨오일", "데이즈온프리바이오틱스", "데이즈온올레샷"] },
   "brands": [
     { "id": "dayzon", "name": "데이즈온", "own": true, "query": "데이즈온", "mustInclude": ["데이즈온", "dayzon"], "exclude": [], "needCategory": false, "metaPageIds": ["1741719046129778"], "metaKeywords": ["데이즈온"] },
     { "id": "drlean", "name": "닥터린", "query": "닥터린", "mustInclude": ["닥터린"], "exclude": [], "needCategory": false, "metaPageIds": ["115480226765164"], "metaKeywords": ["닥터린"] },

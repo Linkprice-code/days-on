@@ -35,10 +35,10 @@ const rangeText = ([a, b]) => (a === b ? a : `${a} ~ ${b}`);
 /* ---------- 로딩 ---------- */
 async function j(path, fb) { try { const r = await fetch(path, { cache: 'no-store' }); if (!r.ok) throw 0; return await r.json(); } catch { return fb; } }
 async function load() {
-  [D.cfg, D.site, D.cov, D.cr, D.notes, D.ts, D.runs, D.shop] = await Promise.all([
+  [D.cfg, D.site, D.cov, D.cr, D.notes, D.ts, D.runs, D.shop, D.shopP] = await Promise.all([
     j('data/config.json', { brands: [], media: {} }), j('data/site.json', {}), j('data/coverage.json', { items: [] }),
     j('data/creatives.json', { items: [] }), j('data/notes.json', { items: [] }), j('data/timeseries.json', { days: {} }),
-    j('data/logs/runs.json', []), j('data/shopping.json', null),
+    j('data/logs/runs.json', []), j('data/shopping.json', null), j('data/shopping-products.json', null),
   ]);
   D.brandName = Object.fromEntries(D.cfg.brands.map((b) => [b.id, b.name]));
   D.brands = D.cfg.brands.map((b) => b.id);
@@ -122,7 +122,7 @@ async function renderOverview() {
     </dl></div>`;
   }).join('');
 
-  $('#tab-overview').innerHTML = `${kpis}${await mentionSection()}${shopWeekly()}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
+  $('#tab-overview').innerHTML = `${kpis}${await mentionSection()}${shopWeekly()}${productWeekly()}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
   bindMentionSection();
   document.querySelectorAll('.weekly').forEach((t) => { t.parentElement.scrollLeft = t.parentElement.scrollWidth; }); // 좁은 화면에서는 최근 주부터 보이게
 }
@@ -248,6 +248,43 @@ function shopWeekly(n = 8) {
   return `${title} · ${esc(sh.categoryName || sh.category)} 분야 · 최근 ${n}주(월~일)</small></h2>
   <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사 · 검색어</th>${head}<th class="num">지난주 증감</th></tr></thead><tbody>${body}</tbody></table></div>
   <p class="note">실제 클릭 수가 아니라 상대 지수입니다. 조회한 ${sh.startDate} ~ ${sh.endDate} 기간 전체·전체 경쟁사 중 가장 높은 주를 100으로 둔 값이라 경쟁사끼리, 주끼리 비교할 수 있습니다. 매일 다시 계산되므로 과거 주 값도 조금씩 바뀔 수 있습니다. 갱신 ${esc(String(sh.updatedAt || '').slice(0, 16).replace('T', ' '))}</p>`;
+}
+
+/* ---------- 데이즈온 제품 키워드별 주차별 쇼핑 클릭 지수 ---------- */
+function productWeekly(n = 8) {
+  const sh = D.shopP;
+  const title = '<h2>데이즈온 제품별 주차별 네이버쇼핑 클릭 지수 <small>네이버 데이터랩 쇼핑인사이트';
+  if (!sh?.series) return `${title}</small></h2><div class="empty">아직 수집 전입니다(미확인). 다음 자동 수집 후 표시됩니다.</div>`;
+  const weeks = [];
+  let cur = S.ref;
+  for (let i = 0; i < n; i++) { weeks.unshift(range('week', cur)); cur = addDays(cur, -7); }
+  const today = kstToday();
+  const inData = (w) => w[1] >= sh.startDate && w[0] <= sh.endDate;
+  const byWeek = {};
+  for (const [kw, o] of Object.entries(sh.series)) for (const [p, v] of Object.entries(o)) { const k = range('week', p)[0]; (byWeek[kw] ||= {})[k] = (byWeek[kw][k] || 0) + v; }
+  const kws = sh.keywords || Object.keys(sh.series);
+  const rows = kws.map((kw) => weeks.map((w) => (inData(w) ? byWeek[kw]?.[w[0]] ?? 0 : null)));
+  const max = Math.max(1, ...rows.flat().filter((x) => x != null));
+  const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8)}`;
+  const f1 = (x) => (Math.round(x * 10) / 10).toFixed(1);
+  const li = weeks.findIndex((w) => inR(today, w));
+  const last = li >= 0 ? li - 1 : weeks.length - 1;
+  const chg = (a, b) => {
+    if (a == null || b == null) return '<span class="no">–</span>';
+    const d = Math.round((a - b) * 10) / 10;
+    return d === 0 ? '<span class="note">변화 없음</span>' : `<span class="${d > 0 ? 'up' : 'down'}">${d > 0 ? '▲' : '▼'}${Math.abs(d).toFixed(1)}</span>`;
+  };
+  const head = weeks.map((w) => `<th class="num">${md(w[0])}~${md(w[1])}${inR(today, w) ? '<div class="note">진행 중</div>' : ''}</th>`).join('');
+  const body = kws.map((kw, k) => {
+    const v = rows[k];
+    const any = Object.values(sh.series[kw] || {}).some((x) => x > 0);
+    const cells = v.map((x) => (x == null ? '<td class="num"><span class="no">–</span></td>'
+      : `<td class="num heat shop" style="--a:${(x ? 0.08 + 0.42 * (x / max) : 0).toFixed(2)}">${x ? f1(x) : '<span class="no">0</span>'}</td>`)).join('');
+    return `<tr class="${kw === sh.anchor ? 'ownrow' : ''}"><td>${esc(kw)}${kw === sh.anchor ? '<span class="tag own">기준</span>' : ''}${any ? '' : '<div class="note">조회 기간 클릭 데이터 없음</div>'}</td>${cells}<td class="num">${last >= 1 ? chg(v[last], v[last - 1]) : '–'}</td></tr>`;
+  }).join('');
+  return `${title} · ${esc(sh.categoryName || sh.category)} · 최근 ${n}주(월~일)</small></h2>
+  <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>제품 검색어</th>${head}<th class="num">지난주 증감</th></tr></thead><tbody>${body}</tbody></table></div>
+  <p class="note">실제 클릭 수가 아니라 상대 지수입니다. 이 표의 키워드끼리만 비교하며(${sh.startDate} ~ ${sh.endDate} 중 가장 높은 주 = 100), 위 경쟁사 표와는 척도가 다릅니다. 제품마다 분류가 달라 식품 전체 분야로 조회합니다. ‘클릭 데이터 없음’은 검색량이 적어 네이버가 수치를 주지 않는 경우입니다.${sh.unscaled ? ' 일부 묶음은 기준 키워드 값이 0이라 척도를 맞추지 못했습니다.' : ''} 갱신 ${esc(String(sh.updatedAt || '').slice(0, 16).replace('T', ' '))}</p>`;
 }
 
 /* ---------- 광고 소재 ---------- */
