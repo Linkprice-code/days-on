@@ -2552,11 +2552,11 @@
    },
    "nutricore": {
     "naver_news_total": 4177,
-    "naver_blog": 37,
-    "sent_positive": 35,
+    "naver_blog": 39,
+    "sent_positive": 36,
     "naver_blog_total": 58559,
     "naver_cafe": 72,
-    "sent_neutral": 69,
+    "sent_neutral": 70,
     "sent_negative": 5,
     "naver_cafe_total": 16114
    },
@@ -2679,13 +2679,15 @@
    "dayzon": {
     "naver_news_total": 143,
     "naver_blog_total": 7480,
-    "naver_cafe_total": 3527
+    "naver_cafe_total": 3527,
+    "naver_blog": 1,
+    "sent_positive": 1
    },
    "drlean": {
     "naver_news_total": 1128,
-    "naver_blog": 6,
-    "sent_neutral": 5,
-    "sent_positive": 1,
+    "naver_blog": 12,
+    "sent_neutral": 9,
+    "sent_positive": 3,
     "naver_blog_total": 33363,
     "naver_cafe_total": 11804
    },
@@ -2696,43 +2698,45 @@
    },
    "nutrikey": {
     "naver_news_total": 12,
-    "naver_blog": 4,
-    "sent_neutral": 4,
-    "sent_positive": 2,
+    "naver_blog": 6,
+    "sent_neutral": 5,
+    "sent_positive": 3,
     "naver_blog_total": 969,
     "naver_cafe": 2,
     "naver_cafe_total": 649
    },
    "bblab": {
     "naver_news_total": 2002,
-    "naver_blog": 3,
-    "sent_neutral": 2,
-    "sent_positive": 1,
+    "naver_blog": 10,
+    "sent_neutral": 8,
+    "sent_positive": 2,
     "naver_blog_total": 26886,
     "naver_cafe_total": 8120
    },
    "nutricore": {
     "naver_news_total": 4176,
-    "naver_blog": 12,
-    "sent_neutral": 32,
-    "sent_positive": 11,
+    "naver_blog": 36,
+    "sent_neutral": 52,
+    "sent_positive": 15,
     "naver_blog_total": 58538,
     "naver_cafe": 31,
     "naver_cafe_total": 16145
    },
    "naturalplus": {
     "naver_news_total": 3013,
-    "naver_blog": 2,
-    "sent_positive": 4,
+    "naver_blog": 7,
+    "sent_positive": 7,
     "naver_blog_total": 43658,
     "naver_cafe": 2,
-    "naver_cafe_total": 36387
+    "naver_cafe_total": 36387,
+    "sent_neutral": 1,
+    "sent_negative": 1
    },
    "labonlab": {
     "naver_news_total": 64,
-    "naver_blog": 3,
+    "naver_blog": 6,
     "sent_positive": 2,
-    "sent_neutral": 1,
+    "sent_neutral": 4,
     "naver_blog_total": 2933,
     "naver_cafe_total": 855
    },
@@ -2755,8 +2759,8 @@
    },
    "myfit": {
     "naver_news_total": 5467,
-    "naver_blog": 7,
-    "sent_neutral": 5,
+    "naver_blog": 11,
+    "sent_neutral": 9,
     "sent_negative": 1,
     "sent_positive": 1,
     "naver_blog_total": 147495,
@@ -2774,10 +2778,118 @@
    },
    "gnm": {
     "naver_news_total": 1139,
-    "naver_blog": 2,
-    "sent_neutral": 1,
+    "naver_blog": 3,
+    "sent_neutral": 2,
     "sent_positive": 1,
     "naver_blog_total": 14402,
+    "naver_cafe_total": 5436
+   }
+  },
+  "2026-12-18": {
+   "dayzon": {
+    "naver_news_total": 143,
+    "naver_blog": 2,
+    "sent_neutral": 2,
+    "naver_blog_total": 7483,
+    "naver_cafe_total": 3527
+   },
+   "drlean": {
+    "naver_news_total": 1128,
+    "naver_blog": 1,
+    "sent_neutral": 1,
+    "naver_blog_total": 33371,
+    "naver_cafe": 2,
+    "sent_positive": 2,
+    "naver_cafe_total": 11804
+   },
+   "bionlab": {
+    "naver_news_total": 5,
+    "naver_blog_total": 96,
+    "naver_cafe_total": 3
+   },
+   "nutrikey": {
+    "naver_news_total": 12,
+    "naver_blog": 2,
+    "sent_positive": 2,
+    "naver_blog_total": 972,
+    "naver_cafe": 3,
+    "sent_neutral": 3,
+    "naver_cafe_total": 652
+   },
+   "bblab": {
+    "naver_news_total": 2002,
+    "naver_blog": 5,
+    "sent_neutral": 9,
+    "sent_positive": 4,
+    "sent_negative": 1,
+    "naver_blog_total": 26883,
+    "naver_cafe": 9,
+    "naver_cafe_total": 8127
+   },
+   "nutricore": {
+    "naver_news_total": 4176,
+    "naver_blog": 14,
+    "sent_neutral": 27,
+    "sent_positive": 10,
+    "sent_negative": 1,
+    "naver_blog_total": 58566,
+    "naver_cafe": 24,
+    "naver_cafe_total": 16146
+   },
+   "naturalplus": {
+    "naver_news_total": 3013,
+    "naver_blog": 6,
+    "sent_neutral": 8,
+    "sent_positive": 6,
+    "naver_blog_total": 42224,
+    "naver_cafe": 8,
+    "naver_cafe_total": 36396
+   },
+   "labonlab": {
+    "naver_news_total": 64,
+    "naver_blog_total": 2932,
+    "naver_cafe_total": 856
+   },
+   "jayeonbareum": {
+    "naver_news_total": 978,
+    "naver_blog_total": 9062479,
+    "naver_cafe_total": 887495
+   },
+   "jayeonsaegin": {
+    "naver_news_total": 15225,
+    "naver_blog_total": 758104,
+    "naver_cafe_total": 108879
+   },
+   "coretamin": {
+    "naver_news_total": 29,
+    "naver_blog": 1,
+    "sent_neutral": 1,
+    "naver_blog_total": 783,
+    "naver_cafe_total": 168
+   },
+   "myfit": {
+    "naver_news_total": 5467,
+    "naver_blog": 6,
+    "sent_positive": 2,
+    "sent_neutral": 4,
+    "naver_blog_total": 147574,
+    "naver_cafe_total": 80550
+   },
+   "goodhabit": {
+    "naver_news_total": 194895,
+    "naver_blog_total": 9238742,
+    "naver_cafe_total": 487300
+   },
+   "newcentury": {
+    "naver_news_total": 684,
+    "naver_blog_total": 6976,
+    "naver_cafe_total": 904
+   },
+   "gnm": {
+    "naver_news_total": 1139,
+    "naver_blog": 2,
+    "sent_positive": 2,
+    "naver_blog_total": 14395,
     "naver_cafe_total": 5436
    }
   }
