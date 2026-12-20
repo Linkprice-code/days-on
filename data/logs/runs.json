@@ -1,5 +1,445 @@
 [
  {
+  "runAt": "2026-12-20T11:35:53.457+09:00",
+  "date": "2026-12-20",
+  "trigger": "schedule",
+  "durationMs": 53781,
+  "summary": {
+   "ok": 61,
+   "skipped": 0,
+   "error": 0
+  },
+  "results": [
+   {
+    "collector": "naver_news",
+    "brand": "dayzon",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 99건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "dayzon",
+    "status": "ok",
+    "count": 6,
+    "message": "최근 100건 중 조건 일치 83건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "dayzon",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 조건 일치 98건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "drlean",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "drlean",
+    "status": "ok",
+    "count": 5,
+    "message": "최근 100건 중 조건 일치 60건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "drlean",
+    "status": "ok",
+    "count": 2,
+    "message": "최근 100건 중 조건 일치 61건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "bionlab",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 5건 중 조건 일치 5건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "bionlab",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 96건 중 조건 일치 95건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "bionlab",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 3건 중 조건 일치 3건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "nutrikey",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 13건 중 조건 일치 13건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "nutrikey",
+    "status": "ok",
+    "count": 7,
+    "message": "최근 100건 중 조건 일치 96건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "nutrikey",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 조건 일치 100건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "bblab",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "bblab",
+    "status": "ok",
+    "count": 11,
+    "message": "최근 100건 중 조건 일치 95건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "bblab",
+    "status": "ok",
+    "count": 2,
+    "message": "최근 100건 중 조건 일치 81건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "nutricore",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "nutricore",
+    "status": "ok",
+    "count": 18,
+    "message": "최근 100건 중 조건 일치 96건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "nutricore",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 95건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "naturalplus",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 31건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "naturalplus",
+    "status": "ok",
+    "count": 5,
+    "message": "최근 100건 중 조건 일치 56건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "naturalplus",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 69건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "labonlab",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 65건 중 조건 일치 23건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "labonlab",
+    "status": "ok",
+    "count": 4,
+    "message": "최근 100건 중 조건 일치 37건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "labonlab",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 36건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "jayeonbareum",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "jayeonbareum",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "jayeonbareum",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "jayeonsaegin",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 1건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "jayeonsaegin",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "jayeonsaegin",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 조건 일치 1건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "coretamin",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 29건 중 조건 일치 0건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "coretamin",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 8건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "coretamin",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "myfit",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 16건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "myfit",
+    "status": "ok",
+    "count": 4,
+    "message": "최근 100건 중 조건 일치 4건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "myfit",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 조건 일치 2건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "goodhabit",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 조건 일치 1건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "goodhabit",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "goodhabit",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "newcentury",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 1건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "newcentury",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 0건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "newcentury",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 10건"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "gnm",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 100건"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "gnm",
+    "status": "ok",
+    "count": 1,
+    "message": "최근 100건 중 조건 일치 93건"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "gnm",
+    "status": "ok",
+    "count": 0,
+    "message": "최근 100건 중 조건 일치 99건"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "dayzon",
+    "status": "ok",
+    "count": 15,
+    "message": "'데이즈온' 최근 26주 클릭 지수(최고 0.9)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "drlean",
+    "status": "ok",
+    "count": 26,
+    "message": "'닥터린' 최근 26주 클릭 지수(최고 23.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "bionlab",
+    "status": "ok",
+    "count": 6,
+    "message": "'바이온랩' 최근 26주 클릭 지수(최고 0.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "nutrikey",
+    "status": "ok",
+    "count": 26,
+    "message": "'뉴트리케이' 최근 26주 클릭 지수(최고 22.1)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "bblab",
+    "status": "ok",
+    "count": 3,
+    "message": "'비비랩' 최근 26주 클릭 지수(최고 0.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "nutricore",
+    "status": "ok",
+    "count": 26,
+    "message": "'뉴트리코어' 최근 26주 클릭 지수(최고 29)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "naturalplus",
+    "status": "ok",
+    "count": 26,
+    "message": "'내츄럴플러스' 최근 26주 클릭 지수(최고 6.1)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "labonlab",
+    "status": "ok",
+    "count": 26,
+    "message": "'랩온랩' 최근 26주 클릭 지수(최고 93.4)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "jayeonbareum",
+    "status": "ok",
+    "count": 26,
+    "message": "'자연바름' 최근 26주 클릭 지수(최고 100)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "jayeonsaegin",
+    "status": "ok",
+    "count": 24,
+    "message": "'자연새긴' 최근 26주 클릭 지수(최고 1.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "coretamin",
+    "status": "ok",
+    "count": 25,
+    "message": "'코어타민' 최근 26주 클릭 지수(최고 18.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "myfit",
+    "status": "ok",
+    "count": 24,
+    "message": "'마이핏' 최근 26주 클릭 지수(최고 1.6)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "goodhabit",
+    "status": "ok",
+    "count": 22,
+    "message": "'올바른습관' 최근 26주 클릭 지수(최고 7.7)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "newcentury",
+    "status": "ok",
+    "count": 26,
+    "message": "'뉴센트리' 최근 26주 클릭 지수(최고 2.5)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "gnm",
+    "status": "ok",
+    "count": 26,
+    "message": "'GNM자연의품격' 최근 26주 클릭 지수(최고 21.3)"
+   },
+   {
+    "collector": "naver_shopping_product",
+    "brand": "dayzon",
+    "status": "ok",
+    "count": 7,
+    "message": "제품 키워드 8개 중 클릭 데이터 있음 7개"
+   }
+  ]
+ },
+ {
   "runAt": "2026-12-19T11:52:18.008+09:00",
   "date": "2026-12-19",
   "trigger": "schedule",
