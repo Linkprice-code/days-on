@@ -45418,6 +45418,143 @@
    "extra": {
     "cafe": "정다운사람들끼리"
    }
+  },
+  {
+   "id": "7526094b76744ab9af3ab9eced9364dc1323381e",
+   "brand": "drlean",
+   "source": "naver_cafe",
+   "title": "닥터린 오메가3 콜레스테롤 개선 될까요?",
+   "desc": "이번에 고지혈증 초기 수치가 나와서 닥터린 오메가3 먹어보려고... 보니 닥터린 오메가3가 유독 눈에 보여 먹어볼까해요 막상 먹어보려 하니... 닥터린 오메가3처럼 고를 때 뭘 기준으로 봐야 하나요? 앞면 숫자 말고...",
+   "url": "https://cafe.naver.com/sogam0515/2073791",
+   "published": null,
+   "firstSeen": "2026-12-21",
+   "date": "2026-12-21",
+   "baseline": false,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "오메가3"
+   ],
+   "extra": {
+    "cafe": "[소녀감성아줌마-소마]김해맘 장유맘 율하맘 김해 장유 율하"
+   }
+  },
+  {
+   "id": "b1690343c2d5a77f6b8430d2588e98bf3ad9aba1",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "목둘레가 굵으면 당뇨병 유병률 2.4배? 허리둘레만큼 중요한 목둘레",
+   "desc": "뉴트리케이 파라다이스 그레인 버닝컷 6파라돌 60정 30포, 3개 뉴트리케이 naver.me 1. 목둘레가 굵을수록 대사질환 유병률 증가 2026년 12월 21일 대한비만학회가 질병관리청의 제9기 국민건강영양조사에...",
+   "url": "https://blog.naver.com/biomanyo/224524970688",
+   "published": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "date": "2026-12-21",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "바이오맨연구소"
+   }
+  },
+  {
+   "id": "d9275f38c25f5143492132b3edef5c449b507a76",
+   "brand": "nutrikey",
+   "source": "naver_blog",
+   "title": "커큐민 부작용, 매일 먹어도 괜찮을까요? 커큐민 복용시간과 같이 ....",
+   "desc": "이번에 살펴본 커큐민 영양제 이번에 살펴본 제품은 뉴트리케이 프리미엄 강황 수용성 커큐민 1000 맥스 바이오페린 120정입니다. 수용성으로 가공한 커큐민에 후추 성분인 바이오페린을 함께 담은 제품이고 한...",
+   "url": "https://blog.naver.com/cerolife/224521001510",
+   "published": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "date": "2026-12-21",
+   "baseline": false,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "쎄로 웰니스"
+   }
+  },
+  {
+   "id": "e3f8d7aab457abea58dd8ad5bbedba8bdb8bce33",
+   "brand": "bblab",
+   "source": "naver_blog",
+   "title": "코스트코 공세점 12월 넷째 주 할인상품 총정리 / 각종 면도용품 할....",
+   "desc": "뉴트리원 비비랩 더 콜라겐 1,590포 23,990원 695725 HLB 제약 PDRN 다이렉트 플러스 60매 28,990원 678979 콴첼 MBP 120정 18,790원 610194 센트룸 멀티비타민 실버 우먼& 맨 112CT 28,790원 677986...",
+   "url": "https://blog.naver.com/yongdongchong/224524955262",
+   "published": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "date": "2026-12-21",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "비타민",
+    "멀티비타민",
+    "콜라겐"
+   ],
+   "extra": {
+    "blog": "용인동네총각"
+   }
+  },
+  {
+   "id": "13ea1980f14a11ca10d0ec115cbc3836ccb3f0f8",
+   "brand": "bblab",
+   "source": "naver_blog",
+   "title": "코스트코 12월 넷째주 피앤지 펜스 행사부터 할인까지 총정리",
+   "desc": "뉴트리원 비비랩 파인애플 효소 23,990원 대웅제약 임팩타뮨 24,990원 녹십자웰빙 마그네슘... 뉴트리원 비비랩 더 콜라겐 1500 23,990원 카오 식물성 화이트 솝 비누 11,990원 아이깨끗해 프리미엄...",
+   "url": "https://blog.naver.com/ymwoo82/224524810002",
+   "published": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "date": "2026-12-21",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "콜라겐",
+    "마그네슘"
+   ],
+   "extra": {
+    "blog": "♡알아두면 쓸모있는 마트 정보♡"
+   }
+  },
+  {
+   "id": "790ef8362d3687203d7dab84bfb4bb3312996e5d",
+   "brand": "naturalplus",
+   "source": "naver_blog",
+   "title": "강황 커큐민 효능·간 손상 주의, 다이소 커큐민 vs 올리브영 커큐민",
+   "desc": "[사진 6] 내츄럴플러스 수용성 파워 커큐민, 올리브영 13,900원 내츄럴플러스 수용성 파워 커큐민과 GNM 수용성 리포좀 커큐민 플러스는 식품 유형이 과·채가공품이에요. 건강기능식품이 아니라...",
+   "url": "https://blog.naver.com/tweetyviolin/224524646286",
+   "published": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "date": "2026-12-21",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "올리브영"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "헬시톡톡"
+   }
   }
  ]
 }

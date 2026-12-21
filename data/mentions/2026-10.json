@@ -3526,6 +3526,30 @@
    ],
    "promo": [],
    "products": []
+  },
+  {
+   "id": "6f4876038d09c6e0bf92e904f8afeb5ae407e93b",
+   "brand": "bionlab",
+   "source": "naver_blog",
+   "title": "파라다이스그레인 효능 부작용, 먹기 전 가격까지 총정리",
+   "desc": "최근 몇 달 사이 킨포레스트, 바이온랩, 닥터린, 코어데이즈 같은 건강식품 브랜드들이 줄줄이 이 원료를 메인으로 내세운 제품을 새로 내놓거나 함량을 두 배로 늘린 리뉴얼판을 선보였습니다. 그만큼 소비자...",
+   "url": "https://blog.naver.com/tgglmoa/224434822225",
+   "published": "2026-10-08",
+   "firstSeen": "2026-12-21",
+   "date": "2026-10-08",
+   "baseline": false,
+   "sentiment": "negative",
+   "issue": [
+    "부작용"
+   ],
+   "marketing": [
+    "리뉴얼"
+   ],
+   "promo": [],
+   "products": [],
+   "extra": {
+    "blog": "티끌모아"
+   }
   }
  ]
 }
