@@ -35,10 +35,10 @@ const rangeText = ([a, b]) => (a === b ? a : `${a} ~ ${b}`);
 /* ---------- 로딩 ---------- */
 async function j(path, fb) { try { const r = await fetch(path, { cache: 'no-store' }); if (!r.ok) throw 0; return await r.json(); } catch { return fb; } }
 async function load() {
-  [D.cfg, D.site, D.cov, D.cr, D.notes, D.ts, D.runs, D.shop, D.shopP] = await Promise.all([
+  [D.cfg, D.site, D.cov, D.cr, D.notes, D.ts, D.runs, D.shop] = await Promise.all([
     j('data/config.json', { brands: [], media: {} }), j('data/site.json', {}), j('data/coverage.json', { items: [] }),
     j('data/creatives.json', { items: [] }), j('data/notes.json', { items: [] }), j('data/timeseries.json', { days: {} }),
-    j('data/logs/runs.json', []), j('data/shopping.json', null), j('data/shopping-products.json', null),
+    j('data/logs/runs.json', []), j('data/shopping.json', null),
   ]);
   D.brandName = Object.fromEntries(D.cfg.brands.map((b) => [b.id, b.name]));
   D.brands = D.cfg.brands.map((b) => b.id);
@@ -48,6 +48,7 @@ async function load() {
   S.ref = dates.at(-1) || kstToday();
   try { const saved = JSON.parse(localStorage.getItem('dzo-ui') || '{}'); if (saved.gran) S.gran = saved.gran; } catch {}
   try { S.wsrc = localStorage.getItem('dzo-wsrc') || 'naver_blog'; } catch { S.wsrc = 'naver_blog'; }
+  try { S.prodCmp = localStorage.getItem('dzo-prodcmp') || 'nutricore'; } catch { S.prodCmp = 'nutricore'; }
   S.brands = new Set(D.brands);
   $('#lastUpdated').textContent = D.site.lastCollectedAt
     ? `마지막 자동 수집 ${D.site.lastCollectedAt.slice(0, 16).replace('T', ' ')} (KST) · 화면 갱신 ${String(D.site.builtAt || '').slice(0, 16).replace('T', ' ')}`
@@ -124,6 +125,7 @@ async function renderOverview() {
 
   $('#tab-overview').innerHTML = `${kpis}${await mentionSection()}${shopWeekly()}${productWeekly()}<h2>경쟁사별 요약 <small>기준일 ${S.ref} · 전일/전주 비교</small></h2><div class="grid">${cards}</div>`;
   bindMentionSection();
+  bindProductSection();
   document.querySelectorAll('.weekly').forEach((t) => { t.parentElement.scrollLeft = t.parentElement.scrollWidth; }); // 좁은 화면에서는 최근 주부터 보이게
 }
 
@@ -250,43 +252,69 @@ function shopWeekly(n = 8) {
   <p class="note">실제 클릭 수가 아니라 상대 지수입니다. 조회한 ${sh.startDate} ~ ${sh.endDate} 기간 전체·전체 경쟁사 중 가장 높은 주를 100으로 둔 값이라 경쟁사끼리, 주끼리 비교할 수 있습니다. 매일 다시 계산되므로 과거 주 값도 조금씩 바뀔 수 있습니다. 갱신 ${esc(String(sh.updatedAt || '').slice(0, 16).replace('T', ' '))}</p>`;
 }
 
-/* ---------- 데이즈온 제품 키워드별 주차별 쇼핑 클릭 지수 ---------- */
+/* ---------- 데이즈온 제품 키워드 vs 경쟁사 브랜드 (같은 척도의 쇼핑 클릭 지수) ---------- */
+// 브랜드 키워드가 약한 자사를 제품명 단위로 경쟁사 브랜드와 비교. 값은 위 경쟁사 표와 같은 척도.
 function productWeekly(n = 8) {
-  const sh = D.shopP;
-  const title = '<h2>데이즈온 제품별 주차별 네이버쇼핑 클릭 지수 <small>네이버 데이터랩 쇼핑인사이트';
-  if (!sh?.series) return `${title}</small></h2><div class="empty">아직 수집 전입니다(미확인). 다음 자동 수집 후 표시됩니다.</div>`;
+  const sh = D.shop;
+  const title = '<h2>데이즈온 제품별 네이버쇼핑 클릭 지수 · 기준 경쟁사 대비 <small>네이버 데이터랩 쇼핑인사이트';
+  const pr = sh?.products;
+  if (!pr?.keywords?.length) return `<div id="prodCmp">${title}</small></h2><div class="empty">아직 수집 전입니다(미확인). 다음 자동 수집 후 표시됩니다.</div></div>`;
+  const rivals = D.brands.filter((b) => !D.own.has(b) && sh.series[b]);
+  if (!rivals.includes(S.prodCmp)) S.prodCmp = rivals.includes('nutricore') ? 'nutricore' : rivals[0];
+  const rival = S.prodCmp;
+  const ownId = [...D.own][0];
   const weeks = [];
   let cur = S.ref;
   for (let i = 0; i < n; i++) { weeks.unshift(range('week', cur)); cur = addDays(cur, -7); }
   const today = kstToday();
   const inData = (w) => w[1] >= sh.startDate && w[0] <= sh.endDate;
-  const byWeek = {};
-  for (const [kw, o] of Object.entries(sh.series)) for (const [p, v] of Object.entries(o)) { const k = range('week', p)[0]; (byWeek[kw] ||= {})[k] = (byWeek[kw][k] || 0) + v; }
-  const kws = sh.keywords || Object.keys(sh.series);
-  const rows = kws.map((kw) => weeks.map((w) => (inData(w) ? byWeek[kw]?.[w[0]] ?? 0 : null)));
-  const max = Math.max(1, ...rows.flat().filter((x) => x != null));
+  const wk = (o) => { const m = {}; for (const [p, v] of Object.entries(o || {})) { const k = range('week', p)[0]; m[k] = (m[k] || 0) + v; } return m; };
+  // 기준 경쟁사의 조회 기간(최근 약 26주) 중 가장 높은 주 = 100 으로 모든 행을 다시 계산
+  const baseMax = Math.max(0, ...Object.values(sh.series[rival] || {}));
+  const factor = baseMax ? 100 / baseMax : 0;
+  // 행: 기준 경쟁사, 데이즈온(브랜드명), 제품 키워드들
+  const rowsDef = [
+    { label: D.brandName[rival], sub: `‘${sh.keywords?.[rival] || ''}’ · 기준(최고 주 = 100)`, o: sh.series[rival], cls: 'rival' },
+    ...(ownId && sh.series[ownId] ? [{ label: sh.keywords?.[ownId] || D.brandName[ownId], sub: '브랜드명', o: sh.series[ownId], cls: 'ownrow' }] : []),
+    ...pr.keywords.map((k) => ({ label: k, sub: '', o: pr.series[k], cls: '' })),
+  ];
+  const vals = rowsDef.map((r) => { const m = wk(r.o); return weeks.map((w) => (inData(w) ? (m[w[0]] ?? 0) * factor : null)); });
+  const max = Math.max(1, ...vals.flat().filter((x) => x != null));
   const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8)}`;
-  const f1 = (x) => (Math.round(x * 10) / 10).toFixed(1);
-  const li = weeks.findIndex((w) => inR(today, w));
-  const last = li >= 0 ? li - 1 : weeks.length - 1;
-  const chg = (a, b) => {
-    if (a == null || b == null) return '<span class="no">–</span>';
-    const d = Math.round((a - b) * 10) / 10;
-    return d === 0 ? '<span class="note">변화 없음</span>' : `<span class="${d > 0 ? 'up' : 'down'}">${d > 0 ? '▲' : '▼'}${Math.abs(d).toFixed(1)}</span>`;
+  const f1 = (x) => (x > 0 && x < 1 ? x.toFixed(2) : (Math.round(x * 10) / 10).toFixed(1)); // 1 미만은 소수 둘째 자리까지
+  const sum = (v) => v.reduce((a, x) => a + (x || 0), 0);
+  const rivalSum = sum(vals[0]);
+  const pct = (s) => {
+    if (!rivalSum) return '<span class="no">–</span>';
+    const p = (s / rivalSum) * 100;
+    return `<b>${p >= 10 ? Math.round(p) : p.toFixed(1)}%</b>`;
   };
   const head = weeks.map((w) => `<th class="num">${md(w[0])}~${md(w[1])}${inR(today, w) ? '<div class="note">진행 중</div>' : ''}</th>`).join('');
-  const body = kws.map((kw, k) => {
-    const v = rows[k];
-    const any = Object.values(sh.series[kw] || {}).some((x) => x > 0);
+  const body = rowsDef.map((r, i) => {
+    const v = vals[i];
+    const any = Object.values(r.o || {}).some((x) => x > 0);
     const cells = v.map((x) => (x == null ? '<td class="num"><span class="no">–</span></td>'
       : `<td class="num heat shop" style="--a:${(x ? 0.08 + 0.42 * (x / max) : 0).toFixed(2)}">${x ? f1(x) : '<span class="no">0</span>'}</td>`)).join('');
-    return `<tr class="${kw === sh.anchor ? 'ownrow' : ''}"><td>${esc(kw)}${kw === sh.anchor ? '<span class="tag own">기준</span>' : ''}${any ? '' : '<div class="note">조회 기간 클릭 데이터 없음</div>'}</td>${cells}<td class="num">${last >= 1 ? chg(v[last], v[last - 1]) : '–'}</td></tr>`;
+    const sub = r.sub || (any ? '' : '조회 기간 클릭 데이터 없음');
+    return `<tr class="${r.cls}"><td>${i === 0 ? `<span class="dot" style="--bc:${colorOf(rival)}"></span>` : ''}${esc(r.label)}${sub ? `<div class="note">${esc(sub)}</div>` : ''}</td>${cells}<td class="num">${f1(sum(v))}</td><td class="num">${i === 0 ? '<span class="note">100%</span>' : pct(sum(v))}</td></tr>`;
   }).join('');
-  return `${title} · ${esc(sh.categoryName || sh.category)} · 최근 ${n}주(월~일)</small></h2>
-  <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>제품 검색어</th>${head}<th class="num">지난주 증감</th></tr></thead><tbody>${body}</tbody></table></div>
-  <p class="note">실제 클릭 수가 아니라 상대 지수입니다. 이 표의 키워드끼리만 비교하며(${sh.startDate} ~ ${sh.endDate} 중 가장 높은 주 = 100), 위 경쟁사 표와는 척도가 다릅니다. 제품마다 분류가 달라 식품 전체 분야로 조회합니다. ‘클릭 데이터 없음’은 검색량이 적어 네이버가 수치를 주지 않는 경우입니다.${sh.unscaled ? ' 일부 묶음은 기준 키워드 값이 0이라 척도를 맞추지 못했습니다.' : ''} 갱신 ${esc(String(sh.updatedAt || '').slice(0, 16).replace('T', ' '))}</p>`;
+  const opts = rivals.map((b) => `<option value="${b}" ${b === rival ? 'selected' : ''}>${esc(D.brandName[b])}</option>`).join('');
+  return `<div id="prodCmp">${title} · ${esc(sh.categoryName || sh.category)} 분야 · 최근 ${n}주(월~일)</small></h2>
+  <div class="filters" style="width:auto;margin:0 0 10px;box-shadow:none"><label>기준 경쟁사 <select id="prodRival">${opts}</select></label></div>
+  <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>검색어</th>${head}<th class="num">${n}주 합계</th><th class="num">${esc(D.brandName[rival])} 대비</th></tr></thead><tbody>${body}</tbody></table></div>
+  <p class="note">고른 기준 경쟁사의 조회 기간(${sh.startDate} ~ ${sh.endDate}) 중 가장 높은 주를 100으로 두고, 데이즈온 브랜드명·제품명 지수를 같은 척도로 다시 계산한 값입니다(모든 키워드를 같은 분야·같은 기준 브랜드로 함께 조회해 척도를 맞춤). 예: 제품 값 5.0 = 기준 경쟁사 최고 주의 5% 수준. ‘대비’는 ${n}주 합계를 기준 경쟁사 합계로 나눈 비율입니다. 실제 클릭 수가 아니라 상대 지수이며, ‘클릭 데이터 없음’은 검색량이 적어 네이버가 수치를 주지 않는 경우입니다. 해당 분야(${esc(sh.categoryName || sh.category)}) 밖으로 분류된 상품 클릭은 잡히지 않습니다.</p></div>`;
 }
-
+function bindProductSection() {
+  const sel = $('#prodRival');
+  if (!sel) return;
+  sel.onchange = () => {
+    S.prodCmp = sel.value;
+    try { localStorage.setItem('dzo-prodcmp', S.prodCmp); } catch {}
+    $('#prodCmp').outerHTML = productWeekly();
+    bindProductSection();
+    const t = $('#prodCmp .weekly'); if (t) t.parentElement.scrollLeft = t.parentElement.scrollWidth;
+  };
+}
 /* ---------- 광고 소재 ---------- */
 function crCard(c, r) {
   const isNew = inR(c.firstSeen, r);

@@ -126,6 +126,7 @@ h2.wkhead .seg { letter-spacing: 0; }
 .weekly td .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--bc); margin-right: 8px; vertical-align: middle; }
 .weekly tr.ownrow td { border-bottom: 2px solid var(--line); }
 .weekly tr.ownrow td:first-child { box-shadow: inset 3px 0 0 #0f172a; }
+.weekly tr.rival td { border-bottom: 2px solid var(--line); background: var(--head); }
 .tag.own { background: #0f172a; color: #fff; border-color: #0f172a; font-size: 10.5px; padding: 1px 6px; margin-left: 4px; vertical-align: 1px; }
 .weekly tfoot td { background: var(--head); border-top: 1px solid var(--line); border-bottom: 0; }
 
