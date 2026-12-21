@@ -45555,6 +45555,29 @@
    "extra": {
     "blog": "헬시톡톡"
    }
+  },
+  {
+   "id": "b6385773cc1621043fb872d248cd18dcc64448d6",
+   "brand": "nutricore",
+   "source": "naver_cafe",
+   "title": "비타민C 효능, 라벨 세 줄로 고르는 법",
+   "desc": "뉴트리코어 비타민C는 세 줄 모두 표기가 있었습니다. 다만 비타민C 효능은 식단을 대신하지 않으니 섭취량은 라벨 안내를 따르고, 복용 중인 약이 있다면 같이 먹어도 되는지 약사에게 한 번 물어보세요. 위가 예민하다면...",
+   "url": "https://cafe.naver.com/onbizin/53095",
+   "published": null,
+   "firstSeen": "2026-12-21",
+   "date": "2026-12-21",
+   "baseline": false,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "비타민",
+    "비타민C"
+   ],
+   "extra": {
+    "cafe": "★올인테리어★인테리어&부동산이야기"
+   }
   }
  ]
 }
