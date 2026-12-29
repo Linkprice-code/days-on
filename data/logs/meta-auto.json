@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-30",
+    "runAt": "2026-12-29T23:38:06.000Z",
+    "ok": true,
+    "counts": {
+      "dayzon": 12,
+      "drlean": 3,
+      "bionlab": 1,
+      "nutrikey": 1,
+      "bblab": 13,
+      "nutricore": 5,
+      "naturalplus": 8,
+      "goodhabit": 2,
+      "gnm": 1
+    },
+    "error": null
+  },
+  {
     "date": "2026-12-29",
     "runAt": "2026-12-28T23:37:06.961Z",
     "ok": true,
